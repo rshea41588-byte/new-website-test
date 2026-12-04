@@ -8,9 +8,9 @@ const rewrites = new Map();
 const destinations = new Set();
 
 for (const rule of config.rewrites) {
-  assert.match(rule.source, /^\/[a-z0-9-]+\.html$/);
-  assert.match(rule.destination, /^\/pages\/[a-z-]+\/[a-z0-9-]+\.html$/);
-  assert.equal(path.posix.basename(rule.destination), rule.source.slice(1));
+  assert.match(rule.source, /^\/(?:Blog\/)?[a-z0-9-]+$/);
+  assert.match(rule.destination, /^\/(?:pages\/[a-z-]+|Blog)\/[a-z0-9-]+\.html$/);
+  assert.equal(path.posix.basename(rule.destination, '.html'), path.posix.basename(rule.source));
   assert(!rewrites.has(rule.source), `Duplicate public address ${rule.source}`);
   assert(!destinations.has(rule.destination), `Duplicate file mapping ${rule.destination}`);
   assert(fs.statSync(path.join(SITE_ROOT, rule.destination.slice(1))).isFile());
@@ -19,11 +19,17 @@ for (const rule of config.rewrites) {
   rewrites.set(rule.source, rule.destination);
   destinations.add(rule.destination);
 
-  const category = rule.destination.split('/')[2];
   assert(config.redirects.some(redirect =>
-    redirect.source === `/pages/${category}/:file` &&
-    redirect.destination === '/:file' && redirect.permanent === true),
-    `Missing redirect from the folder address for ${rule.destination}`);
+    redirect.source === `${rule.source}.html` &&
+    redirect.destination === rule.source && redirect.permanent === true),
+    `Missing legacy address redirect for ${rule.source}`);
+  if (rule.destination.startsWith('/pages/')) {
+    const category = rule.destination.split('/')[2];
+    assert(config.redirects.some(redirect =>
+      redirect.source === `/pages/${category}/:file.html` &&
+      redirect.destination === '/:file' && redirect.permanent === true),
+      `Missing redirect from the folder address for ${rule.destination}`);
+  }
 }
 
 for (const file of listMainPages()) {
@@ -42,6 +48,7 @@ const exclusions = fs.readFileSync(path.join(SITE_ROOT, '.vercelignore'), 'utf8'
 
 for (const address of addresses) {
   assert.equal(address.origin, 'https://www.sheabusinesssolutions.com');
+  assert(!address.pathname.endsWith('.html'), `HTML suffix in sitemap ${address.href}`);
   assert(!seen.has(address.href), `Duplicate sitemap address ${address.href}`);
   seen.add(address.href);
   let relative = (rewrites.get(address.pathname) || address.pathname).slice(1);

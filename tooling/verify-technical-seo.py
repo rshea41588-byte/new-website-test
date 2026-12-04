@@ -74,6 +74,7 @@ def main():
         text = source_file(address).read_text(encoding='utf-8')
         page = Page(text)
         assert page.canonical == [address], f'Canonical conflict on {address}'
+        assert not urlparse(address).path.endswith('.html'), f'HTML suffix on {address}'
         assert not any('noindex' in value.lower() for value in page.robots), f'Noindex on {address}'
         assert 'cookiebot.com' not in text, f'Obsolete consent dependency on {address}'
         schemas = [script for script in page.scripts if script['attrs'].get('type') == 'application/ld+json']
@@ -100,6 +101,7 @@ def main():
             destination = urljoin(address, link)
             parsed = urlparse(destination)
             if parsed.scheme in ('http', 'https') and parsed.hostname in ('www.sheabusinesssolutions.com', 'sheabusinesssolutions.com'):
+                assert not parsed.path.endswith('.html'), f'Legacy page link on {address}: {link}'
                 source_file(destination)
                 link_count += 1
     headers = {item['key'].lower(): item['value'] for group in CONFIG['headers'] for item in group['headers']}

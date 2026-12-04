@@ -22,7 +22,9 @@ These are the source files for the [Shea Business Solutions website](https://www
 
 ## Public addresses
 
-Folder names organize the source files. Each page under `pages/` has a rewrite in `vercel.json` that serves its existing public address. For example, `pages/services/bookkeeping-services-orlando.html` is served at `/bookkeeping-services-orlando.html`.
+Folder names organize the source files. Each content page has a rewrite in `vercel.json` that serves its clean public address. For example, `pages/services/bookkeeping-services-orlando.html` is served at `/bookkeeping-services-orlando`, and `Blog/what-does-a-bookkeeper-do-orlando.html` is served at `/Blog/what-does-a-bookkeeper-do-orlando`.
+
+Old public addresses ending in `.html` permanently redirect to the matching clean address. Internal links, canonical tags, structured data and the sitemap use clean addresses. Required verification files retain their original addresses. See [the URL migration notes](docs/clean-urls-2026-12-04.md).
 
 Commit page moves and their routing rules together. See [the organization guide](docs/file-organization.md) for the file map and publishing instructions.
 
@@ -32,11 +34,14 @@ Run these commands from the repository folder with Node.js 20 or later and Pytho
 
 ```powershell
 node tooling/verify-site-layout.mjs
+python tooling/verify-technical-seo.py
+python tooling/verify-audit-fixes.py
+python tooling/test-clean-urls.py
 python _scheduled/publish_due.py --dry-run
 ```
 
-For a browser preview that applies `vercel.json`, use Vercel's local development command, `vercel dev`, after installing its CLI and linking this project. Requests to the existing public paths need those routing rules. The [Vercel CLI guide](https://vercel.com/docs/cli/dev) describes local setup.
+For a local static preview of the configured redirects and rewrites, run `python tooling/preview-site.py` and open `http://127.0.0.1:8765/`. Vercel's `vercel dev` is also available after installing its CLI and linking this project. The [Vercel CLI guide](https://vercel.com/docs/cli/dev) describes that setup. Check a Vercel preview before publishing routing changes.
 
 ## Publishing
 
-Review changes on a working branch and test a Vercel preview before merging into `main`. Publishing requires the moved files and `vercel.json` in the same commit. The GitHub workflow also checks approved queued articles daily and commits articles whose publication date has arrived.
+Review changes on a working branch and test a Vercel preview before merging into `main`. Publishing requires page changes and `vercel.json` in the same commit. The GitHub workflow also checks approved queued articles daily and commits articles whose publication date has arrived, including their clean routes, legacy redirects, listing cards and sitemap entries.
