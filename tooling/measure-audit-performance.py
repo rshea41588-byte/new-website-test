@@ -40,7 +40,7 @@ results = {'lighthouse_version': '13.5.0', 'scope': 'Local preview; original HEA
 with sync_playwright() as pw:
     browser = pw.chromium.launch(headless=True, chromium_sandbox=True, args=['--remote-debugging-port=9227'])
     with tempfile.TemporaryDirectory(prefix='shea-lighthouse-') as temp:
-        for group, route in [('baseline', 'audit-baseline.html'), ('edited', 'bookkeeping-services-orlando.html')]:
+        for group, route in [('baseline', 'audit-baseline.html'), ('edited', 'bookkeeping-services-orlando')]:
             for index in range(3):
                 print(f'Measuring {group} run {index + 1} of 3', flush=True)
                 target = Path(temp) / f'{group}-{index}.json'

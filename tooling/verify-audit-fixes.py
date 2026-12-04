@@ -68,7 +68,7 @@ for address in addresses:
         if tag == 'a' and attrs.get('href', '').endswith('/Blog'):
             raise AssertionError(f'Noncanonical blog link on {address}')
     for slug in ['privacy-policy', 'cookie-policy', 'terms-of-service']:
-        assert any(tag == 'a' and attrs.get('href') == '/' + slug + '.html' for tag, attrs in page.elements), (address, slug)
+        assert any(tag == 'a' and attrs.get('href') == '/' + slug for tag, attrs in page.elements), (address, slug)
     for raw in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>([\s\S]*?)</script>', source):
         for node in nodes(json.loads(raw)):
             kind = node.get('@type', [])

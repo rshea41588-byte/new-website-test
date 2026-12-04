@@ -7,7 +7,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUT = ROOT / 'docs/previews/seo-2026-12-04'
+OUTPUT = ROOT / os.environ.get('SBS_PREVIEW_OUTPUT', 'docs/previews/seo-2026-12-04')
 OUTPUT.mkdir(parents=True, exist_ok=True)
 os.environ.setdefault('PLAYWRIGHT_BROWSERS_PATH', str(Path.home() / '.codex/skills/seo/ms-playwright'))
 ORIGIN = 'http://127.0.0.1:8766'
@@ -16,10 +16,10 @@ preview = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(preview)
 server = preview.ThreadingHTTPServer(('127.0.0.1', 8766), preview.Preview)
 Thread(target=server.serve_forever, daemon=True).start()
-ROUTES = ['/', '/bookkeeping-services-orlando.html', '/bookkeeping-lake-nona-fl.html',
-          '/flat-rate-bookkeeping-orlando.html', '/tax-prep-cost-orlando.html',
-          '/Blog/how-much-does-bookkeeping-cost-orlando.html',
-          '/Blog/small-business-bookkeeping-orlando.html']
+ROUTES = ['/', '/bookkeeping-services-orlando', '/bookkeeping-lake-nona-fl',
+          '/flat-rate-bookkeeping-orlando', '/tax-prep-cost-orlando',
+          '/Blog/how-much-does-bookkeeping-cost-orlando',
+          '/Blog/small-business-bookkeeping-orlando']
 report = {'pages': [], 'javascript_errors': []}
 
 with sync_playwright() as pw:
@@ -50,7 +50,7 @@ with sync_playwright() as pw:
         sizes = controls.evaluate_all('(elements) => elements.map(x => parseFloat(getComputedStyle(x).fontSize))')
         assert all(size >= 16 for size in sizes), (route, sizes)
         assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), route
-        assert page.locator('a[href="/privacy-policy.html"]').count(), route
+        assert page.locator('a[href="/privacy-policy"]').count(), route
         report['pages'].append({'route': route, 'keyboard_menu': 'pass', 'mobile_form_text': 'pass', 'overflow': False})
         if route == '/':
             faq = page.locator('.faq-question')
@@ -88,7 +88,7 @@ with sync_playwright() as pw:
             result = page.locator('#budget-result').inner_text()
             assert '$6,610.00' in result and '$6,010.00' in result
     for slug, title in [('privacy-policy', 'Privacy Policy'), ('cookie-policy', 'Cookie Policy'), ('terms-of-service', 'Terms of Service')]:
-        response = page.goto(ORIGIN + '/' + slug + '.html')
+        response = page.goto(ORIGIN + '/' + slug)
         assert response.status == 200
         assert page.locator('h1').inner_text() == title
         assert page.locator('[onclick]').count() == 0

@@ -1,6 +1,31 @@
 {
   "redirects": [
     {
+      "source": "/pages/general/:file.html",
+      "destination": "/:file",
+      "permanent": true
+    },
+    {
+      "source": "/pages/guides/:file.html",
+      "destination": "/:file",
+      "permanent": true
+    },
+    {
+      "source": "/pages/industries/:file.html",
+      "destination": "/:file",
+      "permanent": true
+    },
+    {
+      "source": "/pages/service-areas/:file.html",
+      "destination": "/:file",
+      "permanent": true
+    },
+    {
+      "source": "/pages/services/:file.html",
+      "destination": "/:file",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -64,6 +89,511 @@
       "source": "/pages/services/:file",
       "destination": "/:file",
       "permanent": true
+    },
+    {
+      "source": "/Blog/1099-vs-w2-employee-florida-small-business.html",
+      "destination": "/Blog/1099-vs-w2-employee-florida-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks.html",
+      "destination": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/bookkeeper-vs-accountant-orlando.html",
+      "destination": "/Blog/bookkeeper-vs-accountant-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/bookkeeping-for-ecommerce-sellers-orlando.html",
+      "destination": "/Blog/bookkeeping-for-ecommerce-sellers-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/bookkeeping-for-orlando-startups-first-year-guide.html",
+      "destination": "/Blog/bookkeeping-for-orlando-startups-first-year-guide",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/bookkeeping-mistakes-small-business-orlando.html",
+      "destination": "/Blog/bookkeeping-mistakes-small-business-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/business-tax-receipt-rules-sanford-fl-bookkeeping.html",
+      "destination": "/Blog/business-tax-receipt-rules-sanford-fl-bookkeeping",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/cash-basis-vs-accrual-accounting-orlando.html",
+      "destination": "/Blog/cash-basis-vs-accrual-accounting-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/chart-of-accounts-quickbooks-online-orlando.html",
+      "destination": "/Blog/chart-of-accounts-quickbooks-online-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/construction-lien-rules-winter-park-fl-bookkeeping.html",
+      "destination": "/Blog/construction-lien-rules-winter-park-fl-bookkeeping",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/construction-sales-tax-kissimmee-fl-bookkeeping.html",
+      "destination": "/Blog/construction-sales-tax-kissimmee-fl-bookkeeping",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/diy-bookkeeping-vs-hiring-a-pro-orlando.html",
+      "destination": "/Blog/diy-bookkeeping-vs-hiring-a-pro-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-long-does-quickbooks-setup-take.html",
+      "destination": "/Blog/how-long-does-quickbooks-setup-take",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-much-does-bookkeeping-cost-orlando.html",
+      "destination": "/Blog/how-much-does-bookkeeping-cost-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-to-catch-up-on-behind-bookkeeping-orlando.html",
+      "destination": "/Blog/how-to-catch-up-on-behind-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-to-choose-a-payroll-service-orlando.html",
+      "destination": "/Blog/how-to-choose-a-payroll-service-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-to-read-pl-balance-sheet-orlando.html",
+      "destination": "/Blog/how-to-read-pl-balance-sheet-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-to-reconcile-in-quickbooks-online.html",
+      "destination": "/Blog/how-to-reconcile-in-quickbooks-online",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/how-to-record-retainage-construction-bookkeeping.html",
+      "destination": "/Blog/how-to-record-retainage-construction-bookkeeping",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/job-costing-for-contractors-quickbooks-online.html",
+      "destination": "/Blog/job-costing-for-contractors-quickbooks-online",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/monthly-bookkeeping-checklist-orlando.html",
+      "destination": "/Blog/monthly-bookkeeping-checklist-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/payroll-services-kissimmee-seasonal-staff.html",
+      "destination": "/Blog/payroll-services-kissimmee-seasonal-staff",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/payroll-taxes-florida-small-business.html",
+      "destination": "/Blog/payroll-taxes-florida-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-before-tax-season-orlando.html",
+      "destination": "/Blog/quickbooks-cleanup-before-tax-season-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-near-me-orlando.html",
+      "destination": "/Blog/quickbooks-cleanup-near-me-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-orlando.html",
+      "destination": "/Blog/quickbooks-cleanup-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-proadvisor-orlando.html",
+      "destination": "/Blog/quickbooks-proadvisor-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-profit-vs-bank-balance.html",
+      "destination": "/Blog/quickbooks-profit-vs-bank-balance",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-setup-apopka-florida-sales-tax.html",
+      "destination": "/Blog/quickbooks-setup-apopka-florida-sales-tax",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/small-business-bookkeeping-orlando.html",
+      "destination": "/Blog/small-business-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/small-business-tax-prep-checklist-orlando.html",
+      "destination": "/Blog/small-business-tax-prep-checklist-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/tax-deadlines-winter-park-fl-small-business.html",
+      "destination": "/Blog/tax-deadlines-winter-park-fl-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/top-rated-bookkeeping-services-lake-nona-fl.html",
+      "destination": "/Blog/top-rated-bookkeeping-services-lake-nona-fl",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/undeposited-funds-quickbooks-online.html",
+      "destination": "/Blog/undeposited-funds-quickbooks-online",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/what-does-a-bookkeeper-do-orlando.html",
+      "destination": "/Blog/what-does-a-bookkeeper-do-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/what-does-a-quickbooks-cleanup-involve.html",
+      "destination": "/Blog/what-does-a-quickbooks-cleanup-involve",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/what-is-a-ledger-in-accounting.html",
+      "destination": "/Blog/what-is-a-ledger-in-accounting",
+      "permanent": true
+    },
+    {
+      "source": "/best-payroll-service-orlando-small-business.html",
+      "destination": "/best-payroll-service-orlando-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-apopka-fl.html",
+      "destination": "/bookkeeping-apopka-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-baldwin-park-fl.html",
+      "destination": "/bookkeeping-baldwin-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-celebration-fl.html",
+      "destination": "/bookkeeping-celebration-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-dr-phillips-fl.html",
+      "destination": "/bookkeeping-dr-phillips-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-kissimmee-fl.html",
+      "destination": "/bookkeeping-kissimmee-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-lake-nona-fl.html",
+      "destination": "/bookkeeping-lake-nona-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-lee-vista-fl.html",
+      "destination": "/bookkeeping-lee-vista-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-oviedo-fl.html",
+      "destination": "/bookkeeping-oviedo-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-randal-park-fl.html",
+      "destination": "/bookkeeping-randal-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-sanford-fl.html",
+      "destination": "/bookkeeping-sanford-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-services-orlando.html",
+      "destination": "/bookkeeping-services-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-st-cloud-fl.html",
+      "destination": "/bookkeeping-st-cloud-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-storey-park-fl.html",
+      "destination": "/bookkeeping-storey-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-tax-package-orlando.html",
+      "destination": "/bookkeeping-tax-package-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-vista-east-fl.html",
+      "destination": "/bookkeeping-vista-east-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-waterford-lakes-fl.html",
+      "destination": "/bookkeeping-waterford-lakes-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-windermere-fl.html",
+      "destination": "/bookkeeping-windermere-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-winter-park-fl.html",
+      "destination": "/bookkeeping-winter-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/bookkeeping-winter-springs-fl.html",
+      "destination": "/bookkeeping-winter-springs-fl",
+      "permanent": true
+    },
+    {
+      "source": "/catch-up-bookkeeping-orlando.html",
+      "destination": "/catch-up-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/construction-bookkeeping-orlando.html",
+      "destination": "/construction-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/contabilidad-kissimmee-fl.html",
+      "destination": "/contabilidad-kissimmee-fl",
+      "permanent": true
+    },
+    {
+      "source": "/contabilidad-para-restaurantes-orlando.html",
+      "destination": "/contabilidad-para-restaurantes-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/cookie-policy.html",
+      "destination": "/cookie-policy",
+      "permanent": true
+    },
+    {
+      "source": "/dental-med-spa-bookkeeping-orlando.html",
+      "destination": "/dental-med-spa-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/dry-cleaning-bookkeeping-orlando.html",
+      "destination": "/dry-cleaning-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/ecommerce-bookkeeping-orlando.html",
+      "destination": "/ecommerce-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/financial-statement-preparation-orlando.html",
+      "destination": "/financial-statement-preparation-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/fitness-gym-bookkeeping-orlando.html",
+      "destination": "/fitness-gym-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/flat-rate-bookkeeping-orlando.html",
+      "destination": "/flat-rate-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-bookkeeper-orlando.html",
+      "destination": "/how-to-choose-a-bookkeeper-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-tax-preparer-orlando.html",
+      "destination": "/how-to-choose-tax-preparer-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/manufacturing-bookkeeping-orlando.html",
+      "destination": "/manufacturing-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/outsourced-cfo-orlando-small-business.html",
+      "destination": "/outsourced-cfo-orlando-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/payroll-services-cost-orlando.html",
+      "destination": "/payroll-services-cost-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/payroll-services-orlando.html",
+      "destination": "/payroll-services-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-cleanup-orlando.html",
+      "destination": "/quickbooks-cleanup-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-migration-orlando.html",
+      "destination": "/quickbooks-migration-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-proadvisor-cost-orlando.html",
+      "destination": "/quickbooks-proadvisor-cost-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-proadvisor-orlando.html",
+      "destination": "/quickbooks-proadvisor-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-setup-orlando.html",
+      "destination": "/quickbooks-setup-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/quickbooks-training-orlando.html",
+      "destination": "/quickbooks-training-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/responsive-bookkeeping-firm-orlando.html",
+      "destination": "/responsive-bookkeeping-firm-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/restaurant-bookkeeping-orlando.html",
+      "destination": "/restaurant-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/restaurant-payroll-orlando.html",
+      "destination": "/restaurant-payroll-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/retail-bookkeeping-orlando.html",
+      "destination": "/retail-bookkeeping-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/reviews.html",
+      "destination": "/reviews",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-tax-preparation-orlando.html",
+      "destination": "/s-corp-tax-preparation-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas.html",
+      "destination": "/service-areas",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/servicios-de-contabilidad-orlando.html",
+      "destination": "/servicios-de-contabilidad-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/servicios-de-nomina-orlando.html",
+      "destination": "/servicios-de-nomina-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/small-business-tax-prep-orlando.html",
+      "destination": "/small-business-tax-prep-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/tax-baldwin-park-fl.html",
+      "destination": "/tax-baldwin-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/tax-dr-phillips-fl.html",
+      "destination": "/tax-dr-phillips-fl",
+      "permanent": true
+    },
+    {
+      "source": "/tax-lake-nona-fl.html",
+      "destination": "/tax-lake-nona-fl",
+      "permanent": true
+    },
+    {
+      "source": "/tax-prep-cost-orlando.html",
+      "destination": "/tax-prep-cost-orlando",
+      "permanent": true
+    },
+    {
+      "source": "/tax-windermere-fl.html",
+      "destination": "/tax-windermere-fl",
+      "permanent": true
+    },
+    {
+      "source": "/tax-winter-park-fl.html",
+      "destination": "/tax-winter-park-fl",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service.html",
+      "destination": "/terms-of-service",
+      "permanent": true
     }
   ],
   "headers": [
@@ -91,260 +621,408 @@
   ],
   "rewrites": [
     {
-      "source": "/contact.html",
+      "source": "/contact",
       "destination": "/pages/general/contact.html"
     },
     {
-      "source": "/faq.html",
+      "source": "/faq",
       "destination": "/pages/general/faq.html"
     },
     {
-      "source": "/reviews.html",
+      "source": "/reviews",
       "destination": "/pages/general/reviews.html"
     },
     {
-      "source": "/service-areas.html",
+      "source": "/service-areas",
       "destination": "/pages/general/service-areas.html"
     },
     {
-      "source": "/services.html",
+      "source": "/services",
       "destination": "/pages/general/services.html"
     },
     {
-      "source": "/best-payroll-service-orlando-small-business.html",
+      "source": "/best-payroll-service-orlando-small-business",
       "destination": "/pages/guides/best-payroll-service-orlando-small-business.html"
     },
     {
-      "source": "/how-to-choose-a-bookkeeper-orlando.html",
+      "source": "/how-to-choose-a-bookkeeper-orlando",
       "destination": "/pages/guides/how-to-choose-a-bookkeeper-orlando.html"
     },
     {
-      "source": "/how-to-choose-tax-preparer-orlando.html",
+      "source": "/how-to-choose-tax-preparer-orlando",
       "destination": "/pages/guides/how-to-choose-tax-preparer-orlando.html"
     },
     {
-      "source": "/payroll-services-cost-orlando.html",
+      "source": "/payroll-services-cost-orlando",
       "destination": "/pages/guides/payroll-services-cost-orlando.html"
     },
     {
-      "source": "/quickbooks-proadvisor-cost-orlando.html",
+      "source": "/quickbooks-proadvisor-cost-orlando",
       "destination": "/pages/guides/quickbooks-proadvisor-cost-orlando.html"
     },
     {
-      "source": "/tax-prep-cost-orlando.html",
+      "source": "/tax-prep-cost-orlando",
       "destination": "/pages/guides/tax-prep-cost-orlando.html"
     },
     {
-      "source": "/construction-bookkeeping-orlando.html",
+      "source": "/construction-bookkeeping-orlando",
       "destination": "/pages/industries/construction-bookkeeping-orlando.html"
     },
     {
-      "source": "/contabilidad-para-restaurantes-orlando.html",
+      "source": "/contabilidad-para-restaurantes-orlando",
       "destination": "/pages/industries/contabilidad-para-restaurantes-orlando.html"
     },
     {
-      "source": "/dental-med-spa-bookkeeping-orlando.html",
+      "source": "/dental-med-spa-bookkeeping-orlando",
       "destination": "/pages/industries/dental-med-spa-bookkeeping-orlando.html"
     },
     {
-      "source": "/dry-cleaning-bookkeeping-orlando.html",
+      "source": "/dry-cleaning-bookkeeping-orlando",
       "destination": "/pages/industries/dry-cleaning-bookkeeping-orlando.html"
     },
     {
-      "source": "/ecommerce-bookkeeping-orlando.html",
+      "source": "/ecommerce-bookkeeping-orlando",
       "destination": "/pages/industries/ecommerce-bookkeeping-orlando.html"
     },
     {
-      "source": "/fitness-gym-bookkeeping-orlando.html",
+      "source": "/fitness-gym-bookkeeping-orlando",
       "destination": "/pages/industries/fitness-gym-bookkeeping-orlando.html"
     },
     {
-      "source": "/manufacturing-bookkeeping-orlando.html",
+      "source": "/manufacturing-bookkeeping-orlando",
       "destination": "/pages/industries/manufacturing-bookkeeping-orlando.html"
     },
     {
-      "source": "/restaurant-bookkeeping-orlando.html",
+      "source": "/restaurant-bookkeeping-orlando",
       "destination": "/pages/industries/restaurant-bookkeeping-orlando.html"
     },
     {
-      "source": "/restaurant-payroll-orlando.html",
+      "source": "/restaurant-payroll-orlando",
       "destination": "/pages/industries/restaurant-payroll-orlando.html"
     },
     {
-      "source": "/retail-bookkeeping-orlando.html",
+      "source": "/retail-bookkeeping-orlando",
       "destination": "/pages/industries/retail-bookkeeping-orlando.html"
     },
     {
-      "source": "/bookkeeping-apopka-fl.html",
+      "source": "/bookkeeping-apopka-fl",
       "destination": "/pages/service-areas/bookkeeping-apopka-fl.html"
     },
     {
-      "source": "/bookkeeping-baldwin-park-fl.html",
+      "source": "/bookkeeping-baldwin-park-fl",
       "destination": "/pages/service-areas/bookkeeping-baldwin-park-fl.html"
     },
     {
-      "source": "/bookkeeping-celebration-fl.html",
+      "source": "/bookkeeping-celebration-fl",
       "destination": "/pages/service-areas/bookkeeping-celebration-fl.html"
     },
     {
-      "source": "/bookkeeping-dr-phillips-fl.html",
+      "source": "/bookkeeping-dr-phillips-fl",
       "destination": "/pages/service-areas/bookkeeping-dr-phillips-fl.html"
     },
     {
-      "source": "/bookkeeping-kissimmee-fl.html",
+      "source": "/bookkeeping-kissimmee-fl",
       "destination": "/pages/service-areas/bookkeeping-kissimmee-fl.html"
     },
     {
-      "source": "/bookkeeping-lake-nona-fl.html",
+      "source": "/bookkeeping-lake-nona-fl",
       "destination": "/pages/service-areas/bookkeeping-lake-nona-fl.html"
     },
     {
-      "source": "/bookkeeping-lee-vista-fl.html",
+      "source": "/bookkeeping-lee-vista-fl",
       "destination": "/pages/service-areas/bookkeeping-lee-vista-fl.html"
     },
     {
-      "source": "/bookkeeping-oviedo-fl.html",
+      "source": "/bookkeeping-oviedo-fl",
       "destination": "/pages/service-areas/bookkeeping-oviedo-fl.html"
     },
     {
-      "source": "/bookkeeping-randal-park-fl.html",
+      "source": "/bookkeeping-randal-park-fl",
       "destination": "/pages/service-areas/bookkeeping-randal-park-fl.html"
     },
     {
-      "source": "/bookkeeping-sanford-fl.html",
+      "source": "/bookkeeping-sanford-fl",
       "destination": "/pages/service-areas/bookkeeping-sanford-fl.html"
     },
     {
-      "source": "/bookkeeping-st-cloud-fl.html",
+      "source": "/bookkeeping-st-cloud-fl",
       "destination": "/pages/service-areas/bookkeeping-st-cloud-fl.html"
     },
     {
-      "source": "/bookkeeping-storey-park-fl.html",
+      "source": "/bookkeeping-storey-park-fl",
       "destination": "/pages/service-areas/bookkeeping-storey-park-fl.html"
     },
     {
-      "source": "/bookkeeping-vista-east-fl.html",
+      "source": "/bookkeeping-vista-east-fl",
       "destination": "/pages/service-areas/bookkeeping-vista-east-fl.html"
     },
     {
-      "source": "/bookkeeping-waterford-lakes-fl.html",
+      "source": "/bookkeeping-waterford-lakes-fl",
       "destination": "/pages/service-areas/bookkeeping-waterford-lakes-fl.html"
     },
     {
-      "source": "/bookkeeping-windermere-fl.html",
+      "source": "/bookkeeping-windermere-fl",
       "destination": "/pages/service-areas/bookkeeping-windermere-fl.html"
     },
     {
-      "source": "/bookkeeping-winter-park-fl.html",
+      "source": "/bookkeeping-winter-park-fl",
       "destination": "/pages/service-areas/bookkeeping-winter-park-fl.html"
     },
     {
-      "source": "/bookkeeping-winter-springs-fl.html",
+      "source": "/bookkeeping-winter-springs-fl",
       "destination": "/pages/service-areas/bookkeeping-winter-springs-fl.html"
     },
     {
-      "source": "/contabilidad-kissimmee-fl.html",
+      "source": "/contabilidad-kissimmee-fl",
       "destination": "/pages/service-areas/contabilidad-kissimmee-fl.html"
     },
     {
-      "source": "/tax-baldwin-park-fl.html",
+      "source": "/tax-baldwin-park-fl",
       "destination": "/pages/service-areas/tax-baldwin-park-fl.html"
     },
     {
-      "source": "/tax-dr-phillips-fl.html",
+      "source": "/tax-dr-phillips-fl",
       "destination": "/pages/service-areas/tax-dr-phillips-fl.html"
     },
     {
-      "source": "/tax-lake-nona-fl.html",
+      "source": "/tax-lake-nona-fl",
       "destination": "/pages/service-areas/tax-lake-nona-fl.html"
     },
     {
-      "source": "/tax-windermere-fl.html",
+      "source": "/tax-windermere-fl",
       "destination": "/pages/service-areas/tax-windermere-fl.html"
     },
     {
-      "source": "/tax-winter-park-fl.html",
+      "source": "/tax-winter-park-fl",
       "destination": "/pages/service-areas/tax-winter-park-fl.html"
     },
     {
-      "source": "/bookkeeping-services-orlando.html",
+      "source": "/bookkeeping-services-orlando",
       "destination": "/pages/services/bookkeeping-services-orlando.html"
     },
     {
-      "source": "/bookkeeping-tax-package-orlando.html",
+      "source": "/bookkeeping-tax-package-orlando",
       "destination": "/pages/services/bookkeeping-tax-package-orlando.html"
     },
     {
-      "source": "/catch-up-bookkeeping-orlando.html",
+      "source": "/catch-up-bookkeeping-orlando",
       "destination": "/pages/services/catch-up-bookkeeping-orlando.html"
     },
     {
-      "source": "/financial-statement-preparation-orlando.html",
+      "source": "/financial-statement-preparation-orlando",
       "destination": "/pages/services/financial-statement-preparation-orlando.html"
     },
     {
-      "source": "/flat-rate-bookkeeping-orlando.html",
+      "source": "/flat-rate-bookkeeping-orlando",
       "destination": "/pages/services/flat-rate-bookkeeping-orlando.html"
     },
     {
-      "source": "/outsourced-cfo-orlando-small-business.html",
+      "source": "/outsourced-cfo-orlando-small-business",
       "destination": "/pages/services/outsourced-cfo-orlando-small-business.html"
     },
     {
-      "source": "/payroll-services-orlando.html",
+      "source": "/payroll-services-orlando",
       "destination": "/pages/services/payroll-services-orlando.html"
     },
     {
-      "source": "/quickbooks-cleanup-orlando.html",
+      "source": "/quickbooks-cleanup-orlando",
       "destination": "/pages/services/quickbooks-cleanup-orlando.html"
     },
     {
-      "source": "/quickbooks-migration-orlando.html",
+      "source": "/quickbooks-migration-orlando",
       "destination": "/pages/services/quickbooks-migration-orlando.html"
     },
     {
-      "source": "/quickbooks-proadvisor-orlando.html",
+      "source": "/quickbooks-proadvisor-orlando",
       "destination": "/pages/services/quickbooks-proadvisor-orlando.html"
     },
     {
-      "source": "/quickbooks-setup-orlando.html",
+      "source": "/quickbooks-setup-orlando",
       "destination": "/pages/services/quickbooks-setup-orlando.html"
     },
     {
-      "source": "/quickbooks-training-orlando.html",
+      "source": "/quickbooks-training-orlando",
       "destination": "/pages/services/quickbooks-training-orlando.html"
     },
     {
-      "source": "/responsive-bookkeeping-firm-orlando.html",
+      "source": "/responsive-bookkeeping-firm-orlando",
       "destination": "/pages/services/responsive-bookkeeping-firm-orlando.html"
     },
     {
-      "source": "/s-corp-tax-preparation-orlando.html",
+      "source": "/s-corp-tax-preparation-orlando",
       "destination": "/pages/services/s-corp-tax-preparation-orlando.html"
     },
     {
-      "source": "/servicios-de-contabilidad-orlando.html",
+      "source": "/servicios-de-contabilidad-orlando",
       "destination": "/pages/services/servicios-de-contabilidad-orlando.html"
     },
     {
-      "source": "/servicios-de-nomina-orlando.html",
+      "source": "/servicios-de-nomina-orlando",
       "destination": "/pages/services/servicios-de-nomina-orlando.html"
     },
     {
-      "source": "/small-business-tax-prep-orlando.html",
+      "source": "/small-business-tax-prep-orlando",
       "destination": "/pages/services/small-business-tax-prep-orlando.html"
     },
     {
-      "source": "/privacy-policy.html",
+      "source": "/privacy-policy",
       "destination": "/pages/general/privacy-policy.html"
     },
     {
-      "source": "/cookie-policy.html",
+      "source": "/cookie-policy",
       "destination": "/pages/general/cookie-policy.html"
     },
     {
-      "source": "/terms-of-service.html",
+      "source": "/terms-of-service",
       "destination": "/pages/general/terms-of-service.html"
+    },
+    {
+      "source": "/Blog/1099-vs-w2-employee-florida-small-business",
+      "destination": "/Blog/1099-vs-w2-employee-florida-small-business.html"
+    },
+    {
+      "source": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks",
+      "destination": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks.html"
+    },
+    {
+      "source": "/Blog/bookkeeper-vs-accountant-orlando",
+      "destination": "/Blog/bookkeeper-vs-accountant-orlando.html"
+    },
+    {
+      "source": "/Blog/bookkeeping-for-ecommerce-sellers-orlando",
+      "destination": "/Blog/bookkeeping-for-ecommerce-sellers-orlando.html"
+    },
+    {
+      "source": "/Blog/bookkeeping-for-orlando-startups-first-year-guide",
+      "destination": "/Blog/bookkeeping-for-orlando-startups-first-year-guide.html"
+    },
+    {
+      "source": "/Blog/bookkeeping-mistakes-small-business-orlando",
+      "destination": "/Blog/bookkeeping-mistakes-small-business-orlando.html"
+    },
+    {
+      "source": "/Blog/business-tax-receipt-rules-sanford-fl-bookkeeping",
+      "destination": "/Blog/business-tax-receipt-rules-sanford-fl-bookkeeping.html"
+    },
+    {
+      "source": "/Blog/cash-basis-vs-accrual-accounting-orlando",
+      "destination": "/Blog/cash-basis-vs-accrual-accounting-orlando.html"
+    },
+    {
+      "source": "/Blog/chart-of-accounts-quickbooks-online-orlando",
+      "destination": "/Blog/chart-of-accounts-quickbooks-online-orlando.html"
+    },
+    {
+      "source": "/Blog/construction-lien-rules-winter-park-fl-bookkeeping",
+      "destination": "/Blog/construction-lien-rules-winter-park-fl-bookkeeping.html"
+    },
+    {
+      "source": "/Blog/construction-sales-tax-kissimmee-fl-bookkeeping",
+      "destination": "/Blog/construction-sales-tax-kissimmee-fl-bookkeeping.html"
+    },
+    {
+      "source": "/Blog/diy-bookkeeping-vs-hiring-a-pro-orlando",
+      "destination": "/Blog/diy-bookkeeping-vs-hiring-a-pro-orlando.html"
+    },
+    {
+      "source": "/Blog/how-long-does-quickbooks-setup-take",
+      "destination": "/Blog/how-long-does-quickbooks-setup-take.html"
+    },
+    {
+      "source": "/Blog/how-much-does-bookkeeping-cost-orlando",
+      "destination": "/Blog/how-much-does-bookkeeping-cost-orlando.html"
+    },
+    {
+      "source": "/Blog/how-to-catch-up-on-behind-bookkeeping-orlando",
+      "destination": "/Blog/how-to-catch-up-on-behind-bookkeeping-orlando.html"
+    },
+    {
+      "source": "/Blog/how-to-choose-a-payroll-service-orlando",
+      "destination": "/Blog/how-to-choose-a-payroll-service-orlando.html"
+    },
+    {
+      "source": "/Blog/how-to-read-pl-balance-sheet-orlando",
+      "destination": "/Blog/how-to-read-pl-balance-sheet-orlando.html"
+    },
+    {
+      "source": "/Blog/how-to-reconcile-in-quickbooks-online",
+      "destination": "/Blog/how-to-reconcile-in-quickbooks-online.html"
+    },
+    {
+      "source": "/Blog/how-to-record-retainage-construction-bookkeeping",
+      "destination": "/Blog/how-to-record-retainage-construction-bookkeeping.html"
+    },
+    {
+      "source": "/Blog/job-costing-for-contractors-quickbooks-online",
+      "destination": "/Blog/job-costing-for-contractors-quickbooks-online.html"
+    },
+    {
+      "source": "/Blog/monthly-bookkeeping-checklist-orlando",
+      "destination": "/Blog/monthly-bookkeeping-checklist-orlando.html"
+    },
+    {
+      "source": "/Blog/payroll-services-kissimmee-seasonal-staff",
+      "destination": "/Blog/payroll-services-kissimmee-seasonal-staff.html"
+    },
+    {
+      "source": "/Blog/payroll-taxes-florida-small-business",
+      "destination": "/Blog/payroll-taxes-florida-small-business.html"
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-before-tax-season-orlando",
+      "destination": "/Blog/quickbooks-cleanup-before-tax-season-orlando.html"
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-near-me-orlando",
+      "destination": "/Blog/quickbooks-cleanup-near-me-orlando.html"
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-orlando",
+      "destination": "/Blog/quickbooks-cleanup-orlando.html"
+    },
+    {
+      "source": "/Blog/quickbooks-proadvisor-orlando",
+      "destination": "/Blog/quickbooks-proadvisor-orlando.html"
+    },
+    {
+      "source": "/Blog/quickbooks-profit-vs-bank-balance",
+      "destination": "/Blog/quickbooks-profit-vs-bank-balance.html"
+    },
+    {
+      "source": "/Blog/quickbooks-setup-apopka-florida-sales-tax",
+      "destination": "/Blog/quickbooks-setup-apopka-florida-sales-tax.html"
+    },
+    {
+      "source": "/Blog/small-business-bookkeeping-orlando",
+      "destination": "/Blog/small-business-bookkeeping-orlando.html"
+    },
+    {
+      "source": "/Blog/small-business-tax-prep-checklist-orlando",
+      "destination": "/Blog/small-business-tax-prep-checklist-orlando.html"
+    },
+    {
+      "source": "/Blog/tax-deadlines-winter-park-fl-small-business",
+      "destination": "/Blog/tax-deadlines-winter-park-fl-small-business.html"
+    },
+    {
+      "source": "/Blog/top-rated-bookkeeping-services-lake-nona-fl",
+      "destination": "/Blog/top-rated-bookkeeping-services-lake-nona-fl.html"
+    },
+    {
+      "source": "/Blog/undeposited-funds-quickbooks-online",
+      "destination": "/Blog/undeposited-funds-quickbooks-online.html"
+    },
+    {
+      "source": "/Blog/what-does-a-bookkeeper-do-orlando",
+      "destination": "/Blog/what-does-a-bookkeeper-do-orlando.html"
+    },
+    {
+      "source": "/Blog/what-does-a-quickbooks-cleanup-involve",
+      "destination": "/Blog/what-does-a-quickbooks-cleanup-involve.html"
+    },
+    {
+      "source": "/Blog/what-is-a-ledger-in-accounting",
+      "destination": "/Blog/what-is-a-ledger-in-accounting.html"
     }
   ]
 }

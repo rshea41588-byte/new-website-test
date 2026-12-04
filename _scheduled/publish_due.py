@@ -16,18 +16,40 @@ def read(p): return io.open(p, encoding="utf-8", newline="").read()
 def write(p, t): io.open(p, "w", encoding="utf-8", newline="").write(t)
 def nl_of(t): return "\r\n" if "\r\n" in t else "\n"
 
+def public_path(meta):
+    return "/Blog/" + meta["slug"].removesuffix(".html")
+
+def apply_routes(meta):
+    p = os.path.join(ROOT, "vercel.json")
+    config = json.loads(read(p))
+    additions = [
+        ("rewrites", {"source": public_path(meta), "destination": "/Blog/" + meta["slug"]}),
+        ("redirects", {"source": "/Blog/" + meta["slug"], "destination": public_path(meta), "permanent": True}),
+    ]
+    changed = False
+    for collection, rule in additions:
+        existing = [item for item in config[collection] if item["source"] == rule["source"]]
+        if existing:
+            if existing != [rule]:
+                raise SystemExit(f"ROUTING GATE FAIL: conflicting route {rule['source']}")
+        else:
+            config[collection].append(rule)
+            changed = True
+    if changed:
+        write(p, json.dumps(config, indent=2) + "\n")
+
 def apply_sitemap(meta):
     p = os.path.join(ROOT, "sitemap.xml"); sm = read(p); NL = nl_of(sm)
-    if meta["slug"] in sm: return
-    block = (f"  <url>\n    <loc>{BASE}/Blog/{meta['slug']}</loc>\n"
+    if f"<loc>{BASE}{public_path(meta)}</loc>" in sm: return
+    block = (f"  <url>\n    <loc>{BASE}{public_path(meta)}</loc>\n"
              f"    <lastmod>{meta['publish_date']}</lastmod>\n"
              f"    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n").replace("\n", NL)
     write(p, sm.replace("</urlset>", block + "</urlset>", 1))
 
 def apply_index(meta):
     p = os.path.join(ROOT, "Blog", "index.html"); idx = read(p); NL = nl_of(idx)
-    if meta["slug"] in idx: return
-    card = (f'\n            <a href="{BASE}/Blog/{meta["slug"]}" class="blog-card fade-up">\n'
+    if f'href="{BASE}{public_path(meta)}"' in idx: return
+    card = (f'\n            <a href="{BASE}{public_path(meta)}" class="blog-card fade-up">\n'
             f'                <div class="blog-card-body">\n'
             f'                    <div class="blog-card-tag">{meta["tag"]}</div>\n'
             f'                    <h2>{meta["card_title"]}</h2>\n'
@@ -45,6 +67,10 @@ def validate_schema(src_path, slug):
     A failure raises, which fails the Actions run and stops the publish."""
     import re as _re
     t = read(src_path)
+    canonical = _re.findall(r'<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"', t)
+    expected = BASE + public_path({"slug": slug})
+    if canonical != [expected]:
+        raise SystemExit(f"CANONICAL GATE FAIL [{slug}]: expected {expected}")
     blocks = _re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, _re.S)
     if not blocks:
         raise SystemExit(f"SCHEMA GATE FAIL [{slug}]: no JSON-LD found")
@@ -74,7 +100,7 @@ def regate_outputs(meta):
     except Exception as e:
         raise SystemExit(f"POST-TRANSFORM GATE FAIL [{slug}]: sitemap.xml does not parse ({e})")
     locs = [el.text for el in root.iter() if el.tag.endswith("loc")]
-    if locs.count(f"{BASE}/Blog/{slug}") != 1:
+    if locs.count(BASE + public_path(meta)) != 1:
         raise SystemExit(f"POST-TRANSFORM GATE FAIL [{slug}]: sitemap <loc> count != 1")
     validate_schema(os.path.join(ROOT, "Blog", slug), slug)
     for p in (os.path.join(ROOT, "Blog", "index.html"), os.path.join(ROOT, "Blog", slug)):
@@ -107,7 +133,7 @@ def main():
         validate_schema(src, slug)                     # SCHEMA VALIDATION GATE (fails the build on invalid/missing JSON-LD)
         if DRY: continue
         os.replace(src, dest)                          # move out of queue into Blog/
-        apply_sitemap(meta); apply_index(meta)
+        apply_routes(meta); apply_sitemap(meta); apply_index(meta)
         regate_outputs(meta)                           # re-run the gates on the transformed output
         published.append(slug)
     if not DRY and not published:
