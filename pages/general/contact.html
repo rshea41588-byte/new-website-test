@@ -30,7 +30,7 @@
     <meta name="geo.region" content="US-FL">
     <meta name="geo.placename" content="Orlando, Florida">
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/contact.html">
-    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
+    <link rel="describedby" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
     <meta property="og:title" content="Contact Shea Business Solutions | Orlando Bookkeeping &amp; Tax">
     <meta property="og:description" content="Contact Shea Business Solutions for bookkeeping and tax help in Orlando, FL. Call or text (603) 759-8547, email, or send a message for a free consultation.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/contact.html">
@@ -136,7 +136,7 @@
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "ContactPage", "@id": "https://www.sheabusinesssolutions.com/contact.html#webpage", "url": "https://www.sheabusinesssolutions.com/contact.html", "name": "Contact Shea Business Solutions" },
-    { "@type": ["AccountingService", "LocalBusiness", "Organization"], "@id": "https://www.sheabusinesssolutions.com/#business", "name": "Shea Business Solutions Bookkeeping & Tax", "url": "https://www.sheabusinesssolutions.com", "telephone": "+16037598547", "email": "ryan@sheabusinesssolutions.com", "address": { "@type": "PostalAddress", "streetAddress": "1809 Great Falls Way", "addressLocality": "Orlando", "addressRegion": "FL", "postalCode": "32824", "addressCountry": "US" }, "geo": { "@type": "GeoCoordinates", "latitude": "28.370249", "longitude": "-81.3355159" }, "areaServed": [ {"@type":"City","name":"Orlando"}, {"@type":"AdministrativeArea","name":"Orange County, FL"}, {"@type":"AdministrativeArea","name":"Seminole County, FL"}, {"@type":"AdministrativeArea","name":"Osceola County, FL"} ], "sameAs": ["https://www.facebook.com/SheaBusinessSolutions","https://www.linkedin.com/in/ryan-shea-6173122a7/","https://www.instagram.com/sheabusinesssolutions/","https://www.youtube.com/@SheaBusinessSolutions","https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"] },
+    { "@type": ["AccountingService", "LocalBusiness", "Organization"], "@id": "https://www.sheabusinesssolutions.com/#business", "name": "Shea Business Solutions Bookkeeping & Tax", "url": "https://www.sheabusinesssolutions.com", "telephone": "+16037598547", "email": "ryan@sheabusinesssolutions.com", "address": { "@type": "PostalAddress", "streetAddress": "1809 Great Falls Way", "addressLocality": "Orlando", "addressRegion": "FL", "postalCode": "32824", "addressCountry": "US" }, "geo": { "@type": "GeoCoordinates", "latitude": "28.370249", "longitude": "-81.3355159" }, "areaServed": [ {"@type":"City","name":"Orlando"}, {"@type":"AdministrativeArea","name":"Orange County, FL"}, {"@type":"AdministrativeArea","name":"Seminole County, FL"}, {"@type":"AdministrativeArea","name":"Osceola County, FL"} ], "sameAs": ["https://www.facebook.com/SheaBusinessSolutions", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"] },
     { "@type": "BreadcrumbList", "@id": "https://www.sheabusinesssolutions.com/contact.html#breadcrumb", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.sheabusinesssolutions.com/"},
         {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.sheabusinesssolutions.com/contact.html"}
@@ -168,6 +168,12 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 .footer-preferred-source a{display:inline-flex;align-items:center;min-height:44px;}
 }
 </style>
+<link rel="stylesheet" href="/assets/site-ui.css">
+<script defer src="/assets/site-ui.js"></script>
+<meta property="og:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
 </head>
 
 <body>
@@ -220,15 +226,15 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener"
                 class="btn btn-primary" style="padding:0.6rem 1.3rem;font-size:0.72rem;">Schedule Meeting</a>
         </div>
-        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
             <span></span><span></span><span></span>
         </button>
     </nav>
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Services <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html">Bookkeeping Services</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando.html">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando.html">QuickBooks ProAdvisor</a>
@@ -240,8 +246,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 </div>
             </div>
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Service Areas <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-2">Service Areas <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-2">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl.html">Windermere</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl.html">Kissimmee</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl.html">St. Cloud</a>
@@ -289,7 +295,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <div class="fade-up">
                 <h2 style="font-size:1.9rem;margin-bottom:1.25rem;">Talk to Ryan</h2>
                 <p style="color:var(--text-light);margin-bottom:1.5rem;">The fastest way to reach us is a call or text, and you'll get Ryan directly.</p>
-                <p style="margin-bottom:0.6rem;"><a href="tel:+16037598547" style="color:var(--gold);font-size:1.2rem;font-weight:600;text-decoration:none;">Call or text (603) 759-8547</a></p>
+                <p style="margin-bottom:0.6rem;"><a href="tel:+16037598547" style="color:var(--gold);font-size:1.2rem;font-weight:600;text-decoration:none;">Call now (603) 759-8547</a>
+<a href="sms:+16037598547" class="btn btn-outline sbs-text-link">Text us</a></p>
                 <p style="margin-bottom:0.6rem;"><a href="sms:+16037598547" style="color:var(--gold);text-decoration:none;">Text us: (603) 759-8547</a></p>
                 <div class="fact-card fade-up"><p style="margin-bottom:0.6rem;color:var(--text-muted);font-size:0.95rem;">Text us a photo of the notice, statement or report you have a question about.</p></div>
                 <p style="margin-bottom:0.6rem;"><a href="mailto:ryan@sheabusinesssolutions.com" style="color:var(--gold);text-decoration:none;">ryan@sheabusinesssolutions.com</a></p>
@@ -317,7 +324,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <label for="cf-msg">How can we help?</label>
                     <textarea id="cf-msg" name="message" rows="4" placeholder="A few words about your books or your business"></textarea>
                     <button type="submit" class="hero-form-btn">Get my free consultation</button>
-                </form>
+                <p class="form-privacy">Read our <a href="/privacy-policy.html">Privacy Policy</a> before sending your details.</p>
+</form>
                 <div class="hero-form-success" hidden><p>Message received. We will be in touch shortly.</p></div>
             </aside>
         </div>
@@ -354,7 +362,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="tel:+16037598547">(603) 759-8547</a>
                 <a href="mailto:ryan@sheabusinesssolutions.com">ryan@sheabusinesssolutions.com</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Meeting</a>
-                <p style="margin-top:0.75rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Open 24 hours &middot; Call or text anytime</p>
+                <p style="margin-top:0.75rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Regular business hours</p>
             </div>
             <div class="footer-col">
                 <h3>Areas we serve</h3>
@@ -379,9 +387,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
             <div class="footer-legal">
-                <a href="https://www.sheabusinesssolutions.com/#contact">Privacy Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Cookie Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Terms of Service</a>
+                <a href="/privacy-policy.html">Privacy Policy</a>
+                <a href="/cookie-policy.html">Cookie Policy</a>
+                <a href="/terms-of-service.html">Terms of Service</a>
 
             </div>
         </div>
@@ -436,67 +444,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             document.querySelectorAll('.fade-up:not(.visible)').forEach(el => el.classList.add('fu-force', 'visible'));
         }, 600));
 
-        // Copy email to clipboard on desktop, native mailto on mobile
-        document.addEventListener("DOMContentLoaded", () => {
-            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-            if (!isMobile) {
-                document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                    link.addEventListener("click", (e) => {
-                        e.preventDefault();
-                        const email = link.getAttribute("href").replace("mailto:", "");
-                        navigator.clipboard.writeText(email).then(() => {
-                            showEmailTooltip(link, "Email copied to clipboard!");
-                        }).catch(err => {
-                            console.error("Failed to copy email: ", err);
-                        });
-                    });
-                });
-            }
-        });
-
-        function showEmailTooltip(element, message) {
-            let tooltip = document.createElement("div");
-            tooltip.className = "email-tooltip";
-            tooltip.innerText = message;
-
-            Object.assign(tooltip.style, {
-                position: "absolute",
-                background: "#C9A84C",
-                color: "#1A1A1A",
-                padding: "6px 12px",
-                borderRadius: "4px",
-                fontSize: "12px",
-                fontFamily: "'Jost', sans-serif",
-                fontWeight: "500",
-                boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
-                zIndex: "9999",
-                transition: "opacity 0.3s ease, transform 0.3s ease",
-                opacity: "0",
-                transform: "translateY(10px)",
-                pointerEvents: "none"
-            });
-
-            document.body.appendChild(tooltip);
-
-            const rect = element.getBoundingClientRect();
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-
-            tooltip.style.left = `${rect.left + scrollLeft + (rect.width / 2) - (tooltip.offsetWidth / 2)}px`;
-            tooltip.style.top = `${rect.top + scrollTop - tooltip.offsetHeight - 8}px`;
-
-            requestAnimationFrame(() => {
-                tooltip.style.opacity = "1";
-                tooltip.style.transform = "translateY(0)";
-            });
-
-            setTimeout(() => {
-                tooltip.style.opacity = "0";
-                tooltip.style.transform = "translateY(-10px)";
-                setTimeout(() => tooltip.remove(), 300);
-            }, 2000);
-        }
-    </script>
+        // Email links use their native mailto action.
+</script>
     <script>
     (function () {
         var f = document.querySelector('.hero-lead-form');

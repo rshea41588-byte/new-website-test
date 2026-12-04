@@ -27,7 +27,7 @@
     <meta name="geo.region" content="US-FL">
     <meta name="geo.placename" content="Winter Park, Florida">
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/Blog/tax-deadlines-winter-park-fl-small-business.html">
-    <link rel="alternate" type="text/markdown" href="https://www.sheabusinesssolutions.com/llms.txt" title="Plain text summary for AI agents">
+    <link rel="describedby" type="text/markdown" href="https://www.sheabusinesssolutions.com/llms.txt" title="Plain text summary for AI agents">
     <meta property="og:title" content="7 Tax Deadlines for Winter Park, FL Small Businesses">
     <meta property="og:description" content="Seven federal, Florida and local filing dates a Winter Park small business hits every year, from January W-2s to the September 30 business certificate.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/Blog/tax-deadlines-winter-park-fl-small-business.html">
@@ -968,6 +968,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 .footer-preferred-source a{display:inline-flex;align-items:center;min-height:44px;}
 }
 </style>
+<link rel="stylesheet" href="/assets/site-ui.css">
+<script defer src="/assets/site-ui.js"></script>
 </head>
 
 <body>
@@ -975,7 +977,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
     <!-- NAV -->
     <nav id="mainNav">
         <a href="https://www.sheabusinesssolutions.com/" class="nav-logo">
-            <picture style="display:block"><source type="image/webp" srcset="../images/logo_header_440.webp"><img width="440" height="142" src="../images/logo_header_440.png" alt="Shea Business Solutions QuickBooks ProAdvisor Orlando FL" loading="lazy"></picture>
+            <picture style="display:block"><source type="image/webp" srcset="../images/logo_header_440.webp"><img width="440" height="142" src="../images/logo_header_440.png" alt="Shea Business Solutions QuickBooks ProAdvisor Orlando FL" loading="eager"></picture>
         </a>
         <ul class="nav-links">
             <li>
@@ -1020,7 +1022,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener"
                 class="btn btn-primary" style="padding:0.6rem 1.3rem;font-size:0.72rem;">Schedule Meeting</a>
         </div>
-        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
             <span></span><span></span><span></span>
         </button>
     </nav>
@@ -1030,8 +1032,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Services <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html">Bookkeeping Services</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando.html">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando.html">QuickBooks ProAdvisor</a>
@@ -1043,8 +1045,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 </div>
             </div>
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Service Areas <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-2">Service Areas <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-2">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl.html">Windermere</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl.html">Kissimmee</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl.html">St. Cloud</a>
@@ -1101,13 +1103,13 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="post-body fade-up">
             <p>This is general information, not tax advice. The IRS, the Florida Department of Revenue, the Orange County Property Appraiser and the City of Winter Park decide what a business owes, and their pages are linked at the bottom. For help with the returns themselves, our page on <a href="https://www.sheabusinesssolutions.com/tax-winter-park-fl.html">tax preparation in Winter Park</a> explains how we work with businesses in the city.</p>
             <p>This guide is from <a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a>, a QuickBooks Level 2 ProAdvisor practice in Orlando, FL.</p>
-            <p>The list runs in calendar order and assumes a calendar tax year. A fiscal-year business shifts the federal return dates to match its own year end.</p>
+            <p>The list shows normal recurring deadlines and assumes a calendar tax year. Adjust for weekends, legal holidays, extensions and any applicable disaster relief before using a date. Electronic payment initiation deadlines can be earlier than return deadlines. A fiscal-year business shifts the federal return dates to match its own year end.</p>
             <h2>1. January 31: W-2s and 1099-NEC forms</h2>
             <p>The IRS instructions for Form 1099-NEC say to file it "on or before January 31," and when a date falls on a Saturday, Sunday or legal holiday the due date moves to the next business day. For 2026 wages, the IRS gives February 1, 2027 as the date to file W-2s and the W-3 with the Social Security Administration. January 31, 2027 is a Sunday.</p>
             <p>The bookkeeping side starts months earlier. A W-9 from every contractor, collected before their final invoice gets paid, is what makes January a filing job instead of a search through old emails.</p>
             <h2>2. The last day of the month after each quarter: Form 941 and the Florida RT-6</h2>
-            <p>An employer files two quarterly payroll reports on the same four dates. Federal Form 941 is due April 30, July 31, October 31 and January 31, per the IRS instructions.</p>
-            <p>Florida's Employer's Quarterly Report, Form RT-6, runs on the identical schedule for reemployment tax, and the Department of Revenue says the report is due even if you had no employees or wages to report that quarter. The July through September reports are the next ones up, due October 31.</p>
+            <p>An employer required to file Form 941 and Florida RT-6 generally follows these quarterly filing dates. Federal Form 941 is due April 30, July 31, October 31 and January 31, per the IRS instructions.</p>
+            <p>Florida's Employer's Quarterly Report, Form RT-6, runs on the identical schedule for reemployment tax, and the Department of Revenue says the report is due even if you had no employees or wages to report that quarter. These are recurring statutory dates, rather than a list of upcoming filings. Weekend and holiday rules can move the actual deadline. For example, October through December 2026 reports are normally due February 1, 2027 because January 31 falls on Sunday. Florida electronic payments may need to be initiated earlier; use the Department's payment calendar for the selected year.</p>
             <h2>3. March 15: partnership and S corporation returns</h2>
             <p>Form 1065 for a partnership and Form 1120-S for an S corporation are both due on the 15th day of the 3rd month after the tax year ends, which is March 15 for a calendar year. The Schedule K-1s that go to each partner or shareholder share that date.</p>
             <h2>4. April 1: the tangible personal property return</h2>
@@ -1123,7 +1125,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <p>The City of Winter Park says its business certificates expire each year on September 30, regardless of when you apply, and a penalty is assessed for late renewal. The city also points out that Orange County requires its own business tax receipt on top of the city certificate. Florida law sets the county cycle: receipts go on sale July 1, are due on or before September 30 and expire September 30 of the next year, moving to the next working day when September 30 falls on a weekend or holiday.</p>
             <h2>How we keep these dates in the books</h2>
             <p>We handle Florida payroll taxes, federal payroll filings and the year-end W-2s and 1099s through QuickBooks Payroll, and we prepare returns for small businesses, partnerships, S corporations, LLCs and individuals. Our <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando.html">payroll services</a> page covers the quarterly side, and the <a href="https://www.sheabusinesssolutions.com/bookkeeping-winter-park-fl.html">bookkeeping in Winter Park</a> page covers the monthly work for businesses in the city. To talk it through, call or text (603) 759-8547.</p>
-            <p style="font-size:.95rem;color:var(--text-muted)">Sources, read October 24, 2026: IRS <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC</a>; IRS <a href="https://www.irs.gov/instructions/iw2w3" target="_blank" rel="noopener">General Instructions for Forms W-2 and W-3</a>; IRS <a href="https://www.irs.gov/instructions/i941" target="_blank" rel="noopener">Instructions for Form 941</a>; IRS <a href="https://www.irs.gov/publications/p509" target="_blank" rel="noopener">Publication 509 (2026), Tax Calendars</a>; IRS <a href="https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2" target="_blank" rel="noopener">estimated tax FAQ</a>; Florida Department of Revenue, <a href="https://floridarevenue.com/taxes/taxesfees/Pages/reemployment.aspx" target="_blank" rel="noopener">Reemployment Tax</a>, <a href="https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx" target="_blank" rel="noopener">Sales and Use Tax</a> and <a href="https://floridarevenue.com/property/Pages/Taxpayers_TangiblePersonalProperty.aspx" target="_blank" rel="noopener">Tangible Personal Property</a>; City of Winter Park, <a href="https://cityofwinterpark.org/departments/planning-zoning/business-certificate/" target="_blank" rel="noopener">Business Certificate</a>; Florida Statutes <a href="https://www.flsenate.gov/Laws/Statutes/2025/205.053" target="_blank" rel="noopener">205.053</a>.</p>
+            <p style="font-size:.95rem;color:var(--text-muted)">Original source list, read October 24, 2026. Calendar wording updated December 4, 2026: IRS <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener">Instructions for Forms 1099-MISC and 1099-NEC</a>; IRS <a href="https://www.irs.gov/instructions/iw2w3" target="_blank" rel="noopener">General Instructions for Forms W-2 and W-3</a>; IRS <a href="https://www.irs.gov/instructions/i941" target="_blank" rel="noopener">Instructions for Form 941</a>; IRS <a href="https://www.irs.gov/publications/p509" target="_blank" rel="noopener">Publication 509 (2026), Tax Calendars</a>; IRS <a href="https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2" target="_blank" rel="noopener">estimated tax FAQ</a>; Florida Department of Revenue, <a href="https://floridarevenue.com/taxes/taxesfees/Pages/reemployment.aspx" target="_blank" rel="noopener">Reemployment Tax</a>, <a href="https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx" target="_blank" rel="noopener">Sales and Use Tax</a> and <a href="https://floridarevenue.com/property/Pages/Taxpayers_TangiblePersonalProperty.aspx" target="_blank" rel="noopener">Tangible Personal Property</a>; City of Winter Park, <a href="https://cityofwinterpark.org/departments/planning-zoning/business-certificate/" target="_blank" rel="noopener">Business Certificate</a>; Florida Statutes <a href="https://www.flsenate.gov/Laws/Statutes/2025/205.053" target="_blank" rel="noopener">205.053</a>.</p>
         </div>
     </article>
     <!-- AUTHOR BOX -->
@@ -1225,9 +1227,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
             <div class="footer-legal">
-                <a href="https://www.sheabusinesssolutions.com/#contact">Privacy Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Cookie Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Terms of Service</a>
+                <a href="/privacy-policy.html">Privacy Policy</a>
+                <a href="/cookie-policy.html">Cookie Policy</a>
+                <a href="/terms-of-service.html">Terms of Service</a>
 
             </div>
         </div>
@@ -1273,66 +1275,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
         }
 
-        // Copy email to clipboard on desktop, native mailto on mobile
-        document.addEventListener("DOMContentLoaded", () => {
-            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-            if (!isMobile) {
-                document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                    link.addEventListener("click", (e) => {
-                        e.preventDefault();
-                        const email = link.getAttribute("href").replace("mailto:", "");
-                        navigator.clipboard.writeText(email).then(() => {
-                            showEmailTooltip(link, "Email copied to clipboard!");
-                        }).catch(err => {
-                            console.error("Failed to copy email: ", err);
-                        });
-                    });
-                });
-            }
-        });
-
-        function showEmailTooltip(element, message) {
-            let tooltip = document.createElement("div");
-            tooltip.className = "email-tooltip";
-            tooltip.innerText = message;
-
-            Object.assign(tooltip.style, {
-                position: "absolute",
-                background: "#C9A84C",
-                color: "#1A1A1A",
-                padding: "6px 12px",
-                borderRadius: "4px",
-                fontSize: "12px",
-                fontFamily: "'Jost', sans-serif",
-                fontWeight: "500",
-                boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
-                zIndex: "9999",
-                transition: "opacity 0.3s ease, transform 0.3s ease",
-                opacity: "0",
-                transform: "translateY(10px)",
-                pointerEvents: "none"
-            });
-
-            document.body.appendChild(tooltip);
-
-            const rect = element.getBoundingClientRect();
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-
-            tooltip.style.left = `${rect.left + scrollLeft + (rect.width / 2) - (tooltip.offsetWidth / 2)}px`;
-            tooltip.style.top = `${rect.top + scrollTop - tooltip.offsetHeight - 8}px`;
-
-            requestAnimationFrame(() => {
-                tooltip.style.opacity = "1";
-                tooltip.style.transform = "translateY(0)";
-            });
-
-            setTimeout(() => {
-                tooltip.style.opacity = "0";
-                tooltip.style.transform = "translateY(-10px)";
-                setTimeout(() => tooltip.remove(), 300);
-            }, 2000);
-        }
+        // Email links use their native mailto action.
 </script>
 <script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script><script>/* L5 2026-09-02: reveal failsafe - force-reveal every section at 1200ms no matter what */
 setTimeout(function(){try{document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}catch(e){}},1200);

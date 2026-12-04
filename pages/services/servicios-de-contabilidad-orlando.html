@@ -25,7 +25,7 @@
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="icon" href="images/icon1.png" type="image/png" sizes="48x48">
     <title>Servicios de Contabilidad Orlando | Shea Business Solutions</title>
-    <meta name="description" content="Servicios de contabilidad Orlando, FL: contabilidad mensual, nómina y QuickBooks. ProAdvisor Nivel 2, 5.0 en Google. Presupuesto por escrito. (603) 759-8547">
+    <meta name="description" content="Organiza la contabilidad mensual, la nómina y QuickBooks de tu negocio en Orlando. Consulta los servicios y solicita un presupuesto por escrito.">
     <meta name="keywords" content="servicios de contabilidad Orlando, contabilidad Orlando FL, contador Orlando, contabilidad para pequeñas empresas Orlando, contabilidad mensual Orlando, nómina Orlando, QuickBooks Orlando">
     <meta name="geo.region" content="US-FL">
     <meta name="geo.placename" content="Orlando, Florida">
@@ -33,9 +33,9 @@
     <link rel="alternate" hreflang="en-us" href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html">
     <link rel="alternate" hreflang="es-us" href="https://www.sheabusinesssolutions.com/servicios-de-contabilidad-orlando.html">
     <link rel="alternate" hreflang="x-default" href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html">
-    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
+    <link rel="describedby" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
     <meta property="og:title" content="Servicios de Contabilidad en Orlando, FL | Shea Business Solutions Bookkeeping &amp; Tax">
-    <meta property="og:description" content="Servicios de contabilidad en Orlando, FL para pequeñas empresas: contabilidad mensual, puesta al día, nómina y ayuda con QuickBooks. ProAdvisor calificado 5.0.">
+    <meta property="og:description" content="Organiza la contabilidad mensual, la nómina y QuickBooks de tu negocio en Orlando. Consulta los servicios y solicita un presupuesto por escrito.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/servicios-de-contabilidad-orlando.html">
     <meta property="og:type" content="website">
     <script type="application/ld+json">
@@ -94,22 +94,7 @@
           "name": "Central Florida"
         }
       ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
+
       "knowsAbout": [
         "Bookkeeping",
         "Monthly bookkeeping",
@@ -160,7 +145,7 @@
         ]
       },
       "priceRange": "$$",
-      "sameAs": [ "https://www.facebook.com/SheaBusinessSolutions", "https://www.linkedin.com/in/ryan-shea-6173122a7/", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/" ]
+      "sameAs": ["https://www.facebook.com/SheaBusinessSolutions", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"]
     },
     {
       "@type": "Service",
@@ -406,6 +391,12 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 .footer-preferred-source a{display:inline-flex;align-items:center;min-height:44px;}
 }
 </style>
+<link rel="stylesheet" href="/assets/site-ui.css">
+<script defer src="/assets/site-ui.js"></script>
+<meta property="og:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
 </head>
 
 <body>
@@ -435,7 +426,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener"
                 class="btn btn-primary" style="padding:0.6rem 1.3rem;font-size:0.72rem;">Agendar Reunión</a>
         </div>
-        <button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menú" aria-expanded="false" aria-controls="mobileMenu">
             <span></span><span></span><span></span>
         </button>
     </nav>
@@ -444,14 +435,14 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Servicios <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Servicios <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/services.html">Servicios</a>
 </div>
             </div>
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Zonas de Servicio <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-2">Zonas de Servicio <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-2">
 <a href="https://www.sheabusinesssolutions.com/service-areas.html">Zonas de Servicio</a>
 </div>
             </div>
@@ -501,7 +492,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <label for="hf-msg">¿En qué necesita ayuda? *</label>
                     <textarea id="hf-msg" name="message" rows="3" placeholder="Libros atrasados, nómina, limpieza, configuración..." required></textarea>
                     <button type="submit" class="hero-form-btn">Solicite una Evaluación Gratuita</button>
-                </form>
+                <p class="form-privacy">Lea nuestra <a href="/privacy-policy.html" hreflang="en">Política de Privacidad (en inglés)</a> antes de enviar sus datos.</p>
+</form>
                 <div class="hero-form-success" hidden><p>Mensaje recibido. Le contactaremos el mismo día hábil.</p></div>
             </aside>
             </div>
@@ -716,7 +708,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
 
         <!-- RELATED -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.95rem;"><strong>Servicios relacionados:</strong> <a href="https://www.sheabusinesssolutions.com/flat-rate-bookkeeping-orlando.html">Flat-Rate Bookkeeping in Orlando</a> &bull; <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando.html">QuickBooks ProAdvisor</a> &bull; <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-cost-orlando.html">Bookkeeping Pricing</a> &bull; <a href="https://www.sheabusinesssolutions.com/Blog/small-business-bookkeeping-orlando.html">small-business bookkeeping in Orlando</a> &bull; <a href="https://www.sheabusinesssolutions.com/reviews.html">Client reviews</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-tax-package-orlando.html">Bookkeeping &amp; Tax Package</a> &bull; <a href="https://www.sheabusinesssolutions.com/payroll-services-cost-orlando.html">Payroll Cost Guide (2026)</a> &bull; <a href="https://www.sheabusinesssolutions.com/servicios-de-nomina-orlando.html">Nómina en Orlando</a> &bull; <a href="https://www.sheabusinesssolutions.com/contabilidad-para-restaurantes-orlando.html">Contabilidad de restaurantes</a></p>
+        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.95rem;"><strong>Servicios relacionados:</strong> <a href="https://www.sheabusinesssolutions.com/flat-rate-bookkeeping-orlando.html">Flat-Rate Bookkeeping in Orlando</a> &bull; <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando.html">QuickBooks ProAdvisor</a> &bull; <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-cost-orlando.html">Bookkeeping Pricing</a> &bull; <a href="https://www.sheabusinesssolutions.com/Blog/small-business-bookkeeping-orlando.html">bookkeeping budget worksheet</a> &bull; <a href="https://www.sheabusinesssolutions.com/reviews.html">Client reviews</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-tax-package-orlando.html">Bookkeeping &amp; Tax Package</a> &bull; <a href="https://www.sheabusinesssolutions.com/payroll-services-cost-orlando.html">Payroll Cost Guide (2026)</a> &bull; <a href="https://www.sheabusinesssolutions.com/servicios-de-nomina-orlando.html">Nómina en Orlando</a> &bull; <a href="https://www.sheabusinesssolutions.com/contabilidad-para-restaurantes-orlando.html">Contabilidad de restaurantes</a></p>
 
         <p class="fade-up" style="font-size: 0.95rem;"><strong>Contabilidad en:</strong> <a href="https://www.sheabusinesssolutions.com/bookkeeping-lake-nona-fl.html">Lake Nona bookkeeping</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-oviedo-fl.html">bookkeeping in Oviedo</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-sanford-fl.html">bookkeeping services in Sanford</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl.html">bookkeepers serving St. Cloud</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl.html">Windermere bookkeeping</a></p>
 
@@ -767,8 +759,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.25 8.09a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.09 6.09l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
                     </svg>
-                    Llame o Escriba Ahora
-                </a>
+                    Llame ahora
+                </a><a href="sms:+16037598547" class="btn btn-outline">Enviar mensaje</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener" class="btn btn-outline">Agende una Reunión Gratuita</a>
             </div>
         </div>
@@ -828,9 +820,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. Todos los derechos reservados.</p>
             <div class="footer-legal">
-                <a href="https://www.sheabusinesssolutions.com/#contact">Política de Privacidad</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Política de Cookies</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Términos del Servicio</a>
+                <a href="/privacy-policy.html" hreflang="en">Política de Privacidad (en inglés)</a>
+                <a href="/cookie-policy.html" hreflang="en">Política de Cookies (en inglés)</a>
+                <a href="/terms-of-service.html" hreflang="en">Términos del Servicio (en inglés)</a>
 
             </div>
         </div>
@@ -885,67 +877,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             document.querySelectorAll('.fade-up:not(.visible)').forEach(el => el.classList.add('fu-force', 'visible'));
         }, 600));
 
-        // Copy email to clipboard on desktop, native mailto on mobile
-        document.addEventListener("DOMContentLoaded", () => {
-            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-            if (!isMobile) {
-                document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                    link.addEventListener("click", (e) => {
-                        e.preventDefault();
-                        const email = link.getAttribute("href").replace("mailto:", "");
-                        navigator.clipboard.writeText(email).then(() => {
-                            showEmailTooltip(link, "Email copied to clipboard!");
-                        }).catch(err => {
-                            console.error("Failed to copy email: ", err);
-                        });
-                    });
-                });
-            }
-        });
-
-        function showEmailTooltip(element, message) {
-            let tooltip = document.createElement("div");
-            tooltip.className = "email-tooltip";
-            tooltip.innerText = message;
-
-            Object.assign(tooltip.style, {
-                position: "absolute",
-                background: "#C9A84C",
-                color: "#1A1A1A",
-                padding: "6px 12px",
-                borderRadius: "4px",
-                fontSize: "12px",
-                fontFamily: "'Jost', sans-serif",
-                fontWeight: "500",
-                boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
-                zIndex: "9999",
-                transition: "opacity 0.3s ease, transform 0.3s ease",
-                opacity: "0",
-                transform: "translateY(10px)",
-                pointerEvents: "none"
-            });
-
-            document.body.appendChild(tooltip);
-
-            const rect = element.getBoundingClientRect();
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-
-            tooltip.style.left = `${rect.left + scrollLeft + (rect.width / 2) - (tooltip.offsetWidth / 2)}px`;
-            tooltip.style.top = `${rect.top + scrollTop - tooltip.offsetHeight - 8}px`;
-
-            requestAnimationFrame(() => {
-                tooltip.style.opacity = "1";
-                tooltip.style.transform = "translateY(0)";
-            });
-
-            setTimeout(() => {
-                tooltip.style.opacity = "0";
-                tooltip.style.transform = "translateY(-10px)";
-                setTimeout(() => tooltip.remove(), 300);
-            }, 2000);
-        }
-    </script>
+        // Email links use their native mailto action.
+</script>
     <script>
     (function () {
         var f = document.querySelector('.hero-lead-form');

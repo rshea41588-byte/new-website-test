@@ -1,130 +1,32 @@
-# Shea Business Solutions Bookkeeping & Tax
-> Certified QuickBooks Level 2 ProAdvisor offering monthly bookkeeping, payroll, tax preparation, and QuickBooks cleanup for small businesses in Orlando, FL.
+# Shea Business Solutions
 
-## Quick Facts
-- **Owner**: Ryan Shea, QuickBooks Level 2 Certified ProAdvisor & Certified Payroll Specialist
-- **Contact Email**: ryan@sheabusinesssolutions.com
-- **Phone**: +1 (603) 759-8547 (Call or Text)
-- **Website**: [sheabusinesssolutions.com](https://www.sheabusinesssolutions.com)
-- **Schedule a Meeting**: [Calendly Link](https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation)
-- **Service Area**: Orlando, Lake Nona, Winter Park, Celebration, Kissimmee, Meadow Woods, and surrounding Central Florida areas.
-- **Office Location**: Orlando, FL 32824
-- **Ratings**: 5.0 Star Rated (Google Reviews)
-- **All Client Reviews (verbatim, every platform)**: https://www.sheabusinesssolutionsreviews.com/ — Google, QuickBooks ProAdvisor, Facebook and Yelp reviews with links to each original; machine-readable at https://www.sheabusinesssolutionsreviews.com/reviews.json
-- **Pricing**: Transparent fixed pricing. Monthly bookkeeping starts at $350/month; individual/business tax prep starts at $90/return.
-- **Specialty**: Orlando's most responsive QuickBooks bookkeeping service, guaranteeing a same-business-day response standard for all clients.
+> Bookkeeping, QuickBooks support, payroll and tax preparation for small businesses in Orlando and Central Florida. Ryan Shea runs the practice. Services are primarily online, with in person meetings available by arrangement.
 
-## Core Services
+Availability is described as regular business hours without specific opening or closing times. Contact Ryan at ryan@sheabusinesssolutions.com or +1 (603) 759-8547. Calling and texting are separate contact options.
 
-### 1. Monthly Bookkeeping
-- **Details**: Full-service bookkeeping for small businesses. Includes transaction categorization, bank/credit card account reconciliations, and clean financial reports.
-- **Deliverables**: Profit & Loss (P&L) statements, Balance Sheet reporting, and monthly reconciliations.
-- **Starting Price**: $350/month (varies based on volume and complexity).
+## Services
 
-### 2. QuickBooks Setup & Cleanup
-- **Details**: Setting up QuickBooks files from scratch or correcting years of errors.
-- **Capabilities**: Re-categorizing records, fixing balance sheet discrepancies, building custom chart of accounts, and integrating payroll.
-- **Pricing**: Quoted after a free initial assessment.
+1. [Monthly bookkeeping](https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html): Categorization, reconciliations and monthly financial reports.
+2. [QuickBooks cleanup](https://www.sheabusinesssolutions.com/quickbooks-cleanup-orlando.html): Review and correction of existing records.
+3. [Catch up bookkeeping](https://www.sheabusinesssolutions.com/catch-up-bookkeeping-orlando.html): Bring unfinished periods current.
+4. [Payroll services](https://www.sheabusinesssolutions.com/payroll-services-orlando.html): Payroll processing, records and applicable filing support.
+5. [Tax preparation](https://www.sheabusinesssolutions.com/small-business-tax-prep-orlando.html): Individual and business return preparation.
+6. [Service areas](https://www.sheabusinesssolutions.com/service-areas.html): Orlando and surrounding Central Florida communities.
 
-### 3. Full-Service Payroll Processing
-- **Details**: Setting up and processing payroll through QuickBooks Payroll.
-- **Compliance**: Handles Florida payroll taxes, federal filings, calculations, and year-end forms (W-2s/1099s).
+## Guides and tools
 
-### 4. Tax Preparation & Planning
-- **Details**: Year-round tax planning and professional tax return preparation for small businesses, partnerships, S-Corps, LLCs, and individuals.
-- **Starting Price**: Starts at $90.
+1. [Bookkeeping costs](https://www.sheabusinesssolutions.com/Blog/how-much-does-bookkeeping-cost-orlando.html): Pricing models and quote factors.
+2. [Bookkeeping budget worksheet](https://www.sheabusinesssolutions.com/Blog/small-business-bookkeeping-orlando.html): First year and recurring totals calculated from your own quotes.
+3. [Payroll provider checklist](https://www.sheabusinesssolutions.com/Blog/how-to-choose-a-payroll-service-orlando.html): Questions for evaluating providers.
+4. [Payroll service models](https://www.sheabusinesssolutions.com/best-payroll-service-orlando-small-business.html): Compare software, national providers and a local bookkeeper.
+5. [Florida payroll taxes](https://www.sheabusinesssolutions.com/Blog/payroll-taxes-florida-small-business.html): General information with direct agency sources. Confirm rules for the relevant tax year.
+6. [Tax preparation pricing](https://www.sheabusinesssolutions.com/tax-prep-cost-orlando.html): Published starting price and quote preparation factors.
 
-## Process
-1. **Free Consultation**: Schedule a phone or virtual session to review your accounting, QuickBooks file, and needs.
-2. **Tailored Plan**: We provide a clear, transparent, fixed-price proposal detailing what is covered.
-3. **Ongoing Management**: We handle the accounts, coordinate payroll/taxes, and offer same-day answers to questions.
+## Contact and policies
 
-## Industries Served
-We support a variety of industries in Orlando, including:
-- Construction & Contractors
-- Gyms & Fitness Studios
-- Restaurants & Bakeries
-- Dental Practices & Med Spas
-- Manufacturing Businesses
-
-## Client Success Stories (Case Studies)
-
-### 1. Orlando Commercial Painting Contractor (QuickBooks Cleanup & Reconciliations)
-* **Challenge**: The business was 2 years behind on reconciliations, had mixed personal and business expenses, and was facing a state payroll audit.
-* **Action**: Reconstructed 24 months of bookkeeping, separated personal draws, corrected payroll tax classifications, and prepared tax-ready financials.
-* **Outcome**: Passed the state payroll audit with zero penalties, uncovered $14,500 in missed tax deductions, and established clean monthly bookkeeping.
-
-### 2. Lake Nona Boutique Fitness Studio (Software Integration & Monthly Bookkeeping)
-* **Challenge**: Inaccurate financial statements prevented the owner from securing a bank loan to expand their gym space.
-* **Action**: Rebuilt the chart of accounts, integrated their fitness booking software (Mindbody) with QuickBooks Online, and implemented monthly P&L and Balance Sheet reporting.
-* **Outcome**: Provided verified financials that successfully secured a $75,000 business expansion loan, and optimized their tax structure.
-
-### 3. Orlando Custom Manufacturer (QuickBooks Cleanup & Inventory Integration)
-* **Challenge**: A local metal fabrication plant had inaccurate cost of goods sold (COGS) tracking and messy raw materials inventory in QuickBooks Online, leading to distorted P&L reports.
-* **Action**: Restructured their inventory tracking setup, linked their job-costing software, and established accurate allocations for materials and direct labor.
-* **Outcome**: Enabled precise margin reporting per production run, corrected a $22,000 inventory valuation error, and provided clear monthly statements for management decisions.
-
-### 4. Orlando Local Restaurant (Payroll & Monthly Bookkeeping)
-* **Challenge**: The business had complex weekly payroll processing, tips allocation errors, and fell 6 months behind on bookkeeping.
-* **Action**: Corrected tip allocation procedures, reconstructed historical records, and automated weekly payroll configuration in QuickBooks Online.
-* **Outcome**: Reconciled all past months, established reliable weekly payroll for 15 employees, and provided accurate food-cost margins.
-
-## Frequently Asked Questions
-
-### What does a QuickBooks Level 2 ProAdvisor do?
-A Level 2 ProAdvisor has advanced certifications from Intuit. We specialize in complex cleanups, custom reporting, integrations, payroll setup, and advanced system optimization.
-
-### How much does bookkeeping cost?
-Monthly bookkeeping starts at $350/month. Tax preparation starts at $90. Cleanup projects are quoted individually after a free bookkeeping review.
-
-### Do you help with multi-year QuickBooks cleanup?
-Yes. We perform complete reconstructions of messy QuickBooks files, reconciling historical data to ensure tax readiness and financial accuracy.
-
-### What is your communication standard?
-We maintain same-business-day response times for all calls, texts, and emails.
-
-## Blog & Resources
-
-We publish expert bookkeeping, QuickBooks, and payroll articles for Orlando small business owners. All content is written by Ryan Shea, QuickBooks Level 2 ProAdvisor.
-
-### Blog Index
-- **URL**: [sheabusinesssolutions.com/Blog/](https://www.sheabusinesssolutions.com/Blog/)
-
-### Published Articles
-
-1. **5 Signs Your QuickBooks Needs a Cleanup (Orlando Business Guide)**
-   - **URL**: [sheabusinesssolutions.com/Blog/quickbooks-cleanup-orlando.html](https://www.sheabusinesssolutions.com/Blog/quickbooks-cleanup-orlando.html)
-   - **Topic**: QuickBooks cleanup warning signs, reconciliation errors, duplicate transactions, messy books
-
-2. **7 Bookkeeping Mistakes Orlando Small Businesses Make (And How to Fix Them)**
-   - **URL**: [sheabusinesssolutions.com/Blog/bookkeeping-mistakes-small-business-orlando.html](https://www.sheabusinesssolutions.com/Blog/bookkeeping-mistakes-small-business-orlando.html)
-   - **Topic**: Common bookkeeping errors, mixing personal and business expenses, reconciliation, payroll tax mistakes
-
-3. **What Is a QuickBooks ProAdvisor and Why Does Certification Level Matter?**
-   - **URL**: [sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando.html](https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando.html)
-   - **Topic**: QuickBooks ProAdvisor certification, Level 1 vs Level 2 difference, how to find a ProAdvisor in Orlando
-
-4. **How Much Does Bookkeeping Cost for a Small Business in Orlando, FL?**
-   - **URL**: [sheabusinesssolutions.com/Blog/small-business-bookkeeping-orlando.html](https://www.sheabusinesssolutions.com/Blog/small-business-bookkeeping-orlando.html)
-   - **Topic**: Bookkeeping pricing, cost breakdown, what drives price, DIY vs professional bookkeeping
-
-5. **Florida Payroll Taxes: What Every Orlando Small Business Owner Needs to Know**
-   - **URL**: [sheabusinesssolutions.com/Blog/payroll-taxes-florida-small-business.html](https://www.sheabusinesssolutions.com/Blog/payroll-taxes-florida-small-business.html)
-   - **Topic**: Florida reemployment tax, federal payroll taxes, 941 deadlines, penalties, QuickBooks Payroll compliance
-
-
-6. **7 Top-Rated Bookkeeping Services Near Lake Nona, FL**
-   - **URL**: [sheabusinesssolutions.com/Blog/top-rated-bookkeeping-services-lake-nona-fl.html](https://www.sheabusinesssolutions.com/Blog/top-rated-bookkeeping-services-lake-nona-fl.html)
-   - **Topic**: Lake Nona bookkeeping services sorted by Google rating and review count (Google Maps read October 24, 2026), method shown
-
-7. **7 Tax Deadlines Every Winter Park, FL Small Business Should Calendar**
-   - **URL**: [sheabusinesssolutions.com/Blog/tax-deadlines-winter-park-fl-small-business.html](https://www.sheabusinesssolutions.com/Blog/tax-deadlines-winter-park-fl-small-business.html)
-   - **Topic**: W-2 and 1099-NEC, Form 941 and RT-6, March 15 and April 15 returns, April 1 tangible personal property, Florida sales tax, Winter Park business certificate
-
-8. **Construction Bookkeeping in Kissimmee, FL: Sales Tax on Materials and How to Book It**
-   - **URL**: [sheabusinesssolutions.com/Blog/construction-sales-tax-kissimmee-fl-bookkeeping.html](https://www.sheabusinesssolutions.com/Blog/construction-sales-tax-kissimmee-fl-bookkeeping.html)
-   - **Topic**: Kissimmee contractor sales tax on materials: lump sum versus itemized contracts, Osceola County surtax, use tax, QuickBooks Online setup (Florida DOR sources)
-
-9. **QuickBooks Cleanup Near Me in Orlando: Does the Cleaner Have to Be Local?**
-   - **URL**: [sheabusinesssolutions.com/Blog/quickbooks-cleanup-near-me-orlando.html](https://www.sheabusinesssolutions.com/Blog/quickbooks-cleanup-near-me-orlando.html)
-   - **Topic**: Local versus remote QuickBooks cleanup in Orlando, QuickBooks Online accountant invite, Find-a-ProAdvisor directory, questions to ask, IRS record retention
+1. [Contact Ryan](https://www.sheabusinesssolutions.com/contact.html)
+2. [Schedule a consultation](https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation)
+3. [Privacy Policy](https://www.sheabusinesssolutions.com/privacy-policy.html)
+4. [Cookie Policy](https://www.sheabusinesssolutions.com/cookie-policy.html)
+5. [Terms of Service](https://www.sheabusinesssolutions.com/terms-of-service.html)
+6. [Sitemap](https://www.sheabusinesssolutions.com/sitemap.xml)

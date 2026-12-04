@@ -25,14 +25,14 @@
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="icon" href="images/icon1.png" type="image/png" sizes="48x48">
     <title>QuickBooks Training Orlando FL | Shea Business Solutions</title>
-    <meta name="description" content="QuickBooks training Orlando, FL for owners and staff: transactions, reports, monthly close. Level 2 ProAdvisor, free assessment, 5.0 on Google. (603) 759-8547">
+    <meta name="description" content="Learn the QuickBooks tasks your business uses: entering transactions, reviewing reports and closing each month. Training for owners and staff.">
     <meta name="keywords" content="QuickBooks training Orlando, QuickBooks Online training Orlando FL, QuickBooks classes Orlando, learn QuickBooks Orlando, QuickBooks help Orlando small business">
     <meta name="geo.region" content="US-FL">
     <meta name="geo.placename" content="Orlando, Florida">
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando.html">
-    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
+    <link rel="describedby" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
     <meta property="og:title" content="QuickBooks Training Orlando FL | Shea Business Solutions Bookkeeping &amp; Tax">
-    <meta property="og:description" content="Hands-on QuickBooks training for Orlando small business owners and staff by a Level 2 ProAdvisor, taught on your own file over video. One session or ongoing. Free assessment.">
+    <meta property="og:description" content="Learn the QuickBooks tasks your business uses: entering transactions, reviewing reports and closing each month. Training for owners and staff.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/quickbooks-training-orlando.html">
     <meta property="og:type" content="website">
     <script type="application/ld+json">
@@ -91,26 +91,11 @@
           "name": "Central Florida"
         }
       ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
+
       "knowsAbout": ["Bookkeeping", "Monthly bookkeeping", "QuickBooks Online", "QuickBooks Payroll", "QuickBooks cleanup", "Bank reconciliation", "Payroll processing", "Small business tax preparation", "Financial statement preparation"],
       "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Bookkeeping, Payroll & Tax Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Monthly Bookkeeping", "description": "Full-service monthly bookkeeping including transaction categorization, bank and credit card reconciliation, and P&L and balance sheet reporting for Orlando small businesses."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "QuickBooks Setup and Cleanup", "description": "QuickBooks Online setup and multi-year cleanup by a Level 2 Certified ProAdvisor, including chart-of-accounts builds and balance sheet corrections."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Full-Service Payroll", "description": "Payroll setup and processing through QuickBooks Payroll, covering Florida payroll taxes, federal filings, and year-end W-2s and 1099s."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tax Preparation and Planning", "description": "Year-round tax planning and return preparation for small businesses, partnerships, S-Corps, LLCs, and individuals, starting at $90."}}]},
       "priceRange": "$$",
-      "sameAs": [ "https://www.facebook.com/SheaBusinessSolutions", "https://www.linkedin.com/in/ryan-shea-6173122a7/", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/" ]
+      "sameAs": ["https://www.facebook.com/SheaBusinessSolutions", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"]
     },
     {
       "@type": "Service",
@@ -359,6 +344,12 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 .footer-preferred-source a{display:inline-flex;align-items:center;min-height:44px;}
 }
 </style>
+<link rel="stylesheet" href="/assets/site-ui.css">
+<script defer src="/assets/site-ui.js"></script>
+<meta property="og:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
 </head>
 
 <body>
@@ -411,7 +402,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener"
                 class="btn btn-primary" style="padding:0.6rem 1.3rem;font-size:0.72rem;">Schedule Meeting</a>
         </div>
-        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
             <span></span><span></span><span></span>
         </button>
     </nav>
@@ -419,8 +410,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Services <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando.html">Bookkeeping Services</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando.html">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando.html">QuickBooks ProAdvisor</a>
@@ -432,8 +423,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 </div>
             </div>
             <div class="mm-section">
-                <button class="mm-toggle" onclick="toggleMM(this)">Service Areas <span class="plus">+</span></button>
-                <div class="mm-panel">
+                <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-2">Service Areas <span class="plus">+</span></button>
+                <div class="mm-panel" id="mobile-submenu-2">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl.html">Windermere</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl.html">Kissimmee</a>
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl.html">St. Cloud</a>
@@ -489,7 +480,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <label for="hf-msg">What do you need help with? *</label>
                     <textarea id="hf-msg" name="message" rows="3" placeholder="Behind on the books, payroll, cleanup, setup..." required></textarea>
                     <button type="submit" class="hero-form-btn">Request a Free Assessment</button>
-                </form>
+                <p class="form-privacy">Read our <a href="/privacy-policy.html">Privacy Policy</a> before sending your details.</p>
+</form>
                 <div class="hero-form-success" hidden><p>Message received. We'll be in touch the same business day.</p></div>
             </aside>
             </div>
@@ -677,7 +669,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <section data-section="service-areas" class="sbs-access fade-up" aria-label="Online service delivery" style="background:var(--charcoal-mid);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:12px;padding:1.75rem;margin:2.5rem 0">
 <h2 style="color:var(--off-white);margin:0 0 1rem">QuickBooks training delivered online</h2>
 <p style="color:var(--text-light);line-height:1.8">Training takes place by video and screen sharing on your own QuickBooks file. Tell us which tasks you want to learn and which version you use. We can work through the steps together without an office visit.</p>
-<p style="color:var(--text-light);line-height:1.8">All services are delivered online. <a href="https://www.sheabusinesssolutions.com/contact.html">Arrange a consultation</a> or explore our <a href="https://www.sheabusinesssolutions.com/service-areas.html">Orlando service areas</a>.</p>
+<p style="color:var(--text-light);line-height:1.8">Services are primarily delivered online, with in person meetings available by arrangement. <a href="https://www.sheabusinesssolutions.com/contact.html">Arrange a consultation</a> or explore our <a href="https://www.sheabusinesssolutions.com/service-areas.html">Orlando service areas</a>.</p>
 </section>
 
         <!-- RELATED READING (additive) -->
@@ -750,8 +742,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.25 8.09a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.09 6.09l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
                     </svg>
-                    Call or Text Now
+                    Call now
                 </a>
+<a href="sms:+16037598547" class="btn btn-outline sbs-text-link">Text us</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener" class="btn btn-outline">Schedule a Free Meeting</a>
             </div>
         </div>
@@ -789,7 +782,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="tel:+16037598547">(603) 759-8547</a>
                 <a href="mailto:ryan@sheabusinesssolutions.com">ryan@sheabusinesssolutions.com</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Meeting</a>
-                <p style="margin-top:0.75rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Open 24 hours &middot; Call or text anytime</p>
+                <p style="margin-top:0.75rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Regular business hours</p>
             </div>
             <div class="footer-col">
                 <h3>Areas we serve</h3>
@@ -814,9 +807,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
             <div class="footer-legal">
-                <a href="https://www.sheabusinesssolutions.com/#contact">Privacy Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Cookie Policy</a>
-                <a href="https://www.sheabusinesssolutions.com/#contact">Terms of Service</a>
+                <a href="/privacy-policy.html">Privacy Policy</a>
+                <a href="/cookie-policy.html">Cookie Policy</a>
+                <a href="/terms-of-service.html">Terms of Service</a>
 
             </div>
         </div>
@@ -871,67 +864,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             document.querySelectorAll('.fade-up:not(.visible)').forEach(el => el.classList.add('fu-force', 'visible'));
         }, 600));
 
-        // Copy email to clipboard on desktop, native mailto on mobile
-        document.addEventListener("DOMContentLoaded", () => {
-            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-            if (!isMobile) {
-                document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
-                    link.addEventListener("click", (e) => {
-                        e.preventDefault();
-                        const email = link.getAttribute("href").replace("mailto:", "");
-                        navigator.clipboard.writeText(email).then(() => {
-                            showEmailTooltip(link, "Email copied to clipboard!");
-                        }).catch(err => {
-                            console.error("Failed to copy email: ", err);
-                        });
-                    });
-                });
-            }
-        });
-
-        function showEmailTooltip(element, message) {
-            let tooltip = document.createElement("div");
-            tooltip.className = "email-tooltip";
-            tooltip.innerText = message;
-
-            Object.assign(tooltip.style, {
-                position: "absolute",
-                background: "#C9A84C",
-                color: "#1A1A1A",
-                padding: "6px 12px",
-                borderRadius: "4px",
-                fontSize: "12px",
-                fontFamily: "'Jost', sans-serif",
-                fontWeight: "500",
-                boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
-                zIndex: "9999",
-                transition: "opacity 0.3s ease, transform 0.3s ease",
-                opacity: "0",
-                transform: "translateY(10px)",
-                pointerEvents: "none"
-            });
-
-            document.body.appendChild(tooltip);
-
-            const rect = element.getBoundingClientRect();
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
-
-            tooltip.style.left = `${rect.left + scrollLeft + (rect.width / 2) - (tooltip.offsetWidth / 2)}px`;
-            tooltip.style.top = `${rect.top + scrollTop - tooltip.offsetHeight - 8}px`;
-
-            requestAnimationFrame(() => {
-                tooltip.style.opacity = "1";
-                tooltip.style.transform = "translateY(0)";
-            });
-
-            setTimeout(() => {
-                tooltip.style.opacity = "0";
-                tooltip.style.transform = "translateY(-10px)";
-                setTimeout(() => tooltip.remove(), 300);
-            }, 2000);
-        }
-    </script>
+        // Email links use their native mailto action.
+</script>
     <script>
     (function () {
         var f = document.querySelector('.hero-lead-form');

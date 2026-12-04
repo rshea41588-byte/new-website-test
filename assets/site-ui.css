@@ -1,0 +1,20 @@
+[hidden] { display: none !important; }
+.mobile-menu { max-height: calc(100dvh - 80px); overflow-y: auto; padding-bottom: 6rem; }
+.form-privacy { font-size: .85rem; line-height: 1.5; margin: .75rem 0; }
+.form-privacy a { color: var(--gold, #C99A2E); text-decoration: underline; }
+.nav-phone { white-space: nowrap; flex-shrink: 0; }
+.audit-table-wrap { overflow-x: auto; }
+.audit-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
+.audit-table th, .audit-table td { border: 1px solid var(--border, #858585); padding: .8rem; text-align: left; vertical-align: top; }
+@media (max-width: 768px) {
+    body input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+    body textarea, body select { font-size: max(16px, 1rem) !important; }
+    .footer-legal { flex-wrap: wrap; justify-content: center; }
+}
+@media (max-width: 390px) {
+    #mainNav { padding-left: .65rem; padding-right: .65rem; gap: .4rem; }
+    #mainNav .nav-logo img { width: 118px; height: auto; }
+    #mainNav .nav-cta { gap: .35rem; }
+    #mainNav .nav-phone { font-size: .75rem; letter-spacing: 0; gap: .2rem; }
+    #mainNav .hamburger { flex-shrink: 0; }
+}

@@ -333,6 +333,18 @@
     {
       "source": "/small-business-tax-prep-orlando.html",
       "destination": "/pages/services/small-business-tax-prep-orlando.html"
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/pages/general/privacy-policy.html"
+    },
+    {
+      "source": "/cookie-policy.html",
+      "destination": "/pages/general/cookie-policy.html"
+    },
+    {
+      "source": "/terms-of-service.html",
+      "destination": "/pages/general/terms-of-service.html"
     }
   ]
 }

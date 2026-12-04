@@ -1,0 +1,47 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/bookkeeping-services-orlando.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/bookkeeping-lake-nona-fl.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/flat-rate-bookkeeping-orlando.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/tax-prep-cost-orlando.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/Blog/how-much-does-bookkeeping-cost-orlando.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    },
+    {
+      "route": "/Blog/small-business-bookkeeping-orlando.html",
+      "keyboard_menu": "pass",
+      "mobile_form_text": "pass",
+      "overflow": false
+    }
+  ],
+  "javascript_errors": []
+}
