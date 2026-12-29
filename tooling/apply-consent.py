@@ -42,6 +42,9 @@ def main():
     for path in files:
         original = path.read_bytes()
         text = original.decode('utf-8')
+        if any(marker in text.lower() for marker in ('bvg_lead_pending', 'bv-attr.js', 'callrail.com',
+                'phone-click.php', 'googletagmanager.com', 'oaiq.min.js', '/api/lead-log')):
+            raise ValueError(f'{path}: use the shared measurement and form scripts before applying consent')
         if 'id="Cookiebot"' not in text and '/assets/site-consent.js' not in text and not any(marker in text for marker in ('googletagmanager.com', 'oaiq.min.js', 'cdn.callrail.com')):
             continue
         if 'id="Cookiebot"' not in text and '/assets/site-consent.js' not in text:
@@ -66,13 +69,6 @@ def main():
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/cormorant-garamond-400-latin.woff2') format('woff2')}
 </style>
 </head>''')
-            if 'window.sbsPendingLead = raw;' not in text:
-                text = text.replace('sessionStorage.removeItem(\'bvg_lead_pending\');',
-                                    'window.sbsPendingLead = raw;\n            sessionStorage.removeItem(\'bvg_lead_pending\');')
-            text = text.replace('&& sessionStorage.getItem("bvg_lead_pending")) lead("form");',
-                                '&& (sessionStorage.getItem("bvg_lead_pending") || window.sbsPendingLead)) lead("form");')
-            text = text.replace("if (!sessionStorage.getItem('bvg_lead_pending')) return;",
-                                "if (!(sessionStorage.getItem('bvg_lead_pending') || window.sbsPendingLead)) return;")
         result = text.encode('utf-8')
         if result != original:
             path.write_bytes(result)

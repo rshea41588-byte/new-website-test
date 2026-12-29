@@ -1,0 +1,18 @@
+body { background: #141414; color: #edece7; }
+header, main, footer { max-width: 46rem; padding-inline: clamp(1.1rem, 5vw, 2.25rem); }
+header { border-bottom: 1px solid #49453b; }
+header a { font-weight: 650; text-decoration: none; }
+h1 { margin: .65rem 0 0; font: 500 clamp(2.3rem, 7vw, 3.8rem)/1.12 Georgia, serif; }
+h2 { margin: 2.1rem 0 .65rem; color: #f5f2ec; font-size: 1.4rem; }
+h3 { color: #e5c776; font-size: 1.1rem; }
+p, li { overflow-wrap: anywhere; }
+li + li { margin-top: .75rem; }
+ul { padding-left: 1.4rem; }
+.policy-date { margin: .85rem 0 1.65rem; color: #c5c2b8; font-size: .925rem; }
+a { text-underline-offset: .18em; }
+a:hover, a:focus-visible { color: white; }
+code { font-size: 1em; color: #f4d782; }
+main .sbs-cookie-settings { font-size: .98rem; padding: .65rem 1.15rem; border: 1px solid #c9a84c; border-radius: 6px; color: #f5d88c; }
+main .sbs-cookie-settings:hover { background: #3a3321; }
+footer { border-color: #49453b; padding-bottom: 3rem; }
+footer .sbs-cookie-settings { font-size: 1rem; padding: .25rem 0; text-decoration: underline; color: #e2ba57; }
