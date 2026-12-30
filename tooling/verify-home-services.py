@@ -27,29 +27,21 @@ def selected(p, key):
 
 def check_portrait(p):
     ring = p.locator('.hero-badge-ring')
-    toggle = p.locator('.hero-orbit-toggle')
-
-    def check_running():
-        p.get_by_role('button', name='Pause portrait animation').wait_for()
-        assert ring.evaluate('el => getComputedStyle(el).animationDuration') == '14s'
+    assert p.locator('.hero-badge-wrap button, .hero-badge-wrap [role="button"]').count() == 0
+    for motion in ('reduce', 'no-preference'):
+        p.emulate_media(reduced_motion=motion)
+        assert ring.evaluate("""el => {
+            const style = getComputedStyle(el);
+            return style.animationDuration === '14s' && style.animationIterationCount === 'infinite'
+                && style.animationPlayState === 'running';
+        }""")
         start = ring.evaluate('el => getComputedStyle(el).transform')
         p.wait_for_function("""start =>
             getComputedStyle(document.querySelector('.hero-badge-ring')).transform !== start
         """, arg=start)
         assert p.locator('.hero-img-frame, .hero-stars-tag, .hero-badge-tag').evaluate_all(
             "els => els.every(el => getComputedStyle(el).transform === 'none')")
-
-    # These pages load with reduced motion. An explicit choice can start the ring.
-    assert ring.evaluate("el => getComputedStyle(el).animationPlayState === 'paused'")
-    assert toggle.get_attribute('aria-label') == 'Play portrait animation'
-    click(toggle)
-    check_running()
-    toggle.press('Space')
-    assert ring.evaluate("el => getComputedStyle(el).animationPlayState === 'paused'")
-    p.emulate_media(reduced_motion='no-preference')
-    check_running()
     p.emulate_media(reduced_motion='reduce')
-    p.get_by_role('button', name='Play portrait animation').wait_for()
 
 
 def check_picker(browser, width, height):

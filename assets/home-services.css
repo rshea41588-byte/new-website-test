@@ -109,32 +109,6 @@
     box-shadow: 0 0 12px #c9a84ce6, 0 0 4px #ffffffb3;
 }
 @keyframes hero-orbit { to { transform: rotate(360deg); } }
-.hero-orbit-toggle {
-    position: absolute;
-    top: 0;
-    right: 0;
-    display: grid;
-    place-items: center;
-    width: 2.5rem;
-    height: 2.5rem;
-    border-radius: 50%;
-    border: 1px solid var(--border-strong);
-    background: #222221;
-    color: var(--gold-light);
-    cursor: pointer;
-}
-.hero-orbit-toggle::before { content: ""; box-sizing: content-box; width: 4px; height: 12px; border-inline: 3px solid; }
-.hero-orbit-toggle.is-paused::before {
-    margin-left: 3px;
-    width: 0;
-    height: 0;
-    border: 7px solid transparent;
-    border-left: 11px solid;
-    border-right: 0;
-}
-@media (hover: hover) and (pointer: fine) {
-    .hero-badge-wrap:not(:hover) .hero-orbit-toggle:not(.is-paused):not(:focus-visible) { opacity: 0; }
-}
 .hero-img-frame { position: absolute; inset: 5%; overflow: hidden; border-radius: 50%; border: 2px solid var(--border-strong); box-shadow: 0 22px 58px #0007; }
 .hero-img-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .hero-stars-tag, .hero-badge-tag {
@@ -383,7 +357,6 @@ main .more-services a { color: #e2e1d9; font-weight: 400; text-decoration: none;
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .hero-badge-ring { animation-play-state: paused; }
     #home .btn, #services .btn, #pricing .btn { transition: none; }
     #home .btn:hover, #services .btn:hover, #pricing .btn:hover { transform: none; }
 }
