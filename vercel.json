@@ -101,8 +101,18 @@
       "permanent": true
     },
     {
+      "source": "/Blog/2026-business-mileage-rate-change.html",
+      "destination": "/Blog/2026-business-mileage-rate-change",
+      "permanent": true
+    },
+    {
       "source": "/Blog/529-plan-vs-trump-account-florida.html",
       "destination": "/Blog/529-plan-vs-trump-account-florida",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/529-withdrawals-american-opportunity-tax-credit.html",
+      "destination": "/Blog/529-withdrawals-american-opportunity-tax-credit",
       "permanent": true
     },
     {
@@ -196,6 +206,11 @@
       "permanent": true
     },
     {
+      "source": "/Blog/january-2027-estimated-tax-payment.html",
+      "destination": "/Blog/january-2027-estimated-tax-payment",
+      "permanent": true
+    },
+    {
       "source": "/Blog/job-costing-for-contractors-quickbooks-online.html",
       "destination": "/Blog/job-costing-for-contractors-quickbooks-online",
       "permanent": true
@@ -218,6 +233,11 @@
     {
       "source": "/Blog/qbi-deduction-2026-small-business.html",
       "destination": "/Blog/qbi-deduction-2026-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/qualified-overtime-deduction-w2-code-tt.html",
+      "destination": "/Blog/qualified-overtime-deduction-w2-code-tt",
       "permanent": true
     },
     {
@@ -248,6 +268,16 @@
     {
       "source": "/Blog/quickbooks-setup-apopka-florida-sales-tax.html",
       "destination": "/Blog/quickbooks-setup-apopka-florida-sales-tax",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/rental-property-qbi-safe-harbor-250-hours.html",
+      "destination": "/Blog/rental-property-qbi-safe-harbor-250-hours",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/section-179-vs-bonus-depreciation-equipment.html",
+      "destination": "/Blog/section-179-vs-bonus-depreciation-equipment",
       "permanent": true
     },
     {
@@ -900,8 +930,16 @@
       "destination": "/Blog/1099-vs-w2-employee-florida-small-business.html"
     },
     {
+      "source": "/Blog/2026-business-mileage-rate-change",
+      "destination": "/Blog/2026-business-mileage-rate-change.html"
+    },
+    {
       "source": "/Blog/529-plan-vs-trump-account-florida",
       "destination": "/Blog/529-plan-vs-trump-account-florida.html"
+    },
+    {
+      "source": "/Blog/529-withdrawals-american-opportunity-tax-credit",
+      "destination": "/Blog/529-withdrawals-american-opportunity-tax-credit.html"
     },
     {
       "source": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks",
@@ -976,6 +1014,10 @@
       "destination": "/Blog/how-to-record-retainage-construction-bookkeeping.html"
     },
     {
+      "source": "/Blog/january-2027-estimated-tax-payment",
+      "destination": "/Blog/january-2027-estimated-tax-payment.html"
+    },
+    {
       "source": "/Blog/job-costing-for-contractors-quickbooks-online",
       "destination": "/Blog/job-costing-for-contractors-quickbooks-online.html"
     },
@@ -994,6 +1036,10 @@
     {
       "source": "/Blog/qbi-deduction-2026-small-business",
       "destination": "/Blog/qbi-deduction-2026-small-business.html"
+    },
+    {
+      "source": "/Blog/qualified-overtime-deduction-w2-code-tt",
+      "destination": "/Blog/qualified-overtime-deduction-w2-code-tt.html"
     },
     {
       "source": "/Blog/quickbooks-cleanup-before-tax-season-orlando",
@@ -1018,6 +1064,14 @@
     {
       "source": "/Blog/quickbooks-setup-apopka-florida-sales-tax",
       "destination": "/Blog/quickbooks-setup-apopka-florida-sales-tax.html"
+    },
+    {
+      "source": "/Blog/rental-property-qbi-safe-harbor-250-hours",
+      "destination": "/Blog/rental-property-qbi-safe-harbor-250-hours.html"
+    },
+    {
+      "source": "/Blog/section-179-vs-bonus-depreciation-equipment",
+      "destination": "/Blog/section-179-vs-bonus-depreciation-equipment.html"
     },
     {
       "source": "/Blog/small-business-bookkeeping-orlando",
