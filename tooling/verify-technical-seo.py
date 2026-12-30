@@ -88,6 +88,11 @@ class Page(HTMLParser):
 
 
 def main():
+    # Reject obsolete reporting and sharing code even if it is hidden behind consent.
+    for script in (ROOT / 'assets').glob('*.js'):
+        text = script.read_text(encoding='utf-8').lower()
+        assert not any(marker in text for marker in ('bloomview', 'g-lydbn7kgbn', '/api/lead-log', 'agency_permission', 'sbs-share')), script
+    assert not (ROOT / 'api/lead-log.js').exists()
     xml = ElementTree.parse(ROOT / 'sitemap.xml')
     addresses = [node.text for node in xml.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
     modified = {item.find('{*}loc').text: date.fromisoformat(item.find('{*}lastmod').text) for item in xml.getroot()}
@@ -103,10 +108,10 @@ def main():
         assert page.canonical == [address], f'Canonical conflict on {address}'
         assert page.og_urls == [address], f'Social URL mismatch on {address}'
         assert not page.insecure_embeds, f'Check automatic iframe on {address}'
-        assert not re.search(r'fonts\.(googleapis|gstatic)\.com|bvg_lead_pending|bv-attr\.js|callrail\.com', text, re.I), address
+        assert not re.search(r'fonts\.(googleapis|gstatic)\.com|bvg_lead_pending|bv-attr\.js|callrail\.com|bloomview|/api/lead-log|G-LYDBN7KGBN', text, re.I), address
         if page.form_count:
             assert '/assets/site-forms.js' in text and text.count('class="form-privacy"') == page.form_count, address
-            assert text.count('class="sbs-share" hidden') == page.form_count - page.tax_count, address
+            assert 'sbs-share' not in text and 'agency_permission' not in text, address
             assert not page.tax_count or '/assets/site-measurement.js' not in text, address
         copy = ' '.join(unescape(re.sub('<[^>]+>', ' ', text)).split())
         assert not re.search(r'(?:\bcleanup(?: work)? (?:is )?quoted flat|flat cleanup quote|'

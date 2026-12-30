@@ -51,13 +51,17 @@ try:
         status, headers, _ = request(alias + '?ref=test')
         assert status == 308 and headers['Location'] == clean + '?ref=test'
         assert request(clean)[0] == 200
-    for asset in ['/google6fb6dbc31d8bbc9a.html', '/6e2bb6923e0d1808deab92ba79f8cef4.txt',
+    # Check the current IndexNow verification file without pinning a particular key.
+    keys = [p for p in ROOT.glob('*.txt') if len(p.stem) == 32]
+    assert len(keys) == 1 and keys[0].read_text().strip() == keys[0].stem
+    for asset in ['/' + keys[0].name,
                   '/images/logo_header_440.webp', '/assets/site-ui.js', '/thank-you/']:
         assert request(asset)[0] == 200, asset
     for missing in ['/clean-route-missing', '/clean-route-missing.html', '/docs/file-organization.md',
                     '/Blog/first-month-after-quickbooks-cleanup-orlando.html']:
         assert request(missing)[0] == 404, missing
-    assert preview.redirect_for('/api/lead-log') is None
+    for retired in ['/api/lead-log', '/google6fb6dbc31d8bbc9a.html', '/6e2bb6923e0d1808deab92ba79f8cef4.txt']:
+        assert request(retired)[0] == 404, retired
 finally:
     connection.close()
     server.shutdown()
@@ -118,7 +122,9 @@ with tempfile.TemporaryDirectory(prefix='shea-clean-urls-') as directory:
         raise AssertionError('Publisher accepted a legacy canonical')
     for invalid, expected in [
         (source.replace('"@context":', '"@context": "https://schema.org", "@context":', 1), 'Duplicate structured data property'),
-        (source.replace('/assets/site-consent.js', '/assets/bv-attr.js'), 'PRIVACY GATE FAIL')
+        (source.replace('/assets/site-consent.js', '/assets/bv-attr.js'), 'PRIVACY GATE FAIL'),
+        (source + '<script>fetch("/api/lead-log")</script>', 'PRIVACY GATE FAIL'),
+        (source + '<label class="sbs-share"></label>', 'PRIVACY GATE FAIL')
     ]:
         assert invalid != source
         queued.write_text(invalid, encoding='utf-8')

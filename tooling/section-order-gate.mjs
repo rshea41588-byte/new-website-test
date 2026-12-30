@@ -5,19 +5,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { listMainPages } from './site-pages.mjs';
-
 const RANK = {
-  'hero': 10, 'trust': 20, 'services': 30, 'offer': 40, 'how-it-works': 50,
+  'hero': 10, 'trust': 20, 'services': 30, 'health-check': 35, 'offer': 40, 'how-it-works': 50,
   'article': 55, 'reviews': 60, 'case-studies': 65, 'who-we-are': 70,
   'about-business': 75, 'service-areas': 80, 'directions': 85,
   'related-services': 88, 'local-resources': 90, 'faq': 95,
   'tax-crosslink': 97, 'contact': 99
 };
-
 const files = listMainPages()
-  .filter(f => !['preview-home.html', 'google6fb6dbc31d8bbc9a.html'].includes(path.basename(f)))
+  .filter(f => path.basename(f) !== 'preview-home.html')
   .map(f => path.relative('.', f));
-
 let failures = [];
 for (const f of files) {
   const src = fs.readFileSync(f, 'utf8');
@@ -37,7 +34,6 @@ for (const f of files) {
     }
   }
 }
-
 if (failures.length) {
   console.error(`SECTION ORDER GATE FAILED (${failures.length}):`);
   failures.forEach(l => console.error('  ' + l));

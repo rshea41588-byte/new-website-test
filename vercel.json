@@ -531,6 +531,11 @@
       "permanent": true
     },
     {
+      "source": "/quickbooks-health-check.html",
+      "destination": "/quickbooks-health-check",
+      "permanent": true
+    },
+    {
       "source": "/quickbooks-proadvisor-cost-orlando.html",
       "destination": "/quickbooks-proadvisor-cost-orlando",
       "permanent": true
@@ -700,6 +705,10 @@
     {
       "source": "/payroll-services-cost-orlando",
       "destination": "/pages/guides/payroll-services-cost-orlando.html"
+    },
+    {
+      "source": "/quickbooks-health-check",
+      "destination": "/pages/guides/quickbooks-health-check.html"
     },
     {
       "source": "/quickbooks-proadvisor-cost-orlando",

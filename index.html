@@ -278,12 +278,12 @@
 <style>nav.breadcrumb{position:static;height:auto;padding:0;background:none;backdrop-filter:none;border-bottom:none;z-index:auto}.sbs-blog table{background:#fff}.sbs-blog tbody td{color:#1a1a1a}body .sbs-blog p.cap{color:#f5f2ec}main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-related a:not([class]),footer a:not([class]){color:var(--gold,#C9A84C)}.article-body a:not([class]),.sbs-blog a:not([class]),main .tax-crosslink a:not([class]){text-decoration:underline;text-underline-offset:2px}</style>
 <link rel="preload" as="image" href="images/ryan_hero.webp" imagesrcset="images/ryan_hero-480.webp 480w, images/ryan_hero-640.webp 640w, images/ryan_hero.webp 900w" imagesizes="(max-width:1024px) 260px, 340px" type="image/webp" fetchpriority="high">
 <style>@media (max-width:768px){.footer-col ul{gap:0}.footer-col ul li a{display:block;padding:9px 0}.footer-col a{padding:9px 0;margin-bottom:0}.footer-social a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px}nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px}.back-to-blog a{padding:10px 0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:10px}}</style>
-<style>.hero-copy{min-width:0}.hero-lead-form{display:block}.hero-lead-form[hidden]{display:none}.form-rating{align-items:center}.form-proof{font-style:normal}.bv-jobline{display:block}.sbs-entity-facts,.sbs-directions,.sbs-reviews-band,.sbs-closing-form,.sbsfaq,.sbsfaq-item,.stat-item,.sbs-area-map,.footer-brand,.tldr-eyebrow,.bvcalc-disclaimer,.sbs-access{box-sizing:border-box}</style>
+<style>.hero-copy{min-width:0}.hero-lead-form{display:block}.hero-lead-form[hidden]{display:none}.form-rating{align-items:center}.form-proof{font-style:normal}.sbs-jobline{display:block}.sbs-entity-facts,.sbs-directions,.sbs-reviews-band,.sbs-closing-form,.sbsfaq,.sbsfaq-item,.stat-item,.sbs-area-map,.footer-brand,.tldr-eyebrow,.bvcalc-disclaimer,.sbs-access{box-sizing:border-box}</style>
 <style>main>section[data-section="service-areas"]{background:var(--charcoal)!important}main>section[data-section="faq"]{background:var(--charcoal-mid)!important}#services .services-grid .service-card{cursor:pointer}#services .services-grid .service-card h3 a::after{content:"";position:absolute;inset:0;z-index:1}</style>
 
 <style id="ui-pr-20261005">@media(max-width:768px){.hero-actions{order:4}.hero-form{order:5}.hero-badge-wrap{order:6}}@media(max-width:1024px){.about-grid .about-img-wrap{order:2}}#services .section-header p{text-align:left}.hero-stats .stat-item{border:1px solid rgba(201,168,76,.35);background:rgba(201,168,76,.08);border-radius:14px;padding:.75rem 1rem}.trust-item{border:1px solid rgba(201,168,76,.35);background:rgba(201,168,76,.08);border-radius:999px;padding:.35rem .8rem}.trust-dot{display:none}.trust-bar+#services,#resources+#faq,#service-areas+#case-studies{border-top:1px solid rgba(201,168,76,.18);padding-top:7.5rem!important}@media(max-width:768px){.trust-bar+#services,#resources+#faq,#service-areas+#case-studies{padding-top:5.5rem!important}}</style>
-<style id="bv-qa-2026-10-16">
-/* Bloomview design QA 2026-10-16: layout only, no copy changed */
+<style id="sbs-qa-2026-10-16">
+
 h1,h2,h3{text-wrap:balance}
 @media (max-width:900px){#contact .contact-grid>*{min-width:0}#contact .contact-left a{overflow-wrap:anywhere}}
 @media (max-width:768px){#case-studies{padding-left:20px!important;padding-right:20px!important}}
@@ -452,6 +452,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                         </svg>
                         Schedule a Meeting
                     </a>
+                    <a class="sbs-health-link" href="/quickbooks-health-check">Take the free QuickBooks Health Check <span aria-hidden="true">&rarr;</span></a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat-item">
@@ -479,7 +480,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                         <input type="email" name="email" placeholder="Email" aria-label="Email" required autocomplete="email">
                     </div>
                     <p class="form-privacy">Web3Forms delivers this request to us. Leave out tax IDs, bank details and other sensitive information. <a href="/privacy-policy">Privacy Policy</a></p>
-                    <label class="sbs-share" hidden><input type="checkbox" autocomplete="off" disabled><span>This is a non-tax inquiry. I agree to share my name, phone number and email with Bloomview Growth to measure marketing results (optional).</span></label>
                     <button type="submit" class="btn btn-primary hero-form-submit">Request a Free Consultation
                         &rarr;</button>
 </form>
@@ -617,6 +617,31 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                         QuickBooks matches your actual accounts every month.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section data-section="health-check" id="health-check" aria-labelledby="health-check-title">
+        <div class="section-inner">
+            <div class="health-intro">
+                <span class="section-label">Free self-assessment</span>
+                <h2 id="health-check-title">Are your QuickBooks <span class="gold">actually correct?</span></h2>
+                <p>Answer 10 questions about your books. In about two minutes, you’ll have a printable checklist of what to review first.</p>
+                <a class="btn btn-primary" href="/quickbooks-health-check">Take the free Health Check
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+                </a>
+                <small>No email or QuickBooks sign-in required.</small>
+            </div>
+            <figure class="health-example">
+                <figcaption>
+                    <svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M8 5H5v16h14V5h-3M9 3h6v4H9zM8 12l2.5 2.5L16 10"/></svg>
+                    Sample results
+                </figcaption>
+                <ul>
+                    <li>Reconciliation <span>Review</span></li>
+                    <li>Customer deposits <span>Verify</span></li>
+                    <li>Vendor bills <span>On track</span></li>
+                </ul>
+            </figure>
         </div>
     </section>
 
@@ -1250,7 +1275,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                                 required aria-label="Message"></textarea>
                         </div>
                         <p class="form-privacy">Web3Forms delivers this request to us. Leave out tax IDs, bank details and other sensitive information. <a href="/privacy-policy">Privacy Policy</a></p>
-                        <label class="sbs-share" hidden><input type="checkbox" autocomplete="off" disabled><span>This is a non-tax inquiry. I agree to share my name, phone number and email with Bloomview Growth to measure marketing results (optional).</span></label>
                         <button type="submit" class="form-submit">Request a Free Consultation &rarr;</button>
 </form>
                     </form>

@@ -43,7 +43,8 @@ def main():
         original = path.read_bytes()
         text = original.decode('utf-8')
         if any(marker in text.lower() for marker in ('bvg_lead_pending', 'bv-attr.js', 'callrail.com',
-                'phone-click.php', 'googletagmanager.com', 'oaiq.min.js', '/api/lead-log')):
+                'phone-click.php', 'googletagmanager.com', 'oaiq.min.js', '/api/lead-log',
+                'bloomview', 'sbs-share', 'g-lydbn7kgbn')):
             raise ValueError(f'{path}: use the shared measurement and form scripts before applying consent')
         if 'id="Cookiebot"' not in text and '/assets/site-consent.js' not in text and not any(marker in text for marker in ('googletagmanager.com', 'oaiq.min.js', 'cdn.callrail.com')):
             continue

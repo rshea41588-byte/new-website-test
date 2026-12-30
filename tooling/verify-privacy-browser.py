@@ -3,7 +3,7 @@ import json
 import mimetypes
 from xml.etree import ElementTree
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, unquote, urlsplit
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,15 +71,20 @@ def check_categories(browser):
     p.goto(BASE + '/')
     p.locator('.cm').wait_for()
     assert p.locator('.cm').bounding_box()['height'] < 245
+    assert 'hashed contact details' in p.locator('.cm').inner_text()
     assert not requests
     button(p, '.cm', 'Necessary only')
     assert categories(p) == {'necessary'}
     assert not requests
     p.locator('.sbs-cookie-settings').click()
+    p.locator('.pm').wait_for()
+    assert 'automatic advanced matching' in p.locator('.pm').text_content().lower()
     p.locator('.pm input[name="cc-analytics"]').evaluate('(input) => input.click()')
     button(p, '.pm', 'Save preferences')
     p.wait_for_function("document.querySelector('script[src*=googletagmanager]')")
     assert categories(p) == {'necessary', 'analytics'}
+    assert p.evaluate("dataLayer.filter(a=>a[0]==='config').map(a=>a[1])") == ['G-CFY1VTMLRK']
+    assert p.locator('script[src*=googletagmanager]').get_attribute('src').endswith('?id=G-CFY1VTMLRK')
     assert not calls(requests, 'oaiq.min.js')
     assert not p.locator('iframe[data-sbs-map-src][src]').count()
     p.get_by_role('button', name='Allow Google Maps').first.click()
@@ -112,6 +117,7 @@ def check_categories(browser):
     receipts = [json.loads(body) for body in calls(requests, '/api/consent')]
     assert receipts and all(set(r) == {'id','language','revision','categories'} for r in receipts)
     assert receipts[-1]['categories'] == ['necessary'], receipts
+    assert all(r['revision'] == 4 for r in receipts)
     assert not errors, errors
     p.context.close()
 
@@ -161,16 +167,22 @@ def check_forms(browser):
     p.goto(BASE + '/')
     button(p, '.cm', 'Accept all')
     form = p.locator('#heroForm')
-    assert not form.locator('.sbs-share input').is_checked()
+    assert not form.locator('.sbs-share').count()
     submit(p, form)
-    assert len(calls(requests, 'web3forms.com/submit')) == 1
+    assert len(calls(requests, 'api.web3forms.com/submit')) == 1
+    assert all(url in {'api.web3forms.com/submit', 'www.sheabusinesssolutions.com/api/consent',
+                       'www.googletagmanager.com/gtag/js', 'bzrcdn.openai.com/sdk/oaiq.min.js'}
+               for url, _, _ in requests), requests
     assert not calls(requests, '/api/lead-log')
     p.evaluate("""() => {
         localStorage.setItem('bv_ft', 'old');
         sessionStorage.setItem('bvg_lead_pending','old');
+        localStorage.setItem('bvg_ft','old');
+        document.cookie = 'bv_ft=old; Path=/';
     }""")
     p.reload()
-    assert not p.evaluate("localStorage.getItem('bv_ft') || sessionStorage.getItem('bvg_lead_pending')")
+    assert not p.evaluate("localStorage.getItem('bv_ft') || sessionStorage.getItem('bvg_lead_pending') || localStorage.getItem('bvg_ft')")
+    assert 'bv_ft' not in {c['name'] for c in p.context.cookies()}
     assert not calls(requests, '/api/lead-log')
     for path in ['/?email=someone%40example.invalid', '/tax-winter-park-fl', '/privacy-policy', '/cookie-policy', '/terms-of-service']:
         p.goto(BASE + path)
@@ -180,32 +192,38 @@ def check_forms(browser):
 
     p, requests, errors, failed = local_page(browser)
     p.goto(BASE + '/')
-    button(p, '.cm', 'Necessary only')
-    form = p.locator('#contactForm')
-    for service in ('Tax Preparation','Multiple Services','Not Sure Yet'):
-        form.locator('select').select_option('Monthly Bookkeeping')
-        form.locator('.sbs-share input').check()
-        form.locator('select').select_option(service)
-        assert form.locator('.sbs-share input').is_disabled()
-        assert not form.locator('.sbs-share input').is_checked()
-    submit(p, form)
-    assert not calls(requests, '/api/lead-log')
+    button(p, '.cm', 'Accept all')
+    # Capture our own event calls before the thank-you navigation, using the stub SDK.
+    p.add_init_script("""window.addEventListener('pagehide', () => {
+        if (!window.oaiq) return;
+        const actions = window.oaiq.q.filter(a => a[0] === 'measure').map(a => a[1]);
+        sessionStorage.setItem('test_events', JSON.stringify(actions));
+    })""")
+    for value in ('Tax Preparation', 'Multiple Services', 'Not Sure Yet', 'Monthly Bookkeeping'):
+        p.goto(BASE + '/')
+        form = p.locator('#contactForm')
+        form.locator('select').select_option(value)
+        submit(p, form)
+        expected = ['lead_created'] if value == 'Monthly Bookkeeping' else []
+        assert p.evaluate("JSON.parse(sessionStorage.getItem('test_events'))") == expected, value
     p.goto(BASE + '/contact')
     form = p.locator('form')
-    form.locator('.sbs-share input').check()
     form.locator('textarea').fill('Help with my tax return')
-    assert form.locator('.sbs-share input').is_disabled()
     submit(p, form)
+    assert p.evaluate("JSON.parse(sessionStorage.getItem('test_events'))") == []
     assert not calls(requests, '/api/lead-log')
     p.goto(BASE + '/')
     form = p.locator('#heroForm')
-    form.locator('.sbs-share input').check()
     failed.add('delivery')
     submit(p, form, False)
     assert not calls(requests, '/api/lead-log')
-    failed.clear()
-    requests.clear()
-    count = offered = 0
+    assert not p.evaluate("oaiq.q.some(a=>a[0]==='measure')")
+    assert not errors, errors
+    p.context.close()
+    p, requests, errors, _ = local_page(browser)
+    p.goto(BASE + '/')
+    button(p, '.cm', 'Necessary only')
+    count = tax_count = 0
     urls = [node.text for node in ElementTree.parse(ROOT/'sitemap.xml').findall('.//{*}loc')]
     for url in urls:
         p.goto(url)
@@ -218,31 +236,41 @@ def check_forms(browser):
             if i:
                 p.goto(url)
             form = p.locator('form').nth(i)
-            tax = form.get_attribute('data-tax-inquiry') is not None
-            checkbox = form.locator('.sbs-share input')
-            assert form.locator('.form-privacy').count(), url
-            if tax:
-                assert not checkbox.count(), url
-            else:
-                assert checkbox.is_visible() and not checkbox.is_checked(), url
-                checkbox.evaluate('el=>el.click()')
-                offered += 1
+            tax_count += int(form.get_attribute('data-tax-inquiry') is not None)
+            assert form.get_attribute('action') == 'https://api.web3forms.com/submit', url
+            assert form.locator('.form-privacy').count() == 1, url
+            assert not form.locator('.sbs-share, [name=cc], [name=bcc], [name=agency_permission]').count(), url
             count += 1
             submit(p, form)
-            copies = calls(requests, '/api/lead-log')
-            emails = calls(requests, 'web3forms.com/submit')
-            assert len(emails) == count and len(copies) == offered, url
-            assert ('agency_permission' in emails[-1]) == (not tax), url
-            if not tax:
-                body = json.loads(copies[-1])
-                assert set(body) in ({'permission','agreed','language','name','phone'}, {'permission','agreed','language','name','phone','email'})
-                assert body['agreed'] is True and body['permission'] == 'non-tax-contact-2026-12-29'
-                assert body['name'] == 'Test Person'
-            assert not errors, (url,errors)
-    assert not [url for url, _, _ in requests if not url.endswith(('web3forms.com/submit','/api/lead-log'))]
-    assert all(origin==BASE for _,_,origin in requests)
-    print(f'{len(urls)} pages, {count} simulated form deliveries, {offered} separate opt-ins and {count-offered} dedicated tax forms passed.', flush=True)
+            emails = calls(requests, 'api.web3forms.com/submit')
+            assert len(emails) == count and len(requests) == count, url
+            assert 'agency_permission' not in emails[-1] and 'Test Person' in emails[-1], url
+            assert not errors, (url, errors)
+    assert all(origin == BASE for _, _, origin in requests)
+    print(f'{len(urls)} pages, {count} simulated single deliveries including {tax_count} dedicated tax forms, no secondary copies.', flush=True)
     p.context.close()
+
+
+def check_old_consent(browser):
+    # An old choice predates the new measurement destination and matching notice.
+    p, requests, errors, _ = local_page(browser)
+    p.goto(BASE + '/')
+    button(p, '.cm', 'Accept all')
+    p.wait_for_function('!!window.oaiq')
+    cookie = next(c for c in p.context.cookies() if c['name'] == 'sbs_cookie_consent')
+    value = json.loads(unquote(cookie['value']))
+    assert value['revision'] == 4
+    value['revision'] = 2
+    cookie['value'] = quote(json.dumps(value, separators=(',', ':')))
+    p.context.add_cookies([cookie, {'name': '_ga_sample', 'value': 'old-test', 'url': BASE + '/'}])
+    requests.clear()
+    p.reload()
+    p.locator('.cm').wait_for()
+    assert not requests and not errors, (requests, errors)
+    assert not p.locator('script[src*=googletagmanager],script[src*=bzrcdn]').count()
+    assert not any(c['name'].startswith('_ga') for c in p.context.cookies())
+    p.context.close()
+    print('A previous notice version needs a fresh choice and stale analytics cookies are cleared.', flush=True)
 
 
 def check_signals(browser):
@@ -252,7 +280,7 @@ def check_signals(browser):
         button(p, '.cm', 'Allow maps')
         assert categories(p) == {'necessary','external'}
         assert not p.evaluate('!!window.oaiq')
-        assert p.locator('#heroForm .sbs-share input').is_disabled()
+        assert not p.locator('.sbs-share').count()
         submit(p, p.locator('#heroForm'))
         assert not calls(requests, '/api/lead-log')
         assert not calls(requests, 'gtag/js')
@@ -260,15 +288,20 @@ def check_signals(browser):
         p.context.close()
     p, requests, errors, _ = local_page(browser, 320, 568)
     p.goto(BASE + '/servicios-de-contabilidad-orlando')
-    button(p, '.cm', 'Solo necesarias')
+    p.locator('.cm').wait_for()
+    assert 'datos de contacto en forma de hash' in p.locator('.cm').text_content()
+    button(p, '.cm', 'Preferencias')
+    p.locator('.pm').wait_for()
+    assert 'coincidencia avanzada automática' in p.locator('.pm').text_content()
+    button(p, '.pm', 'Solo necesarias')
     form = p.locator('form')
     form.locator('textarea').fill('Necesito ayuda con mis impuestos')
-    assert form.locator('.sbs-share input').is_disabled()
+    assert not form.locator('.sbs-share').count()
     assert not requests and not errors
     p.context.close()
     p, requests, errors, _ = local_page(browser, js=False)
     p.goto(BASE + '/')
-    assert not p.locator('.sbs-share').first.is_visible()
+    assert not p.locator('.sbs-share').count()
     assert p.locator('h1').is_visible() and not requests
     p.context.close()
     print('GPC, DNT, Spanish and disabled JavaScript passed.', flush=True)
@@ -278,6 +311,7 @@ if __name__ == '__main__':
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         check_categories(browser)
+        check_old_consent(browser)
         check_signals(browser)
         check_forms(browser)
         browser.close()

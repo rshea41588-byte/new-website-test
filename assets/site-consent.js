@@ -3,7 +3,7 @@
     const cc = window.CookieConsent;
     const es = document.documentElement.lang.startsWith('es');
     const restricted = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
-    const revision = restricted ? 3 : 2;
+    const revision = restricted ? 5 : 4;
     const maps = document.querySelectorAll('iframe[data-sbs-map-src]');
     const categories = { necessary: { enabled: true, readOnly: true } };
     const analyticsKeys = /^(_ga(?:_|$)|_gid$|_gat|_gac_)/;
@@ -23,15 +23,17 @@
             });
         } catch (error) { /* Storage may be blocked. */ }
     }
-    // Retire the old attribution snapshots, including any unsent personal data.
-    try { localStorage.removeItem('bv_ft'); } catch (error) {}
+    // Delete abandoned attribution data, including pending submissions. Never read or send it.
+    for (const store of ['localStorage', 'sessionStorage']) {
+        try {
+            for (const key of ['bv_ft', 'bvg_lead_pending', 'bvg_ft']) window[store].removeItem(key);
+        } catch (error) { /* Storage may be blocked. */ }
+    }
     try {
-        ['bvg_lead_pending', 'bvg_ft', 'oaiq_call_fired', 'oaiq_appt_fired',
-            'oaiq_lead_fired_call', 'oaiq_lead_fired_book', 'oaiq_lead_fired_form'].forEach(function (key) {
-            sessionStorage.removeItem(key);
-        });
-    } catch (error) {}
-    erase(/^(calltrk|callrail)/i);
+        for (const key of ['oaiq_call_fired', 'oaiq_appt_fired', 'oaiq_lead_fired_call',
+            'oaiq_lead_fired_book', 'oaiq_lead_fired_form']) sessionStorage.removeItem(key);
+    } catch (error) { /* Storage may be blocked. */ }
+    erase(/^(calltrk|callrail|bv_ft$|bvg_ft$|bvg_lead_pending$)/i);
     function clearAds() {
         erase(adKeys);
         try { localStorage.removeItem('_gcl_ls'); } catch (error) {}
@@ -106,8 +108,8 @@
     const message = restricted
         ? (es ? 'Su señal de privacidad bloquea el análisis y los anuncios. Google Maps es opcional.'
             : 'Your browser’s privacy signal blocks analytics and ads. Google Maps is optional.')
-        : (es ? 'Usamos cookies opcionales para Google Analytics, anuncios de Google y OpenAI y Google Maps.'
-            : 'Optional cookies support Google Analytics, Google and OpenAI ad measurement, and Google Maps.');
+        : (es ? 'Cookies opcionales para análisis, mapas y anuncios. Si permite medir anuncios, OpenAI puede recibir datos de contacto en forma de hash.'
+            : 'Optional cookies help with analytics, maps and ads. If you allow ad measurement, OpenAI may receive hashed contact details to match ad results.');
     const sections = [
         { title: es ? 'Sus opciones' : 'Your choices', description: message + ' ' + links + '. ' + google },
         { title: es ? 'Necesarias' : 'Necessary', linkedCategory: 'necessary',
@@ -117,11 +119,11 @@
     if (!restricted) {
         sections.push(
             { title: es ? 'Análisis' : 'Analytics', linkedCategory: 'analytics',
-                description: es ? 'Google Analytics permite a Shea y su agencia Bloomview Growth medir visitas y acciones mediante identificadores del navegador.'
-                    : 'Google Analytics uses browser identifiers to measure visits and actions for Shea and our agency, Bloomview Growth.' },
+                description: es ? 'Google Analytics utiliza identificadores del navegador para medir las visitas y las acciones en nuestro sitio.'
+                    : 'Google Analytics uses browser identifiers to measure visits and actions on our site.' },
             { title: es ? 'Medición de anuncios' : 'Ad measurement', linkedCategory: 'marketing',
-                description: es ? 'Google Ads y OpenAI usan identificadores y eventos para medir anuncios. Esta opción no permite compartir sus datos de contacto.'
-                    : 'Google Ads and OpenAI use identifiers and events to measure ads. This does not authorize sharing your contact details.' }
+                description: es ? 'Google Ads y OpenAI usan identificadores y eventos para medir anuncios. Con la coincidencia avanzada automática, el píxel de OpenAI puede detectar datos de contacto en los formularios, convertirlos en códigos (hashes) en su navegador y enviar esos códigos a OpenAI para asociar acciones con anuncios. Puede usar los formularios sin activar esta opción.'
+                    : 'Google Ads and OpenAI use identifiers and events to measure ads. With automatic advanced matching, the OpenAI pixel can detect contact details in forms, convert them to codes (hashes) in your browser and send the codes to OpenAI to match actions to ads. You can use the forms with ad measurement off.' }
         );
     }
     sections.push({ title: 'Google Maps', linkedCategory: 'external',
