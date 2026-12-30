@@ -2,3 +2,5 @@ _session-trash/
 __pycache__/
 # Local site review contains private Search Console performance data.
 /docs/seo-privacy-review-2026-12-29.md
+# Standalone homepage snapshot for local review only.
+/docs/previews/homepage-local.html

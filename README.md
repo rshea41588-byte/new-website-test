@@ -43,7 +43,7 @@ python tooling/test-clean-urls.py
 python _scheduled/publish_due.py --dry-run
 ```
 
-With Python Playwright and Chromium installed, run `python tooling/verify-privacy-browser.py` and `python tooling/verify-health-check.py` for offline browser checks. The tests intercept requests and supply local responses for form delivery, maps and measurement. Avoid real customer data in testing.
+With Python Playwright and Chromium installed, run `python tooling/verify-privacy-browser.py`, `python tooling/verify-health-check.py` and `python tooling/verify-home-services.py` for offline browser checks. The tests intercept requests and supply local responses for form delivery, maps and measurement. Avoid real customer data in testing.
 
 For a local static preview of the configured redirects and rewrites, run `python tooling/preview-site.py` and open `http://127.0.0.1:8765/`. Vercel's `vercel dev` is also available after installing its CLI and linking this project. The [Vercel CLI guide](https://vercel.com/docs/cli/dev) describes that setup. Check a Vercel preview before publishing routing changes.
 
