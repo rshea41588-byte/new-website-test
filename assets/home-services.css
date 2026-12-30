@@ -383,7 +383,6 @@ main .more-services a { color: #e2e1d9; font-weight: 400; text-decoration: none;
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .hero-badge-ring { animation-play-state: paused; }
     #home .btn, #services .btn, #pricing .btn { transition: none; }
     #home .btn:hover, #services .btn:hover, #pricing .btn:hover { transform: none; }
 }
