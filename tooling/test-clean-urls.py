@@ -116,4 +116,16 @@ with tempfile.TemporaryDirectory(prefix='shea-clean-urls-') as directory:
         assert 'CANONICAL GATE FAIL' in str(error)
     else:
         raise AssertionError('Publisher accepted a legacy canonical')
+    for invalid, expected in [
+        (source.replace('"@context":', '"@context": "https://schema.org", "@context":', 1), 'Duplicate structured data property'),
+        (source.replace('/assets/site-consent.js', '/assets/bv-attr.js'), 'PRIVACY GATE FAIL')
+    ]:
+        assert invalid != source
+        queued.write_text(invalid, encoding='utf-8')
+        try:
+            publisher.validate_schema(str(queued), slug)
+        except SystemExit as error:
+            assert expected in str(error), str(error)
+        else:
+            raise AssertionError(f'Publisher failed to detect {expected}')
 print('Scheduled publisher checks passed: no dry run writes, clean article route, permanent legacy redirect, clean sitemap and card, repeat safety and canonical guard.')

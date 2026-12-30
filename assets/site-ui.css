@@ -2,14 +2,59 @@
 .mobile-menu { max-height: calc(100dvh - 80px); overflow-y: auto; padding-bottom: 6rem; }
 .form-privacy { font-size: .85rem; line-height: 1.5; margin: .75rem 0; }
 .form-privacy a { color: var(--gold, #C99A2E); text-decoration: underline; }
+form .form-privacy, form label.sbs-share {
+    font-size: .875rem;
+    line-height: 1.45;
+    font-weight: 400;
+    text-align: left;
+    margin: .8rem 0;
+    letter-spacing: normal;
+    text-transform: none;
+}
+form label.sbs-share { display: flex; gap: .65rem; align-items: flex-start; cursor: pointer; }
+form label.sbs-share input[type="checkbox"] {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    accent-color: #c9a84c;
+    appearance: auto;
+}
+.sbs-form-status:empty { display: none; }
+.sbs-references {
+    margin: 1.5rem 0;
+    padding: .5rem 1rem;
+    border-inline-start: 3px solid #c9a84c;
+    font-size: .95rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+.sbs-references p { margin: .3rem 0; }
+.sbs-references a { text-decoration: underline; text-underline-offset: .18em; }
+footer .sbs-google-favorite {
+    border: 1px solid #948155;
+    border-radius: 2rem;
+    padding: .5rem 1rem;
+    font-size: .9rem;
+    text-decoration: none;
+    color: #f5f2ec;
+}
+.sbs-google-favorite:hover, .sbs-google-favorite:focus-visible { text-decoration: underline; }
 .nav-phone { white-space: nowrap; flex-shrink: 0; }
 .audit-table-wrap { overflow-x: auto; }
 .audit-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
 .audit-table th, .audit-table td { border: 1px solid var(--border, #858585); padding: .8rem; text-align: left; vertical-align: top; }
 @media (max-width: 768px) {
+    body:has(.mobile-call-cta):not(:has(.sbs-sticky-cta)) footer { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
     body input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
     body textarea, body select { font-size: max(16px, 1rem) !important; }
     .footer-legal { flex-wrap: wrap; justify-content: center; }
+}
+@media (min-width: 769px) and (max-width: 1279px) {
+    #mainNav .nav-links { display: none; }
+    #mainNav .hamburger { display: flex; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
 }
 @media (max-width: 390px) {
     #mainNav { padding-left: .65rem; padding-right: .65rem; gap: .4rem; }

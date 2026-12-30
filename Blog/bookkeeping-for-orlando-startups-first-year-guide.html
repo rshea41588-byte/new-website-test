@@ -5,18 +5,9 @@
     <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
     <link rel="stylesheet" href="/assets/site-consent.css">
     <script defer src="/assets/vendor/cookieconsent/cookieconsent.umd.js"></script>
+    <script defer src="/assets/site-measurement.js"></script>
     <script defer src="/assets/site-consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script type="text/plain" data-category="analytics">/* perf-defer-3p-2026-09-08: load GA (gtag.js) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://www.googletagmanager.com/gtag/js?id=G-LYDBN7KGBN';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-    <script type="text/plain" data-category="analytics">
-        window.dataLayer = window.dataLayer || [];
 
-        gtag('js', new Date());
-        gtag('config', 'G-LYDBN7KGBN'); // Bloomview Growth agency GA4 (added alongside, does not replace)
-    </script>
-    <!-- GA4: phone-call click tracking (sibling listener; does not touch the OpenAI Ads tel listener) -->
-    <script type="text/plain" data-category="analytics">document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','phone_call',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,80),page_location:location.href});}},true);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://www.sheabusinesssolutions.com/images/favicon.ico" type="image/x-icon">
@@ -40,7 +31,7 @@
       "@type": "Article",
       "headline": "Bookkeeping for Orlando Startups: A First-Year Money Guide (2026)",
       "datePublished": "2026-08-31",
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-29",
       "author": {
         "@type": "Person", "@id": "https://www.sheabusinesssolutions.com/#ryan-shea", "worksFor": {"@id": "https://www.sheabusinesssolutions.com/#business"},
         "name": "Ryan Shea",
@@ -73,7 +64,7 @@
           "name": "Does my Orlando business owe Florida state income tax?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Florida has no personal state income tax and no state income tax on most small businesses, which is one reason many owners set up here. You still owe federal income tax, self-employment or payroll taxes, Florida sales tax if you sell taxable goods or certain services, and Florida reemployment tax once you have employees. 'No state income tax' is not 'no taxes,' so your books still have to be right."
+            "text": "Florida has no personal income tax. Corporations can have separate state filing obligations. Check federal income tax, payroll or self-employment tax, sales tax and state reemployment tax based on your activities and tax classification."
           }
         },
         {
@@ -81,7 +72,7 @@
           "name": "When do I have to start doing payroll?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The moment you pay your first W-2 employee. In Florida that means registering for reemployment tax, withholding and remitting federal payroll taxes, and issuing W-2s at year end. Paying a worker as a 1099 contractor to avoid this only works if they genuinely are a contractor. Misclassifying an employee as a contractor is one of the costliest errors a new business can make."
+            "text": "Set up payroll before the first paycheck. Check federal withholding and deposits, required year-end forms and Florida reemployment tax liability. Worker status depends on how the work is arranged in practice. Misclassifying an employee as a contractor is one of the costliest errors a new business can make."
           }
         },
         {
@@ -887,94 +878,6 @@
         }
         /* == end BV footer balance == */
     </style>
-  <!-- OpenAI Ads Measurement Pixel -->
-  <script type="text/plain" data-category="marketing">
-    window.oaiq = window.oaiq || function () { (window.oaiq.q = window.oaiq.q || []).push(arguments); };
-    oaiq("init", { pixelId: "1F5g6WgWCyxiUeo7YqJkgL" });
-  </script>
-  <script type="text/plain" data-category="marketing">/* perf-defer-3p-2026-09-08: load OpenAI pixel (oaiq) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-  <!-- OpenAI Ads conversions v2 (Bloomview 2026-08-27): ONE optimization signal, three actions.
-       lead_created fires on form submit, Calendly click AND tel: click - it is the single conversion
-       event the campaign optimizes on (Ads Manager allows only one per campaign). appointment_scheduled
-       and custom phone_call ALSO fire, as reporting-only breakdowns. -->
-  <script type="text/plain" data-category="marketing">
-  /* Bloomview first-touch attribution (2026-08-25). Ads land on one page and the visitor often
-     submits on another, so the lead beacon was recording the SUBMIT page - an ad lead read as
-     organic. Stash the first page of the session once; bvgFT() flattens it onto every lead. */
-  (function () {
-    try {
-      if (!sessionStorage.getItem("bvg_ft")) {
-        var q = new URLSearchParams(location.search);
-        var ft = { landing: (location.pathname + location.search).slice(0, 200), ref: (document.referrer || "").slice(0, 200) };
-        ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-          var v = q.get(k); if (v) ft[k] = v.slice(0, 120);
-        });
-        sessionStorage.setItem("bvg_ft", JSON.stringify(ft));
-      }
-    } catch (e) {}
-  })();
-  window.bvgFT = function () {
-    try {
-      var raw = sessionStorage.getItem("bvg_ft"); if (!raw) return "";
-      var f = JSON.parse(raw), out = [];
-      if (f.landing) out.push("landing=" + f.landing);
-      if (f.ref) out.push("ref=" + f.ref);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-        if (f[k]) out.push(k + "=" + f[k]);
-      });
-      return out.join(" | ");
-    } catch (e) { return ""; }
-  };
-  (function () {
-    if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-    if (window.__bvgOaiq2) return; window.__bvgOaiq2 = true;
-    function eid(p) { return p + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10); }
-    function once(k) { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return true; } }
-    function fire(n, d, o) { try { oaiq("measure", n, d, o); } catch (e) {} }
-
-    /* phone_call - CUSTOM event, reporting only (a custom event cannot be a campaign
-       objective). It ALSO fires lead_created, which is the event the campaign optimizes on.
-       Each source has its own dedup key, so a phone tap no longer consumes the session's
-       one lead_created and a later real form lead still counts. Corrected 2026-09-03. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
-      if (!a || !once("oaiq_call_fired")) return;
-      fire("custom", { type: "custom" }, { custom_event_name: "phone_call", event_id: eid("call") });
-      lead("call"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* appointment_scheduled - fires on the Calendly CTA CLICK.
-       WARNING: counts booking INTENT, not a completed booking. The booking completes on
-       calendly.com, where this pixel does not run. Dylan's explicit call, 2026-08-25. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="calendly.com"]') : null;
-      if (!a || !once("oaiq_appt_fired")) return;
-      fire("appointment_scheduled", { type: "customer_action" }, { event_id: eid("appt") });
-      lead("book"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* lead_created - real form leads. Two success paths exist on this site:
-       (a) redirect pages (home, services...): web3forms redirects to /thank-you/ and the submit
-           handler leaves bvg_lead_pending in sessionStorage. This block runs in <head>, so it
-           reads that stash BEFORE the body script on /thank-you/ removes it. It never removes it.
-           Gating on the stash means a refresh or direct visit to /thank-you/ is NOT counted.
-       (b) inline pages (city/money pages): the existing handler un-hides .hero-form-success. */
-    function lead(src) { if (once("oaiq_lead_fired_" + (src || "form"))) fire("lead_created", { type: "customer_action" }, { event_id: eid("lead") }); }
-    try { window.bvgLead = lead; } catch (e) {}
-    try {
-      if (/\/thank-you(\/|\/index\.html)?$/.test(location.pathname) && sessionStorage.getItem("bvg_lead_pending")) lead("form");
-    } catch (e) {}
-    function wireInline() {
-      var s = document.querySelector(".hero-form-success");
-      if (!s) return;
-      new MutationObserver(function () { if (!s.hidden) lead("form"); }).observe(s, { attributes: true, attributeFilter: ["hidden"] });
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireInline);
-    else wireInline();
-  })();
-  </script>
-
 
 <style>
 /* SBS visibility fixes 2026-08-06 (rev2: nav overlay + blog table + blog caption + content link color) — CSS only, additive */
@@ -994,10 +897,9 @@ main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-r
   .post-meta .post-meta-divider{display:none;}
 }
 </style>
-<!-- callrail swap.js href-only (bloomview 2026-09-30): visible number stays real, tel: link swaps --><script type="text/plain" data-category="marketing">(function(){if(!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname))return;var NS='6037598547'.split(','),SRC='https://cdn.callrail.com/companies/768771260/e20dabd56acbcf5c3d0f/12/swap.js',sep='[\\s.\\-\\u00a0\\u2010-\\u2015]?',pats=[];for(var i=0;i<NS.length;i++){var n=NS[i];pats.push('(\\+?1'+sep+')?\\(?'+n.slice(0,3)+'\\)?'+sep+n.slice(3,6)+sep+n.slice(6));}var R=new RegExp(pats.join('|'),'g');function skip(e){for(;e&&e.nodeType===1;e=e.parentNode){var t=e.tagName;if(t==='SCRIPT'||t==='STYLE'||t==='NOSCRIPT'||t==='TEXTAREA'||t==='TITLE'||e.hasAttribute('data-calltrk-noswap'))return true;}return false;}function wrap(root){if(!root||!root.nodeType)return;if(root.nodeType===3)root=root.parentNode;if(!root||skip(root))return;var w=document.createTreeWalker(root,4,null),n,list=[];while((n=w.nextNode())){R.lastIndex=0;if(R.test(n.nodeValue)&&!skip(n.parentNode))list.push(n);}for(var i=0;i<list.length;i++){var t=list[i];if(!t.parentNode)continue;var s=document.createElement('span');s.setAttribute('data-calltrk-noswap','');s.style.cssText='font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:inherit';t.parentNode.replaceChild(s,t);s.appendChild(t);}}function go(){try{wrap(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++)wrap(a[j]);}}).observe(document.body,{childList:true,subtree:true});}catch(e){}load();}function load(){var s=document.createElement('script');s.async=1;s.src=SRC;(document.head||document.documentElement).appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 
 <style>.sbs-proof-strip{display:flex!important;align-items:center;justify-content:center;gap:.45rem;line-height:1.2;flex-wrap:wrap}.sbs-proof-strip span{display:inline!important;line-height:1.2;margin:0;padding:0;white-space:nowrap}.sbs-proof-strip:hover{background:var(--charcoal-light)}.post-hero,.blog-hero{padding-top:2.2rem!important}@media(max-width:640px){.sbs-proof-strip{font-size:.85rem}}</style>
-<script type="text/plain" data-category="marketing" data-src="/assets/bv-attr.js" defer></script>
+
 <style>
 /* SBS tap targets 2026-08-12 — 40px minimum tap targets on mobile, CSS only, additive */
 @media (max-width:768px){
@@ -1019,6 +921,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body>
@@ -1077,7 +980,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
     </nav>
 <main>
     <a data-section="social-proof" class="sbs-proof-strip" href="https://www.google.com/maps?cid=13996863349911463635" target="_blank" rel="noopener nofollow" aria-label="Rated 5.0 from 23 Google reviews - open the Google Business Profile" style="display:block;width:100%;background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);border-bottom:1px solid rgba(201,168,76,.22);padding:.6rem 1rem;text-align:center;text-decoration:none;margin-top:80px"><span style="color:#C9A84C;letter-spacing:2px;font-size:.95rem" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span style="color:var(--off-white);font-size:.9rem;font-weight:700">5.0</span> <span style="color:var(--text-light);font-size:.9rem">from 23 Google reviews</span></a>
-
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
@@ -1145,7 +1047,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
       </div>
     </section>
 
-
     <!-- ARTICLE BODY -->
     <article class="post-body-wrap">
         <div class="post-body fade-up">
@@ -1183,8 +1084,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <p>As you grow, that reporting layer becomes the difference between running on gut and running on numbers. <a href="https://www.sheabusinesssolutions.com/financial-statement-preparation-orlando" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">Monthly financial statements</a> turn your books into a decision tool, and when the questions get bigger, a <a href="https://www.sheabusinesssolutions.com/outsourced-cfo-orlando-small-business" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">fractional CFO and cash-flow view</a> adds the forward look without a full-time hire.</p>
 
             <h2>When you hire, payroll starts</h2>
-            <p>The day you pay your first W-2 employee, payroll begins, and in Florida that carries specific obligations. You register for Florida reemployment tax, withhold and remit federal payroll taxes, and issue W-2s at year end.</p>
-            <p>If you use contractors instead, you issue 1099s, but only if those workers genuinely are contractors. Misclassifying an employee as a 1099 contractor to skip payroll is one of the most expensive mistakes a young business can make.</p>
+            <p>Set up payroll before the first paycheck. Review federal withholding and deposit rules, required year-end forms and whether the business meets Florida’s reemployment tax liability criteria.</p>
+            <p>For independent contractors, check which service payments require an information return. Misclassifying an employee as a 1099 contractor to skip payroll is one of the most expensive mistakes a young business can make.</p>
             <p>Because payroll and bookkeeping are tightly linked, running them together keeps wages, taxes, and liabilities reconciled by default. That is the idea behind <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">full-service payroll</a> run by a Certified Payroll Specialist, and if you are weighing how to handle it, our guide to <a href="https://www.sheabusinesssolutions.com/best-payroll-service-orlando-small-business" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">how to choose a payroll service in Orlando</a> lays out the options. Restaurants and shift-based teams have their own wrinkles, which is why <a href="https://www.sheabusinesssolutions.com/restaurant-payroll-orlando" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">restaurant payroll</a> handles tipped wages separately.</p>
 
             <h2>Florida-specific money facts every Orlando owner should know</h2>
@@ -1192,9 +1093,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.97rem;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.12);border-radius:10px;overflow:hidden">
               <thead><tr><th style="text-align:left;padding:.7rem .85rem;background:rgba(201,168,76,.10);color:#F5F2EC;border-bottom:1px solid rgba(255,255,255,0.12);font-weight:600">What it is</th><th style="text-align:left;padding:.7rem .85rem;background:rgba(201,168,76,.10);color:#F5F2EC;border-bottom:1px solid rgba(255,255,255,0.12);font-weight:600">What it means for a new Orlando business</th></tr></thead>
               <tbody>
-                <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>No state income tax</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">Florida has no personal state income tax, a real advantage. It does not remove federal income tax, self-employment tax, or the taxes below, so your books still have to be accurate.</td></tr>
+                <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>No state personal income tax</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">Florida has no personal state income tax, a real advantage. It does not remove federal income tax, self-employment tax, or the taxes below, so your books still have to be accurate.</td></tr>
                 <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>Sales tax</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">If you sell taxable goods or certain services, you collect Florida sales tax and remit it to the state. You're holding that money for the state, so it sits as a liability in your books and stays out of profit.</td></tr>
-                <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>Reemployment tax</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">Once you have employees, Florida reemployment tax applies, filed on a recurring schedule. Your payroll setup should handle it automatically.</td></tr>
+                <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>Reemployment tax</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">Common triggers include $1,500 or more in wages in a quarter or employment during 20 different weeks of a calendar year. Other rules apply. Check registration and quarterly reports with your payroll provider.</td></tr>
                 <tr><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6"><strong>Filing dates shift</strong></td><td style="padding:.7rem .85rem;color:#CBC6BB;border-bottom:1px solid rgba(255,255,255,0.08);vertical-align:top;line-height:1.6">When a federal or state due date lands on a weekend or holiday it moves to the next business day, so confirm the exact 2026 dates with your tax preparer rather than assuming.</td></tr>
               </tbody>
             </table>
@@ -1264,11 +1165,11 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 </details>
                 <details class="sbsfaq-item">
                     <summary>Does my Orlando business owe Florida state income tax?</summary>
-                    <div class="sbsfaq-a"><p>Florida has no personal state income tax and no state income tax on most small businesses, which is one reason many owners set up here. You still owe federal income tax, self-employment or payroll taxes, Florida sales tax if you sell taxable goods or certain services, and Florida reemployment tax once you have employees. 'No state income tax' is not 'no taxes,' so your books still have to be right.</p></div>
+                    <div class="sbsfaq-a"><p>Florida has no personal income tax. Corporations can have separate state filing obligations. Check federal income tax, payroll or self-employment tax, sales tax and state reemployment tax based on your activities and tax classification.</p></div>
                 </details>
                 <details class="sbsfaq-item">
                     <summary>When do I have to start doing payroll?</summary>
-                    <div class="sbsfaq-a"><p>The moment you pay your first W-2 employee. In Florida that means registering for reemployment tax, withholding and remitting federal payroll taxes, and issuing W-2s at year end. Paying a worker as a 1099 contractor to avoid this only works if they genuinely are a contractor.</p>
+                    <div class="sbsfaq-a"><p>Set up payroll before the first paycheck. Check federal withholding and deposits, required year-end forms and Florida reemployment tax liability. Worker status depends on how the work is arranged in practice.</p>
 <p>Misclassifying an employee as a contractor is one of the costliest errors a new business can make.</p></div>
                 </details>
                 <details class="sbsfaq-item">
@@ -1283,7 +1184,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
     <!-- AUTHOR BOX -->
     <!-- LAST UPDATED -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: August 31, 2026</p>
+        <aside class="sbs-references"><strong>Official guidance</strong><p><a href="https://floridarevenue.com/taxes/taxesfees/Pages/reemployment.aspx">Florida reemployment tax</a> · <a href="https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx">Florida sales and use tax</a> · <a href="https://floridarevenue.com/taxes/taxesfees/Pages/corporate.aspx">Florida corporate income tax</a> · <a href="https://www.irs.gov/publications/p15">IRS employer tax guide</a></p></aside>
+        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: December 29, 2026</p>
 
         <div class="author-box">
         <div class="author-box-inner fade-up">
@@ -1333,7 +1235,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <picture style="display:block"><source type="image/webp" srcset="../images/logo_header_440.webp"><img width="440" height="142" src="../images/logo_header_440.png" alt="Shea Business Solutions logo in the site footer, QuickBooks ProAdvisor in Orlando FL" loading="lazy"></picture>
                 </div>
                 <p class="footer-tagline">QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</p>
-                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="footer-col">
                 <h3>Services</h3>
@@ -1354,7 +1256,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="tel:+16037598547">(603) 759-8547</a>
                 <a href="mailto:ryan@sheabusinesssolutions.com">ryan@sheabusinesssolutions.com</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Meeting</a>
-                <p style="margin-top:0.75rem;font-size:0.78rem;">Orlando, FL Area<br>Regular business hours</p>
                 <p style="margin-top:0.5rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Regular business hours</p>
             </div>
             <div class="footer-col">
@@ -1367,15 +1268,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
         <div class="footer-social">
 
-
-
-
-
         </div>
         <div class="footer-preferred-source" style="text-align:center;padding:1.5rem 0 0">
-            <a href="https://www.google.com/preferences/source?q=sheabusinesssolutions.com" target="_blank" rel="noopener" aria-label="Add Shea Business Solutions as a preferred source on Google">
-                <img src="/images/google-preferred-source-badge-en.png" srcset="/images/google-preferred-source-badge-en@2x.png 2x" width="180" height="57" alt="Add as a preferred source on Google" loading="lazy" decoding="async" style="display:inline-block">
-            </a>
+            <a class="sbs-google-favorite" href="https://www.google.com/preferences/favorites?q=sheabusinesssolutions.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a>
         </div>
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
@@ -1430,7 +1325,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
         // Email links use their native mailto action.
 </script>
-<script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script>
+
 <script>/* L5 2026-09-02: reveal failsafe - force-reveal every section at 1200ms no matter what */
 setTimeout(function(){try{document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}catch(e){}},1200);
 try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}}catch(e){}

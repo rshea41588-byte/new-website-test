@@ -2,37 +2,26 @@
 <html lang="en">
 
 <head>
-    <!-- perf: resource hints (added by Bloomview 2026-09-04) -->
+
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-400-latin.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/jost-400-latin.woff2" crossorigin>
     <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
     <link rel="stylesheet" href="/assets/site-consent.css">
     <script defer src="/assets/vendor/cookieconsent/cookieconsent.umd.js"></script>
+    <script defer src="/assets/site-forms.js"></script>
+    <script defer src="/assets/site-measurement.js"></script>
     <script defer src="/assets/site-consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script type="text/plain" data-category="analytics">/* perf-defer-3p-2026-09-08: load GA (gtag.js) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://www.googletagmanager.com/gtag/js?id=G-LYDBN7KGBN';e.async=1;document.head.appendChild(e);}/*psi100-interaction-only-20260926*/['pointerdown','keydown','touchstart','scroll'].forEach(function(x){addEventListener(x,L,{once:true,passive:true});});})();</script>
-    <script type="text/plain" data-category="analytics">
-        window.dataLayer = window.dataLayer || [];
 
-        gtag('js', new Date());
-        gtag('config', 'G-LYDBN7KGBN'); // Bloomview Growth agency GA4 (added alongside, does not replace)
-    </script>
-    <!-- GA4: phone-call click tracking (sibling listener; does not touch the OpenAI Ads tel listener) -->
-    <script type="text/plain" data-category="analytics">document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','phone_call',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,80),page_location:location.href});}},true);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="icon" href="images/icon1.png" type="image/png" sizes="48x48">
-    <title>Bookkeeping Services Celebration | Shea Business Solutions</title>
-    <meta name="description" content="Bookkeeping Celebration FL: QuickBooks cleanup, payroll, tax prep near Walt Disney World. Level 2 ProAdvisor, 5.0 on Google. Free consultation: (603) 759-8547">
-    <meta name="keywords" content="bookkeeping Celebration FL, bookkeeper Celebration, QuickBooks ProAdvisor Celebration, small business accounting Celebration FL, professional services bookkeeping Celebration, payroll Celebration">
-    <meta name="geo.region" content="US-FL">
-    <meta name="geo.placename" content="Celebration, Florida">
+    <title>Celebration Bookkeeping &amp; Monthly Financial Reports</title>
+    <meta name="description" content="Split suite expenses, payroll costs and reimbursements across a Celebration practice. Get monthly books that explain each provider’s share of the overhead.">
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl">
     <link rel="describedby" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
-    <meta property="og:title" content="Bookkeeping Celebration FL | Shea Business Solutions Bookkeeping &amp; Tax">
-    <meta property="og:description" content="Bookkeeping Celebration FL: QuickBooks cleanup, payroll, tax prep near Walt Disney World. Level 2 ProAdvisor, 5.0 on Google. Free consultation: (603) 759-8547">
+    <meta property="og:title" content="Celebration Bookkeeping &amp; Monthly Financial Reports">
+    <meta property="og:description" content="Split suite expenses, payroll costs and reimbursements across a Celebration practice. Get monthly books that explain each provider’s share of the overhead.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl">
     <meta property="og:type" content="website">
     <script type="application/ld+json">
@@ -44,12 +33,7 @@
       "@id": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl#primaryimage",
       "url": "https://www.sheabusinesssolutions.com/images/logo.png",
       "contentUrl": "https://www.sheabusinesssolutions.com/images/logo.png",
-      "caption": "Shea Business Solutions Bookkeeping & Tax, Celebration, Florida",
-      "contentLocation": {
-        "@type": "Place",
-        "name": "Celebration, Florida",
-        "sameAs": "https://en.wikipedia.org/wiki/Celebration,_Florida"
-      }
+      "caption": "Shea Business Solutions Bookkeeping & Tax"
     },
     {
       "@type": [
@@ -63,7 +47,7 @@
       },
       "name": "Shea Business Solutions Bookkeeping & Tax",
       "image": "https://www.sheabusinesssolutions.com/images/logo.png",
-      "description": "QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, tax preparation, and accounting services for small businesses in Orlando and Celebration, FL.",
+      "description": "Orlando-based bookkeeping, payroll and tax preparation for individuals and small businesses.",
       "url": "https://www.sheabusinesssolutions.com",
       "telephone": "+16037598547",
       "email": "ryan@sheabusinesssolutions.com",
@@ -83,20 +67,13 @@
       "areaServed": [
         {
           "@type": "City",
-          "name": "Celebration",
-          "sameAs": "https://en.wikipedia.org/wiki/Celebration,_Florida"
+          "name": "Orlando, Florida"
         },
         {
-          "@type": "City",
-          "name": "Orlando",
-          "sameAs": "https://en.wikipedia.org/wiki/Orlando,_Florida"
-        },
-        {
-          "@type": "AdministrativeArea",
+          "@type": "Place",
           "name": "Central Florida"
         }
       ],
-
       "knowsAbout": [
         "Bookkeeping",
         "Monthly bookkeeping",
@@ -108,74 +85,44 @@
         "Small business tax preparation",
         "Financial statement preparation"
       ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Bookkeeping, Payroll & Tax Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Monthly Bookkeeping",
-              "description": "Full-service monthly bookkeeping including transaction categorization, bank and credit card reconciliation, and P&L and balance sheet reporting for small businesses."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "QuickBooks Setup and Cleanup",
-              "description": "QuickBooks Online setup and multi-year cleanup by a Level 2 Certified ProAdvisor, including chart-of-accounts builds and balance sheet corrections."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Full-Service Payroll",
-              "description": "Payroll setup and processing through QuickBooks Payroll, covering Florida payroll taxes, federal filings, and year-end W-2s and 1099s."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Tax Preparation and Planning",
-              "description": "Year-round tax planning and return preparation for small businesses, partnerships, S-Corps, LLCs, and individuals."
-            }
-          }
-        ]
-      },
       "priceRange": "$$",
-      "sameAs": ["https://www.facebook.com/SheaBusinessSolutions", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"]
+      "sameAs": [
+        "https://www.facebook.com/SheaBusinessSolutions",
+        "https://www.instagram.com/sheabusinesssolutions/",
+        "https://www.youtube.com/@SheaBusinessSolutions",
+        "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459",
+        "https://www.sheabusinesssolutionsreviews.com/"
+      ]
     },
     {
       "@type": "Service",
       "@id": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl#service",
-      "name": "Bookkeeping Services in Celebration, FL",
-      "serviceType": "Bookkeeping, QuickBooks setup and cleanup, payroll processing, and tax preparation",
+      "name": "Bookkeeping for Celebration, FL",
+      "serviceType": "Bookkeeping and QuickBooks Online reconciliation",
       "provider": {
         "@id": "https://www.sheabusinesssolutions.com/#business"
       },
       "areaServed": {
-        "@type": "City",
-        "name": "Celebration",
-        "sameAs": "https://en.wikipedia.org/wiki/Celebration,_Florida"
+        "@type": "Place",
+        "name": "Celebration, Florida"
       },
       "url": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl",
-      "description": "Monthly bookkeeping, QuickBooks setup and cleanup, payroll, and tax preparation for small businesses in Celebration, Florida, handled by a QuickBooks Level 2 ProAdvisor."
+      "description": "Split suite expenses, payroll costs and reimbursements across a Celebration practice. Get monthly books that explain each provider’s share of the overhead."
     },
     {
       "@type": "WebPage",
       "@id": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl#webpage",
       "url": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl",
-      "name": "Bookkeeping Celebration FL | Shea Business Solutions Bookkeeping & Tax",
+      "name": "Celebration Bookkeeping & Monthly Financial Reports",
       "isPartOf": {
         "@id": "https://www.sheabusinesssolutions.com/#website"
       },
       "about": {
         "@id": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl#service"
-      }
+      },
+      "description": "Split suite expenses, payroll costs and reimbursements across a Celebration practice. Get monthly books that explain each provider’s share of the overhead.",
+      "dateModified": "2026-12-29",
+      "inLanguage": "en-US"
     },
     {
       "@type": "BreadcrumbList",
@@ -189,7 +136,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Bookkeeping in Celebration, FL",
+          "name": "Service areas",
+          "item": "https://www.sheabusinesssolutions.com/service-areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bookkeeping for Celebration",
           "item": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl"
         }
       ]
@@ -199,45 +152,30 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can you get my Celebration business books lender-ready?",
+          "name": "Can you show what it costs to keep a room open one more day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Professionals expanding a practice, adding a location, or buying out a partner need financial statements a lender will trust. The same reporting discipline helped an Orlando-area business secure a $75,000 expansion loan."
+            "text": "We can compare additional staffing, cleaning and supplies with collections for that day. Fixed rent stays visible separately so you can see which expenses would change."
           }
         },
         {
           "@type": "Question",
-          "name": "I run my Celebration business and mix personal spending in the same account. How bad is that?",
+          "name": "What if a new practitioner moves in halfway through the month?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It's a common one. It feels harmless until tax time, when owner draws look like expenses and real deductions get missed. Separating the two is usually where a cleanup starts."
+            "text": "Save the signed start date and any agreed proration. We can apply the old and new shares to the appropriate periods and show each calculation."
           }
         },
         {
           "@type": "Question",
-          "name": "What does bookkeeping cost for a Celebration business?",
+          "name": "Should I send insurance claim details to explain a deposit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Monthly bookkeeping starts at $350 per month and scales with volume. Payroll support starts at $100 per month, and tax preparation starts at $90 depending on complexity, with prior-year review available."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do we get started from Celebration?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "With a free consultation, by phone or video, about your business and where the books stand. No pressure, no commitment, and you get a clear scope and exact pricing before anything starts."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who actually does the work on my Celebration account?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our owner, a QuickBooks Level 2 Certified ProAdvisor and Certified QuickBooks Payroll Specialist, handles the work directly. Every call, text, and email is answered the same business day, and the work runs remotely in QuickBooks Online and QuickBooks Payroll."
+            "text": "Start with a redacted batch total, deposit date and nonclinical payment reference. Avoid sharing patient-level records or medical information through the contact form."
           }
         }
-      ]
+      ],
+      "inLanguage": "en-US"
     },
     {
       "@type": "Person",
@@ -270,97 +208,10 @@
     }
   ]
 }
-</script>
+    </script>
     <style>/*psi100-fonts-20260926*//*psi100-jost-optional-20260926*/@font-face{font-family:'Jost Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('Arimo');font-weight:300 600;size-adjust:93.08%;ascent-override:114.96%;descent-override:40.29%;line-gap-override:0%;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF,U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}select{font-family:"Jost",sans-serif!important}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/cormorant-garamond-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/cormorant-garamond-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Jost';font-style:normal;font-weight:300 600;font-display:optional;src:url(/fonts/jost-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Jost';font-style:normal;font-weight:300 600;font-display:optional;src:url(/fonts/jost-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
     <style>:root{--gold:#C9A84C;--gold-light:#E2C97E;--gold-dark:#A07830;--charcoal:#1A1A1A;--charcoal-mid:#252525;--charcoal-light:#2E2E2E;--off-white:#F5F2EC;--text-muted:#9A9A8A;--text-light:#CCCCBB;--border:rgba(201,168,76,0.2);--border-strong:rgba(201,168,76,0.5)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Jost','Jost Fallback',sans-serif;background:var(--charcoal);color:var(--off-white);font-weight:300;line-height:1.7;overflow-x:hidden}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--charcoal)}::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2;color:var(--off-white)}.gold{color:var(--gold)}.section-label{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.7rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:1rem}nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 2rem;height:80px;display:flex;align-items:center;justify-content:space-between;background:rgba(26,26,26,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:all 0.3s ease}nav.scrolled{height:60px;background:rgba(20,20,20,0.98)}.nav-logo{display:block;text-decoration:none;line-height:0}.nav-logo img{height:70px;width:220px;display:block;object-fit:contain}.nav-links{display:flex;align-items:center;gap:3rem;list-style:none}.nav-links a{font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);text-decoration:none;transition:color 0.2s;position:relative}.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:100%;height:1px;background:var(--gold);transition:right 0.3s ease}.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{right:0}.nav-links a.active{color:var(--gold)}.nav-links a.active::after{right:0}.nav-cta{display:flex;align-items:center;gap:1rem}.nav-phone{font-size:0.82rem;font-weight:500;color:var(--gold);text-decoration:none;letter-spacing:0.05em;display:flex;align-items:center;gap:0.4rem;transition:opacity 0.2s}.nav-phone:hover{opacity:0.8}.btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 2rem;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.85rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.3s ease}.btn-primary{background:var(--gold);color:var(--charcoal)}.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.3)}.btn-outline{background:transparent;color:var(--gold);border:1px solid var(--border-strong)}.btn-outline:hover{background:rgba(201,168,76,0.08);border-color:var(--gold);transform:translateY(-2px)}.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}.hamburger span{display:block;width:24px;height:2px;background:var(--gold);transition:all 0.3s}.mobile-menu{display:none;position:fixed;top:80px;left:0;right:0;background:rgba(20,20,20,0.99);backdrop-filter:blur(12px);z-index:999;padding:2rem;border-bottom:1px solid var(--border);flex-direction:column;gap:1.5rem}.mobile-menu.open{display:flex}.mobile-menu a{font-size:1rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);text-decoration:none;transition:color 0.2s}.mobile-menu a:hover{color:var(--gold)}.post-hero{padding:140px 2rem 70px;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--border)}.post-hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(201,168,76,0.08) 0%,transparent 70%);pointer-events:none}.post-hero-inner{max-width:780px;margin:0 auto;position:relative}.post-category-tag{display:inline-block;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.68rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border-strong);padding:0.35rem 0.9rem;margin-bottom:1.5rem}.post-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1.25rem;line-height:1.15}.post-meta{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;font-size:0.8rem;color:var(--text-muted);letter-spacing:0.04em}.post-meta-item{display:flex;align-items:center;gap:0.4rem}.post-meta-divider{width:4px;height:4px;border-radius:50%;background:var(--gold-dark);display:inline-block}.article-wrapper{max-width:780px;margin:0 auto;padding:70px 2rem 80px}.article-body p{font-size:1rem;color:var(--text-light);line-height:1.85;margin-bottom:1.5rem}.article-body h2{font-size:1.85rem;margin-top:3rem;margin-bottom:1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border)}.article-body h3{font-size:1.35rem;margin-top:2rem;margin-bottom:0.75rem;color:var(--gold-light)}.article-body ul,.article-body ol{margin:1rem 0 1.5rem 1.5rem}.article-body ul li,.article-body ol li{font-size:1rem;color:var(--text-light);line-height:1.8;margin-bottom:0.5rem}.article-body ul li::marker{color:var(--gold)}.article-body ol li::marker{color:var(--gold);font-weight:600}.article-body strong{color:var(--off-white);font-weight:500}.article-body a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.callout-box{background:var(--charcoal-mid);border-left:3px solid var(--gold);padding:1.5rem 1.75rem;margin:2rem 0}.callout-box p{margin-bottom:0 !important;font-size:0.95rem !important}.author-box{display:flex;align-items:flex-start;gap:1.5rem;background:var(--charcoal-mid);border:1px solid var(--border);padding:2rem;margin-top:3rem}.author-avatar{width:64px;height:64px;border-radius:50%;background:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--charcoal)}.author-info h3{font-size:1.15rem;margin-bottom:0.25rem}.author-info .author-title{font-size:0.78rem;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase;font-weight:500;margin-bottom:0.6rem;display:block}.author-info p{font-size:0.9rem;color:var(--text-muted);line-height:1.65}.post-cta{background:var(--charcoal-mid);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:70px 2rem;text-align:center;margin-top:4rem}.post-cta-inner{max-width:600px;margin:0 auto}.post-cta h2{font-size:2.2rem;margin-bottom:0.75rem}.post-cta p{color:var(--text-muted);margin-bottom:2rem;font-size:1rem}.post-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}.post-cta-phone{font-size:1.3rem;font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--gold);letter-spacing:0.04em;margin-bottom:1.5rem;display:block}footer{background:var(--charcoal-mid);border-top:1px solid var(--border);padding:60px 2rem 0}.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border)}.footer-logo img{height:55px;width:auto;margin-bottom:1.25rem}.footer-tagline{font-size:0.85rem;color:var(--text-muted);line-height:1.7}.footer-col h3{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem}.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:0.75rem}.footer-col ul a,.footer-col a{font-size:0.85rem;color:var(--text-muted);text-decoration:none;transition:color 0.2s;display:block}.footer-col ul a:hover,.footer-col a:hover{color:var(--gold)}.footer-social{max-width:1200px;margin:0 auto;padding:1.5rem 0;display:flex;gap:1.25rem;align-items:center;border-bottom:1px solid var(--border)}.footer-social a{color:var(--text-muted);transition:color 0.2s;display:flex;align-items:center}.footer-social a:hover{color:var(--gold)}.footer-social svg{width:18px;height:18px}.footer-bottom{max-width:1200px;margin:0 auto;padding:1.5rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.footer-copy{font-size:0.78rem;color:var(--text-muted)}.footer-legal{display:flex;gap:1.5rem}.footer-legal a{font-size:0.78rem;color:var(--text-muted);text-decoration:none;transition:color 0.2s}.footer-legal a:hover{color:var(--gold)}@media (max-width:768px){.nav-links,.nav-cta{display:none}body{padding-bottom:4.5rem}.hamburger{display:flex}.footer-inner{grid-template-columns:1fr 1fr;gap:2rem}.footer-bottom{flex-direction:column;text-align:center}.author-box{flex-direction:column}.post-hero{padding:120px 1.5rem 50px}.article-wrapper{padding:50px 1.5rem 60px}}@media (max-width:480px){.footer-inner{grid-template-columns:1fr}}.fade-up{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease}.fade-up.visible{opacity:1;transform:none}.fade-up.fu-force{opacity:1;transform:none;transition:none;animation:none}@media (prefers-reduced-motion:reduce){.fade-up,.fade-up.animate,.fade-up.visible,.fade-up.fu-force{opacity:1;transform:none;transition:none;animation:none}}@media print{.fade-up,.fade-up.animate,.fade-up.visible,.fade-up.fu-force{opacity:1 !important;transform:none !important;transition:none !important}}.mobile-call-cta{display:none;position:fixed;bottom:0;left:0;right:0;width:100%;justify-content:center;background:var(--gold);color:var(--charcoal);font-family:'Jost','Jost Fallback',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:0.03em;text-decoration:none;padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom));z-index:998;white-space:nowrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35);align-items:center;gap:0.6rem}@media (max-width:768px){.mobile-call-cta{display:flex}}.post-hero .post-hero-inner{max-width:1080px}.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:2.5rem;align-items:center;text-align:left}.hero-grid .breadcrumb{justify-content:flex-start}.hero-form-card{background:rgba(10,10,10,0.55);border:1px solid rgba(201,168,76,0.35);border-radius:12px;padding:1.6rem;backdrop-filter:blur(4px);text-align:left}.hero-form-title{font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--off-white);margin-bottom:0.3rem}.hero-form-sub{font-size:0.82rem;color:rgba(255,255,255,0.65);margin-bottom:1rem}.hero-form-card label{display:block;font-size:0.7rem;letter-spacing:0.07em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:0.3rem}.hero-form-card input,.hero-form-card textarea{width:100%;padding:0.6rem 0.75rem;margin-bottom:0.85rem;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.18);border-radius:6px;color:var(--off-white);font-family:'Jost','Jost Fallback',sans-serif;font-size:0.9rem}.hero-form-btn{width:100%;padding:0.8rem 1rem;background:var(--gold);color:#141414;border:0;border-radius:6px;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.9rem;font-weight:600;letter-spacing:0.04em;cursor:pointer}.hero-form-btn:hover{background:var(--gold-light)}.hero-form-success p{color:var(--gold);font-size:0.95rem;padding:1rem 0}@media (max-width:900px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-grid .breadcrumb{justify-content:center}.hero-form-card{margin-top:1.6rem}}.breadcrumb{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:rgba(255,255,255,0.55);margin-bottom:1.1rem;display:flex;gap:0.5rem;align-items:center;justify-content:center}.breadcrumb a{color:var(--gold);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.footer-brand iframe{max-width:340px}.faq-acc{margin:1rem 0 0}.faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:0.75rem;background:rgba(255,255,255,0.02);overflow:hidden}.faq-item summary{list-style:none;cursor:pointer;padding:1.1rem 3rem 1.1rem 1.3rem;position:relative;font-family:'Jost','Jost Fallback',sans-serif;font-weight:600;font-size:1.05rem;color:var(--off-white);transition:color .2s}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:'+';position:absolute;right:1.3rem;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--gold);transition:transform .25s;line-height:1}.faq-item[open] summary::after{content:'\2212'}.faq-item summary:hover{color:var(--gold)}.faq-item .faq-a{padding:0 1.3rem 1.2rem;color:var(--text-light)}.faq-item .faq-a p{margin:0 0 0.6rem}.faq-item .faq-a p:last-child{margin-bottom:0}.faq-item[open]{border-color:var(--border-strong)}.check-list{list-style:none;margin:1.4rem 0;padding:0;display:grid;gap:0.7rem}.check-list li{position:relative;padding-left:1.9rem;color:var(--text-light)}.check-list li::before{content:'\2713';position:absolute;left:0;top:0;color:var(--gold);font-weight:700}.pull-quote{margin:1.9rem 0;padding:0.3rem 0 0.3rem 1.5rem;border-left:3px solid var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.55rem;line-height:1.4;color:var(--off-white);font-style:italic}.fact-card{margin:1.7rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:10px;background:rgba(201,168,76,0.05)}.fact-card h4{font-family:'Jost','Jost Fallback',sans-serif;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8rem;color:var(--gold);margin:0 0 0.7rem}.fact-card p{margin:0 0 0.6rem;color:var(--text-light)}.fact-card p:last-child{margin-bottom:0}.compare-table{width:100%;border-collapse:collapse;margin:1.7rem 0;font-size:0.98rem}.compare-table th,.compare-table td{text-align:left;padding:0.8rem 1rem;border-bottom:1px solid var(--border)}.compare-table th{color:var(--gold);font-family:'Jost','Jost Fallback',sans-serif;text-transform:uppercase;letter-spacing:0.05em;font-size:0.78rem}.compare-table td{color:var(--text-light)}.compare-table tr:last-child td{border-bottom:none}.sbs-trust-band{background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid var(--gold-dark);border-bottom:1px solid rgba(201,168,76,.18);padding:2.75rem 1.5rem}.sbs-trust-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}.sbs-trust-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem}.sbs-trust-ico{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.35);color:var(--gold);flex:none}.sbs-trust-ico svg{width:22px;height:22px}.sbs-trust-item h2,.sbs-trust-item .sbs-trust-label{font-size:1rem;line-height:1.35;margin:0;color:var(--off-white);font-weight:600;letter-spacing:0}.sbs-about-band{background:var(--charcoal);border-top:1px solid rgba(201,168,76,.18);padding:4rem 1.5rem}.sbs-about-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:250px 1fr;gap:2.75rem;align-items:center}.sbs-about-inner>picture{display:block}.sbs-about-photo{width:100%;height:auto;border-radius:12px;border:1px solid rgba(201,168,76,.3);display:block;object-fit:cover;box-shadow:0 18px 42px rgba(0,0,0,.4)}.sbs-about-eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 .6rem}.sbs-about-copy h2{margin:0 0 1rem;color:var(--off-white)}.sbs-about-copy p{color:var(--text-light);margin:0 0 1rem;line-height:1.75;text-align:left}.sbs-about-btns{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.6rem}.sbs-btn{display:inline-block;padding:.85rem 1.5rem;border-radius:8px;font-weight:600;font-size:.98rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}.sbs-btn-gold{background:var(--gold);color:var(--charcoal)}.sbs-btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,168,76,.3)}.sbs-btn-ghost{border:1px solid rgba(201,168,76,.5);color:var(--gold)}.sbs-btn-ghost:hover{background:rgba(201,168,76,.1)}.article-body h2::before,.post-body h2::before{content:"";display:block;width:52px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:1rem;opacity:.85}@media(max-width:768px){.sbs-trust-inner{grid-template-columns:repeat(2,1fr);gap:1.9rem 1rem}.sbs-trust-band{padding:2.25rem 1.25rem}.sbs-about-inner{grid-template-columns:1fr;gap:1.9rem;text-align:center}.sbs-about-copy p{text-align:left}.sbs-about-photo{max-width:210px;margin:0 auto}.sbs-about-btns{justify-content:center}.sbs-about-band{padding:3rem 1.25rem}}.article-body>ul.fade-up{list-style:none;margin:1.9rem 0 2.1rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}.article-body>ul.fade-up>li{position:relative;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.25rem 1.25rem 1.25rem 3rem;margin:0;line-height:1.6;color:var(--text-light);font-size:.98rem}.article-body>ul.fade-up>li::marker{content:none}.article-body>ul.fade-up>li::before{content:"\2713";position:absolute;left:1.05rem;top:1.2rem;width:1.35rem;height:1.35rem;display:flex;align-items:center;justify-content:center;background:var(--gold);color:var(--charcoal);border-radius:50%;font-size:.82rem;font-weight:700;line-height:1}.article-body>ul.fade-up>li strong{display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.3rem}.article-body h2.fade-up{position:relative}.article-body h2.fade-up::after{content:"";display:block;width:44px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px;margin-top:.6rem}.fact-card{position:relative;overflow:hidden}.fact-card::before{content:"\201C";position:absolute;top:-.7rem;right:.9rem;font-family:'Cormorant Garamond',serif;font-size:5rem;color:var(--gold);opacity:.14;line-height:1;pointer-events:none}.bv-proof-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:2.2rem 0 2.6rem}.bv-proof-tile{background:var(--charcoal-mid);padding:1.5rem 1rem;text-align:center;display:flex;flex-direction:column;gap:.4rem}.bv-proof-num{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.95rem;color:var(--gold);line-height:1}.bv-proof-lab{font-size:.82rem;color:var(--text-muted);line-height:1.35}@media(max-width:640px){.bv-proof-strip{grid-template-columns:repeat(2,1fr)}.bv-proof-tile{padding:1.25rem .75rem}.bv-proof-num{font-size:1.7rem}}@media(max-width:430px){.bv-proof-strip{grid-template-columns:1fr}.sbs-trust-inner{grid-template-columns:1fr}}.nav-links{gap:2.2rem}.nav-links>li{position:relative}.nav-links>li>a,.nav-links>li>.nav-trigger{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.76rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);text-decoration:none;background:none;border:none;cursor:pointer;transition:color 0.2s;display:inline-flex;align-items:center;gap:0.35rem;padding:0.5rem 0}.nav-links>li>a:hover,.nav-links>li>.nav-trigger:hover,.nav-links>li:hover>.nav-trigger{color:var(--gold)}.nav-caret{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform 0.25s ease}.nav-links>li:hover .nav-caret{transform:rotate(-135deg) translateY(-2px)}.dropdown{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);background:rgba(22,22,22,0.99);backdrop-filter:blur(14px);border:1px solid var(--border);padding:1.25rem;min-width:300px;opacity:0;visibility:hidden;transition:opacity 0.22s ease,transform 0.22s ease,visibility 0.22s;box-shadow:0 24px 60px rgba(0,0,0,0.5);z-index:1000}.dropdown.wide{min-width:560px;display:grid;grid-template-columns:1fr 1fr;gap:0.25rem 1.75rem}.nav-links>li:hover .dropdown,.nav-links>li:focus-within .dropdown{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}.dropdown::before{content:'';position:absolute;top:-12px;left:0;right:0;height:12px}.dd-group-label{grid-column:1 / -1;font-size:0.62rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);margin-bottom:0.25rem}.dd-group-label:not(:first-child){margin-top:0.75rem}.dropdown a.dd-link{display:block;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.82rem;font-weight:300;letter-spacing:0.02em;text-transform:none;color:var(--text-light);text-decoration:none;padding:0.5rem 0.6rem;border-left:2px solid transparent;transition:all 0.18s ease}.dropdown a.dd-link::after{display:none}.dropdown a.dd-link:hover{color:var(--gold);background:rgba(201,168,76,0.06);border-left-color:var(--gold)}.mm-section{border-bottom:1px solid var(--border)}.mm-toggle{width:100%;background:none;border:none;color:var(--off-white);font-family:'Jost','Jost Fallback',sans-serif;font-size:0.95rem;font-weight:400;letter-spacing:0.08em;text-transform:uppercase;text-align:left;padding:0.85rem 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}.mm-toggle .plus{color:var(--gold);font-size:1.3rem;font-weight:300;transition:transform 0.25s}.mm-section.open .mm-toggle .plus{transform:rotate(45deg)}.mm-panel{display:none;flex-direction:column;padding:0 0 0.75rem 0.75rem}.mm-section.open .mm-panel{display:flex}.mm-panel a{color:var(--text-light);text-decoration:none;font-size:0.85rem;letter-spacing:0.02em;padding:0.5rem 0}.mm-panel a:hover{color:var(--gold)}.mm-cta{margin-top:1.25rem;display:flex;flex-direction:column;gap:0.75rem}.footer-inner{max-width:1320px}@media (min-width:1264px){.footer-inner{grid-template-columns:1.25fr 1.9fr 1fr 1.15fr 1.15fr;gap:1.5rem 1.6rem;align-items:start}.footer-col ul.footer-list-2col{columns:2;column-gap:1.3rem}}</style>
 
-  <!-- OpenAI Ads Measurement Pixel -->
-  <script type="text/plain" data-category="marketing">
-    window.oaiq = window.oaiq || function () { (window.oaiq.q = window.oaiq.q || []).push(arguments); };
-    oaiq("init", { pixelId: "1F5g6WgWCyxiUeo7YqJkgL" });
-  </script>
-  <script type="text/plain" data-category="marketing">/* perf-defer-3p-2026-09-08: load OpenAI pixel (oaiq) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';e.async=1;document.head.appendChild(e);}/*psi100-interaction-only-20260926*/['pointerdown','keydown','touchstart','scroll'].forEach(function(x){addEventListener(x,L,{once:true,passive:true});});})();</script>
-  <!-- OpenAI Ads conversions v2 (Bloomview 2026-08-27): ONE optimization signal, three actions.
-       lead_created fires on form submit, Calendly click AND tel: click - it is the single conversion
-       event the campaign optimizes on (Ads Manager allows only one per campaign). appointment_scheduled
-       and custom phone_call ALSO fire, as reporting-only breakdowns. -->
-  <script type="text/plain" data-category="marketing">
-  /* Bloomview first-touch attribution (2026-08-25). Ads land on one page and the visitor often
-     submits on another, so the lead beacon was recording the SUBMIT page - an ad lead read as
-     organic. Stash the first page of the session once; bvgFT() flattens it onto every lead. */
-  (function () {
-    try {
-      if (!sessionStorage.getItem("bvg_ft")) {
-        var q = new URLSearchParams(location.search);
-        var ft = { landing: (location.pathname + location.search).slice(0, 200), ref: (document.referrer || "").slice(0, 200) };
-        ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-          var v = q.get(k); if (v) ft[k] = v.slice(0, 120);
-        });
-        sessionStorage.setItem("bvg_ft", JSON.stringify(ft));
-      }
-    } catch (e) {}
-  })();
-  window.bvgFT = function () {
-    try {
-      var raw = sessionStorage.getItem("bvg_ft"); if (!raw) return "";
-      var f = JSON.parse(raw), out = [];
-      if (f.landing) out.push("landing=" + f.landing);
-      if (f.ref) out.push("ref=" + f.ref);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-        if (f[k]) out.push(k + "=" + f[k]);
-      });
-      return out.join(" | ");
-    } catch (e) { return ""; }
-  };
-  (function () {
-    if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-    if (window.__bvgOaiq2) return; window.__bvgOaiq2 = true;
-    function eid(p) { return p + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10); }
-    function once(k) { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return true; } }
-    function fire(n, d, o) { try { oaiq("measure", n, d, o); } catch (e) {} }
-
-    /* phone_call - CUSTOM event, reporting only (a custom event cannot be a campaign
-       objective). It ALSO fires lead_created, which is the event the campaign optimizes on.
-       Each source has its own dedup key, so a phone tap no longer consumes the session's
-       one lead_created and a later real form lead still counts. Corrected 2026-09-03. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
-      if (!a || !once("oaiq_call_fired")) return;
-      fire("custom", { type: "custom" }, { custom_event_name: "phone_call", event_id: eid("call") });
-      lead("call"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* appointment_scheduled - fires on the Calendly CTA CLICK.
-       WARNING: counts booking INTENT, not a completed booking. The booking completes on
-       calendly.com, where this pixel does not run. Dylan's explicit call, 2026-08-25. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="calendly.com"]') : null;
-      if (!a || !once("oaiq_appt_fired")) return;
-      fire("appointment_scheduled", { type: "customer_action" }, { event_id: eid("appt") });
-      lead("book"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* lead_created - real form leads. Two success paths exist on this site:
-       (a) redirect pages (home, services...): web3forms redirects to /thank-you/ and the submit
-           handler leaves bvg_lead_pending in sessionStorage. This block runs in <head>, so it
-           reads that stash BEFORE the body script on /thank-you/ removes it. It never removes it.
-           Gating on the stash means a refresh or direct visit to /thank-you/ is NOT counted.
-       (b) inline pages (city/money pages): the existing handler un-hides .hero-form-success. */
-    function lead(src) { if (once("oaiq_lead_fired_" + (src || "form"))) fire("lead_created", { type: "customer_action" }, { event_id: eid("lead") }); }
-    try { window.bvgLead = lead; } catch (e) {}
-    try {
-      if (/\/thank-you(\/|\/index\.html)?$/.test(location.pathname) && sessionStorage.getItem("bvg_lead_pending")) lead("form");
-    } catch (e) {}
-    function wireInline() {
-      var s = document.querySelector(".hero-form-success");
-      if (!s) return;
-      new MutationObserver(function () { if (!s.hidden) lead("form"); }).observe(s, { attributes: true, attributeFilter: ["hidden"] });
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireInline);
-    else wireInline();
-  })();
-  </script>
 <style>nav.breadcrumb{position:static;height:auto;padding:0;background:none;backdrop-filter:none;border-bottom:none;z-index:auto}.sbs-blog table{background:#fff}.sbs-blog tbody td{color:#1a1a1a}body .sbs-blog p.cap{color:#f5f2ec}main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-related a:not([class]),footer a:not([class]){color:var(--gold,#C9A84C)}.article-body a:not([class]),.sbs-blog a:not([class]),main .tax-crosslink a:not([class]){text-decoration:underline;text-underline-offset:2px}</style>
 <style>@media (max-width:768px){.footer-col ul{gap:0}.footer-col ul li a{display:block;padding:9px 0}.footer-col a{padding:9px 0;margin-bottom:0}.footer-social a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px}nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px}.back-to-blog a{padding:10px 0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:10px}}</style>
 <style>@media(max-width:600px){.post-meta{flex-direction:column;align-items:center;gap:.45rem}.post-meta .post-meta-divider{display:none}}</style>
@@ -368,7 +219,6 @@
 <style>.hero-copy{min-width:0}.hero-lead-form{display:block}.hero-lead-form[hidden]{display:none}.form-rating{align-items:center}.form-proof{font-style:normal}.bv-jobline{display:block}.sbs-entity-facts,.sbs-directions,.sbs-reviews-band,.sbs-closing-form,.sbsfaq,.sbsfaq-item,.stat-item,.sbs-area-map,.footer-brand,.tldr-eyebrow,.bvcalc-disclaimer,.sbs-access{box-sizing:border-box}</style>
 <style>.sbs-town-map[data-bvband]{background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid rgba(201,168,76,.18);max-width:none!important;padding:2.5rem 1.5rem!important;margin:2.5rem 0 0!important}.sbs-town-map[data-bvband]>*{max-width:1000px;margin-left:auto;margin-right:auto}</style>
 <style>.sbs-hiw{scroll-margin-top:96px}main>section[data-section="reviews"]{background:var(--charcoal)!important}main>section[data-section="who-we-are"]{background:var(--charcoal-mid)!important}main>[data-section="closing-cta"]{background:var(--charcoal)!important}</style>
-<!-- callrail swap.js href-only (bloomview 2026-09-30): visible number stays real, tel: link swaps --><script type="text/plain" data-category="marketing">(function(){if(!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname))return;var NS='6037598547'.split(','),SRC='https://cdn.callrail.com/companies/768771260/e20dabd56acbcf5c3d0f/12/swap.js',sep='[\\s.\\-\\u00a0\\u2010-\\u2015]?',pats=[];for(var i=0;i<NS.length;i++){var n=NS[i];pats.push('(\\+?1'+sep+')?\\(?'+n.slice(0,3)+'\\)?'+sep+n.slice(3,6)+sep+n.slice(6));}var R=new RegExp(pats.join('|'),'g');function skip(e){for(;e&&e.nodeType===1;e=e.parentNode){var t=e.tagName;if(t==='SCRIPT'||t==='STYLE'||t==='NOSCRIPT'||t==='TEXTAREA'||t==='TITLE'||e.hasAttribute('data-calltrk-noswap'))return true;}return false;}function wrap(root){if(!root||!root.nodeType)return;if(root.nodeType===3)root=root.parentNode;if(!root||skip(root))return;var w=document.createTreeWalker(root,4,null),n,list=[];while((n=w.nextNode())){R.lastIndex=0;if(R.test(n.nodeValue)&&!skip(n.parentNode))list.push(n);}for(var i=0;i<list.length;i++){var t=list[i];if(!t.parentNode)continue;var s=document.createElement('span');s.setAttribute('data-calltrk-noswap','');s.style.cssText='font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:inherit';t.parentNode.replaceChild(s,t);s.appendChild(t);}}function go(){try{wrap(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++)wrap(a[j]);}}).observe(document.body,{childList:true,subtree:true});}catch(e){}load();}function load(){var s=document.createElement('script');s.async=1;s.src=SRC;(document.head||document.documentElement).appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 
 <style>.sbs-town-map[data-bvband]{padding-top:80px!important}</style>
 
@@ -376,7 +226,7 @@
 /* Footer action target-size repair; preserve every existing action. */
 footer .footer-col > a[href^="tel:"],footer .footer-col > a[href^="mailto:"],footer .footer-col > a[href^="https://calendly.com/"]{min-height:24px}
 </style>
-<script type="text/plain" data-category="marketing" data-src="/assets/bv-attr.js" defer></script>
+
 <style id="ui-pr-20261005">.sbs-about-fig{margin:0;display:block}.sbs-about-fig picture{display:block}.sbs-about-fig figcaption{font-size:.85rem;line-height:1.4;color:var(--text-muted);text-align:center;margin:.6rem 0 0}@media(max-width:768px){.sbs-about-inner>.sbs-about-fig{order:2}}.sbs-reviews-band+.article-wrapper,.sbs-trust-band+.post-body-wrap{border-top:1px solid rgba(201,168,76,.18);padding-top:5.5rem}.article-wrapper+.sbs-town-map,.tax-crosslink+.post-cta{padding-top:5.5rem}@media(max-width:768px){.sbs-reviews-band+.article-wrapper,.sbs-trust-band+.post-body-wrap,.article-wrapper+.sbs-town-map,.tax-crosslink+.post-cta{padding-top:4rem}}</style>
 <style>
 /* SBS tap targets 2026-08-12 — 40px minimum tap targets on mobile, CSS only, additive */
@@ -399,6 +249,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+    <link rel="stylesheet" href="/assets/service-areas.css">
 </head><body>
 
     <!-- NAV -->
@@ -436,7 +288,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <li><a href="https://www.sheabusinesssolutions.com/#process">Process</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/#testimonials">Reviews</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/#about">About</a></li>
-            <li><a href="https://www.sheabusinesssolutions.com/#contact">Contact</a></li>
+            <li><a href="#quote-form">Contact</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/Blog/">Blog</a></li>
         </ul>
         <div class="nav-cta">
@@ -500,20 +352,19 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="post-hero-inner fade-up">
             <div class="hero-grid">
             <div class="hero-copy">
-            <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://www.sheabusinesssolutions.com/">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Bookkeeping in Celebration, FL</span></nav>
-            <span class="post-category-tag">Service Area</span>
-            <h1>Bookkeeping Services in <br><span class="gold">Celebration, FL</span></h1>
-            <div class="post-meta" style="margin-top:1.5rem;">
-                <span class="post-meta-item">QuickBooks Level 2 ProAdvisor</span>
-                <span class="post-meta-divider"></span>
-                <span class="post-meta-item">Serving Celebration &amp; the Orlando Area</span>
-                <span class="post-meta-divider"></span>
-                <span class="post-meta-item">Free Consultation</span>
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">&rsaquo;</span><a href="/service-areas">Service areas</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Bookkeeping for Celebration</span></nav>
+                <span class="post-category-tag">Based in Orlando, Florida · Online service</span>
+                <h1>Bookkeeping in <br><span class="gold">Celebration, FL</span></h1>
+                <p class="area-intro">Shea handles monthly books and QuickBooks cleanup for Celebration businesses and independent professionals. If another firm shares your space or some of your costs, we can reconcile what each party paid.</p>
+                <p class="area-origin">Free phone or video consultation. In-person meetings by arrangement.</p>
+                <div class="area-quicklinks">
+                    <a href="#area-guide">Dividing the cost of a shared suite</a>
+                    <a href="#area-faq">Common questions</a>
+                </div>
             </div>
-        </div>
             <aside class="hero-form-card" id="quote-form">
                 <p class="hero-form-title">Get a Free Assessment</p>
-                <p class="hero-form-sub">Tell us where the books stand. You get an answer the same business day.</p>
+                <p class="hero-form-sub">Tell us what you need help with and when you last balanced the books.</p>
                 <div class="form-rating" style="display:flex;align-items:center;gap:.5rem;margin:0 0 .9rem;"><span style="color:#C9A84C;letter-spacing:2px;font-size:1rem;" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span style="font-size:.9rem;"><b>5.0</b> &middot; 23 Google reviews</span></div><p class="form-proof" style="margin:0 0 .9rem;font-size:.82rem;line-height:1.5;color:rgba(255,255,255,.72);border-left:2px solid #C9A84C;padding-left:.6rem;">&ldquo;Absolute pleasure to work with and the help Ryan provided me was immense! He made the complicated simple&hellip;&rdquo; &middot; <b>Derek Bernier</b>, verified Google review</p>
                 <form class="hero-lead-form" action="https://api.web3forms.com/submit" method="POST">
                     <input type="hidden" name="access_key" value="8bbf8bd5-9752-4920-b4dc-2d5c4c5fdb33">
@@ -526,28 +377,16 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <input id="hf-phone" type="tel" name="phone" placeholder="(555) 000-0000" required autocomplete="tel">
                     <label for="hf-msg">What do you need help with? *</label>
                     <textarea id="hf-msg" name="message" rows="3" placeholder="Behind on the books, payroll, cleanup, setup..." required></textarea>
+                    <p class="form-privacy">Web3Forms delivers this request to us. Leave out tax IDs, bank details and other sensitive information. <a href="/privacy-policy">Privacy Policy</a></p>
+                    <label class="sbs-share" hidden><input type="checkbox" autocomplete="off" disabled><span>This is a non-tax inquiry. I agree to share my name and phone number with Bloomview Growth to measure marketing results (optional).</span></label>
                     <button type="submit" class="hero-form-btn">Request a Free Assessment</button>
-                <p class="form-privacy">Read our <a href="/privacy-policy">Privacy Policy</a> before sending your details.</p>
 </form>
                 <div class="hero-form-success" hidden><p>Message received. We'll be in touch the same business day.</p></div>
             </aside>
             </div>
         </div>
     </section>
-        <!-- Bloomview entity block (additive) -->
-    <section data-section="about-business" class="sbs-entity-facts fade-up" aria-label="About Shea Business Solutions Bookkeeping &amp; Tax" style="max-width:1100px;margin:2rem auto 0;padding:1.75rem 1.5rem;background:var(--charcoal-mid);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:12px">
-      <p class="sbs-about-eyebrow" style="margin-top:0">About <a href="https://www.sheabusinesssolutions.com/" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">Shea Business Solutions</a> Bookkeeping &amp; Tax</p>
-      <ul class="check-list">
-      <li><a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions Bookkeeping &amp; Tax</a> is an Orlando accounting firm run by Ryan Shea, a QuickBooks Level 2 Certified ProAdvisor and Certified Payroll Specialist.</li>
-      <li>The firm provides monthly bookkeeping, payroll, and tax preparation for small businesses in Celebration, FL.</li>
-      <li>It works from Orlando and serves Celebration along with nearby Central Florida communities, among them Lake Nona, Winter Park, Celebration, and Kissimmee. Celebration is a master-planned community and census-designated place in Osceola County, near Walt Disney World Resort.</li>
-      <li>Its ProAdvisor certification comes from <a href="https://quickbooks.intuit.com/" target="_blank" rel="noopener">Intuit</a>, maker of QuickBooks, and the day-to-day work runs inside QuickBooks Online and QuickBooks Payroll.</li>
-      <li>Shea Business Solutions Bookkeeping &amp; Tax answers every call, text, and email the same business day.</li>
-      <li>Shea Business Solutions Bookkeeping &amp; Tax offers payment plans.</li>
-      </ul>
-    </section>
 
-    <!-- Bloomview visual-rhythm: trust band (additive) -->
     <section data-section="trust" class="sbs-trust-band fade-up" aria-label="Credentials and service standards">
       <div class="sbs-trust-inner">
         <div class="sbs-trust-item"><span class="sbs-trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span><div class="sbs-trust-label">Level 2 QuickBooks ProAdvisor</div></div>
@@ -557,12 +396,48 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
       </div>
     </section>
 
+    <article id="area-guide" class="area-guide" data-section="article" aria-labelledby="area-topic">
+        <p class="area-kicker" id="area-topic">Independent practices</p>
+        <div class="area-story">
+            <h2>Sharing a suite on Celebration Boulevard</h2>
+            <p>When two practices share a reception area and one pays the bills, the bank balance can be misleading. We help Celebration business owners check each share before the next rent payment.</p>
+            <p><a href="https://www.adventhealth.com/locations/practices/adventhealth-medical-group/primary-care-network-celebration">Celebration Boulevard has outpatient medical offices</a>. Imagine two independent practitioners nearby who rent adjoining treatment rooms, share a waiting area and use one internet account. The landlord sends a single bill. One practice pays it and waits for reimbursement from the other.</p>
+            <p>We start with the lease and the written cost-sharing agreement. Identify who signed each contract, which business actually paid and how the two agreed to divide costs. Keep each practice’s bank, payroll and accounting records separate.</p>
+            <h2>One invoice can use more than one split</h2>
+            <p class="area-example">If the agreed rent split is 60/40 on $4,000, the smaller share is $1,600. If both practices split a $180 internet bill equally, the same practice owes another $90. Its combined share is $1,690.</p>
+            <p>Applying 40% to everything would produce $1,672. That $18 difference repeats every month until someone checks the formula. We keep a schedule by expense so a change to the lease does not silently change the allocation for phones, supplies or software.</p>
+            <h2>Reconciling the amount still owed</h2>
+            <p>At month-end, we compare the agreed share with amounts paid by the other practice. A reimbursement sent in two installments should close one balance. We flag expenses outside the agreement, such as equipment used by only one practitioner, for a separate decision.</p>
+            <p>For <a href="/dental-med-spa-bookkeeping-orlando">practice bookkeeping</a>, start with aggregate payment summaries, vendor bills and redacted settlement reports. Leave patient identities, appointment notes and clinical information in the practice system. We can discuss the financial totals during the initial call.</p>
+        </div>
+        <div id="area-faq" data-section="faq">
+            <h2>Frequently asked questions</h2>
+            <details>
+                <summary>Can you show what it costs to keep a room open one more day?</summary>
+                <p>We can compare additional staffing, cleaning and supplies with collections for that day. Fixed rent stays visible separately so you can see which expenses would change.</p>
+            </details>
+            <details>
+                <summary>What if a new practitioner moves in halfway through the month?</summary>
+                <p>Save the signed start date and any agreed proration. We can apply the old and new shares to the appropriate periods and show each calculation.</p>
+            </details>
+            <details>
+                <summary>Should I send insurance claim details to explain a deposit?</summary>
+                <p>Start with a redacted batch total, deposit date and nonclinical payment reference. Avoid sharing patient-level records or medical information through the contact form.</p>
+            </details>
+        </div>
+        <div class="area-offer">
+            <h2>Working with Shea Business Solutions</h2>
+            <p><a href="/bookkeeping-services-orlando">Monthly bookkeeping</a> starts at $350 and includes account reconciliation and financial reports. <a href="/payroll-services-orlando">Payroll</a> starts at $100 per month. For <a href="/quickbooks-cleanup-orlando">QuickBooks cleanup</a>, we review the file for free, agree on the scope and use a prepaid hourly retainer.</p>
+            <p><a href="/small-business-tax-prep-orlando">Small business tax preparation</a></p>
+                <a class="area-return" href="#quote-form">Request a free assessment</a>
+        </div>
+        <p class="area-date">Shea Business Solutions · <time datetime="2026-12-29">Updated December 29, 2026</time></p>
+    </article>
 
-    <!-- ARTICLE BODY -->
     <section data-section="reviews" class="sbs-reviews-band fade-up" aria-label="Client reviews" style="background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem">
       <div style="max-width:1000px;margin:0 auto">
         <p style="color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 .4rem;text-align:center">5.0 on Google</p>
-        <h2 style="color:var(--off-white);margin:0 0 2rem;text-align:center">What Orlando clients say about working with us near Celebration</h2><p class="sbs-rv-sel" style="margin:-1.4rem 0 1.6rem;text-align:center;color:var(--text-muted);font-size:.9rem">A selection of 3 client reviews, quoted word for word.</p>
+        <h2 style="color:var(--off-white);margin:0 0 2rem;text-align:center">What clients say about Shea Business Solutions</h2><p class="sbs-rv-sel" style="margin:-1.4rem 0 1.6rem;text-align:center;color:var(--text-muted);font-size:.9rem">A selection of 3 client reviews, quoted word for word.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem">
           <blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0">
             <span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
@@ -584,200 +459,26 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
       </div>
     </section>
 
-        <article class="article-wrapper">
-        <div class="article-body">
-
-            <p class="fade-up">Shea Business Solutions offers bookkeeping services in Celebration, FL. Celebration is the master-planned town The Walt Disney Company built south of the parks, and its downtown holds the only Class A offices in Osceola County.</p>
-            <p class="fade-up"><a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a> handles the books for small businesses across the Orlando area, and Celebration sits inside that territory. Monthly bookkeeping, QuickBooks setup and cleanup, payroll, and tax preparation, all handled by a <strong>QuickBooks Level 2 ProAdvisor</strong> who answers the same business day.</p>
-
-            <p class="fade-up">The work happens in QuickBooks and it happens remotely. No office to drive to, no new software to learn.</p>
-
-
-            <div class="bv-proof-strip fade-up" role="group" aria-label="Why Shea Business Solutions">
-                <div class="bv-proof-tile"><span class="bv-proof-num">5.0</span><span class="bv-proof-lab">Average Google rating</span></div>
-                <div class="bv-proof-tile"><span class="bv-proof-num">Same&#8209;Day</span><span class="bv-proof-lab">Answer on every message</span></div>
-                <div class="bv-proof-tile"><span class="bv-proof-num">Flat&#8209;Rate</span><span class="bv-proof-lab">Quoted before work starts</span></div>
-                <div class="bv-proof-tile"><span class="bv-proof-num">Level&nbsp;2</span><span class="bv-proof-lab">Certified QuickBooks ProAdvisor</span></div>
-            </div>
-
-            <h2 class="fade-up">Who is actually doing business in Celebration</h2>
-
-
-            <p class="fade-up">Celebration is still unincorporated, governed through a community development district rather than a city hall. Downtown runs on hospitality and professional services: the restaurants and shops along Market Street and the offices in the only Class A buildings in the county, with more than 500 registered companies working out of Celebration's plazas and office space.</p>
-
-            <p class="fade-up">Around downtown, the economy leans professional and medical. AdventHealth Celebration, the Mediterranean-style hospital that opened as Celebration Health, anchors a cluster of medical practices, therapists, and health businesses, and the town's affluent household base supports consultants, agencies, design firms, and self-employed professionals working from home offices. Vacation-rental and hospitality operators serve the steady flow of visitors staying near the parks.</p>
-
-            <div class="fact-card fade-up"><p>The books end up looking alike across those trades: project-based or appointment-based revenue, a mix of W-2 staff and 1099 contractors, and an owner or partner doing the bookkeeping after hours because the practice is not big enough for a full-time finance person.</p></div>
-
-            <h2 class="fade-up">Bookkeeping problems in a professional-services town like Celebration</h2>
-
-            <p class="fade-up">Celebration's mix of practices, consultants, and agencies breaks differently than a retail market. Mixing personal and business spending in one account is the classic.</p>
-
-            <p class="fade-up">It feels harmless until tax time, when owner draws look like expenses and real deductions get missed. Separating the two is usually where a cleanup starts.</p>
-
-            <p class="fade-up">Lending is the second pressure point. Professionals expanding a practice, adding a location, or buying out a partner need financial statements a bank will actually accept, and books that were good enough for a tax return rarely clear that bar.</p>
-
-            <div class="fact-card fade-up"><p>An Orlando-area fitness studio we worked with could not secure a bank loan because its statements were inaccurate; after we rebuilt the chart of accounts, integrated its booking software with QuickBooks Online, and put real monthly P&amp;L and balance sheet reporting in place, the verified financials secured a $75,000 expansion loan. </p></div>
-
-            <p class="fade-up">Payroll for growing practices is the third. The first few W-2 hires bring quarterly reemployment filings, federal deposits, and year-end forms, and a mix of employees and 1099 contractors means <a href="https://www.sheabusinesssolutions.com/Blog/1099-vs-w2-employee-florida-small-business">worker classification</a> and W-9 collection have to be right. We covered the general traps in our post on <a href="https://www.sheabusinesssolutions.com/Blog/bookkeeping-mistakes-small-business-orlando">common bookkeeping mistakes Orlando businesses make</a>, and the <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">payroll services</a> page covers the employer side.</p>
-
-            <p class="fade-up">There is also a statewide change worth checking for anyone leasing that Class A office space. Florida repealed its sales tax on commercial rent effective October 1, 2025, the last state that charged it, so rent invoices should have dropped that tax line for any rental period starting in October 2025. At downtown Celebration office rents that adds up, so check the books aren't still coding the old tax line out of habit.</p>
-
-            <h2 class="fade-up">What Shea Business Solutions handles for Celebration businesses</h2>
-
-            <p class="fade-up">The full list lives on our <a href="https://www.sheabusinesssolutions.com/services">services page</a>, but for a Celebration owner it comes down to this:</p>
-
-            <ul class="fade-up">
-                <li><strong>Monthly bookkeeping.</strong> Categorization, reconciliations, and a monthly P&amp;L and balance sheet you can read. Starts at $350 per month and scales with volume.</li>
-                <li><strong>QuickBooks setup and cleanup.</strong> New files built right, or messy files rebuilt after years of neglect. Cleanup is <a href="https://www.sheabusinesssolutions.com/flat-rate-bookkeeping-orlando">quoted flat</a> after a free assessment.</li>
-                <li><strong>Payroll processing.</strong> Certified <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">QuickBooks Payroll</a> for employees and contractors, including filings, direct deposit, and year-end forms. Starts at $100 per month.</li>
-                <li><strong>Tax preparation.</strong> Business and individual returns from $90 depending on complexity, with prior-year review available.</li>
-            </ul>
-
-            <p class="fade-up">Pricing stays flat and stated up front on the <a href="https://www.sheabusinesssolutions.com/#pricing">pricing section</a>. If you want to know what a QuickBooks Level 2 ProAdvisor actually does before you hire one, the <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">ProAdvisor page</a> lays it out.</p>
-
-            <h2 class="fade-up">The Florida filing calendar that catches new Celebration owners</h2>
-
-            <p class="fade-up">Florida has no state income tax, and owners read that as no state filings. A Celebration business with even one employee files an RT-6 reemployment tax report every quarter on the first $7,000 of each employee's wages.</p>
-            <p class="fade-up">We walked through the employer side in our guide to <a href="https://www.sheabusinesssolutions.com/Blog/payroll-taxes-florida-small-business">Florida payroll taxes for small businesses</a>. Celebration is unincorporated, and its ZIP code, 34747, is sometimes listed under the Kissimmee name.</p>
-
-            <p class="fade-up">Contractors you paid need 1099-NEC forms by January 31, and the April 1 tangible personal property return covers business equipment, furniture, and fixtures, with the first $25,000 of assessed value exempt only if the return gets filed. Pass-through owners also carry quarterly federal estimated payments, which are hard to size when the books are months behind.</p>
-
-            <!-- Bloomview addition (checklist row 530): source IRS FL-2024-10, read 2026-10-28 -->
-            <div class="fact-card fade-up"><p class="fade-up">Hurricanes reach this calendar as well. After Hurricane Milton in October 2024, IRS release FL-2024-10 moved the January 15 and April 15, 2025 estimated tax payments for Osceola County taxpayers to May 1, 2025, a change that applied to the professional and medical offices around downtown Celebration. Payroll tax deposits were the exception and stayed on their regular schedule.</p></div>
-
-            <h2 class="fade-up">Behind on your books in Celebration? That is fixable</h2>
-
-            <p class="fade-up">Owners often reach out in exactly this spot: the file has not been reconciled since last spring, the P&amp;L stopped making sense, and tax season is coming. <a href="https://www.sheabusinesssolutions.com/catch-up-bookkeeping-orlando">Catch-up bookkeeping</a> is one of our core specialties. We reconcile every open month, strip duplicates, recategorize what the bank feed guessed wrong, and clear the transactions distorting the balance sheet.</p>
-
-            <p class="fade-up">The <a href="https://www.sheabusinesssolutions.com/Blog/quickbooks-cleanup-orlando">five signs your QuickBooks needs a cleanup</a> is a good gauge. Every cleanup starts with a free look and a flat quote before work begins.</p>
-
-            <h2 class="fade-up">Getting started from Celebration</h2>
-
-            <p class="fade-up">The first conversation is a free consultation, by phone or video, about your business and where the books stand. No pressure, no commitment. From there you get a clear scope and exact pricing before anything starts, the same <a href="https://www.sheabusinesssolutions.com/#process">three-part process</a> we run for every client.</p>
-            <p class="fade-up">Monthly scope and pricing are listed on the <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">monthly bookkeeping services in Orlando</a> page.</p>
-
-            <p class="fade-up">Call or text <a href="tel:+16037598547">(603) 759-8547</a>, <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">schedule a meeting</a>, or reach out through the <a href="/bookkeeping-celebration-fl#quote-form">contact page</a>. You will hear back the same business day.</p>
-            <h2 class="fade-up">Service pages for Celebration businesses</h2>
-
-            <p class="fade-up">Each service below has its own page with the detail behind it:</p>
-
-            <ul class="fade-up">
-                <li><a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Monthly bookkeeping for Celebration businesses</a></li>
-                <li><a href="https://www.sheabusinesssolutions.com/catch-up-bookkeeping-orlando">Catch-up bookkeeping when Celebration books fall behind</a></li>
-                <li><a href="https://www.sheabusinesssolutions.com/flat-rate-bookkeeping-orlando">Flat-rate bookkeeping pricing for Celebration owners</a></li>
-                <li><a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll services for Celebration employers</a></li>
-                <li><a href="https://www.sheabusinesssolutions.com/small-business-tax-prep-orlando">Small-business tax preparation for Celebration</a></li>
-                <li><a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor work for Celebration businesses</a></li>
-            </ul>
-            <h2 class="fade-up">Which service fits your Celebration business</h2>
-            <div style="overflow-x:auto" class="fade-up">
-            <table style="width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.97rem;background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;overflow:hidden">
-              <thead><tr><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Service</th><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Best when</th><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Starts at</th></tr></thead>
-              <tbody><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Monthly bookkeeping</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">The books are current and you want them kept that way, reconciled and reported every month</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$350 per month</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Catch-up and cleanup</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">Months or years of reconciliations are missing, or the balance sheet no longer ties out</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">Flat quote after the file is reviewed</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Payroll</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">You have employees and need Florida payroll taxes, federal filings, W-2s and 1099s handled</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$100 per month</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Tax preparation</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">You need the business or personal return filed, with planning through the year</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$90 per return</td></tr></tbody>
-            </table>
-            </div>
-            <p class="fade-up" style="font-size:.92rem;opacity:.8">Starting prices are the ones published across this site; exact scope and price are confirmed before any work begins.</p>
-
-
-            <h2 class="fade-up">Frequently asked questions about bookkeeping in Celebration</h2>
-
-            <div data-section="faq" class="faq-acc fade-up">
-                <details open class="faq-item">
-                    <summary>Can you get my Celebration business books lender-ready?</summary>
-                    <div class="faq-a">
-                        <p>Yes. Professionals expanding a practice, adding a location, or buying out a partner need financial statements a lender will trust. The same reporting discipline helped an Orlando-area business secure a $75,000 expansion loan.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary>I run my Celebration business and mix personal spending in the same account. How bad is that?</summary>
-                    <div class="faq-a">
-                        <p>It's a common one. It feels harmless until tax time, when owner draws look like expenses and real deductions get missed. Separating the two is usually where a cleanup starts.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary>What does bookkeeping cost for a Celebration business?</summary>
-                    <div class="faq-a">
-                        <p>Monthly bookkeeping starts at $350 per month and scales with volume. Payroll support starts at $100 per month, and tax preparation starts at $90 depending on complexity, with prior-year review available.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary>How do we get started from Celebration?</summary>
-                    <div class="faq-a">
-                        <p>With a free consultation, by phone or video, about your business and where the books stand. No pressure, no commitment, and you get a clear scope and exact pricing before anything starts.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary>Who actually does the work on my Celebration account?</summary>
-                    <div class="faq-a">
-                        <p>Our owner, a QuickBooks Level 2 Certified ProAdvisor and Certified QuickBooks Payroll Specialist, handles the work directly. Every call, text, and email is answered the same business day, and the work runs remotely in QuickBooks Online and QuickBooks Payroll.</p>
-                    </div>
-                </details>
-            </div>
-</div>
-
-        <!-- LAST UPDATED -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: July 16, 2026</p>
-
-        <!-- AUTHOR BOX -->
-        <div class="author-box fade-up">
-            <div class="author-avatar">RS</div>
-            <div class="author-info">
-                <h3>Ryan Shea</h3>
-                <span class="author-title">QuickBooks Level 2 ProAdvisor &bull; Orlando, FL</span>
-                <p>Ryan Shea is the founder of Shea Business Solutions, a bookkeeping firm serving small businesses throughout the Orlando, Florida area, including Celebration, which has Lake Buena Vista to its north and Four Corners to its west. As a certified QuickBooks Level 2 ProAdvisor, Ryan specializes in QuickBooks setup, cleanup, monthly bookkeeping, payroll processing, and tax preparation, giving business owners accurate financials they can actually rely on.</p>
-            </div>
-        </div>
-
-        <!-- ALSO SERVING -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.95rem;"><strong>Also serving nearby:</strong> <a href="https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl">Kissimmee</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl">St. Cloud</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl">bookkeeping in Windermere</a> &bull; <a href="https://www.sheabusinesssolutions.com/bookkeeping-lake-nona-fl">bookkeeping in Lake Nona</a></p>
-
-    </article>
-
-    <!-- Bloomview driving-directions block (additive): keyless neighbor area maps + Google Maps routes to the published GBP address -->
-
-
-
-
-    <!-- POST CTA -->
-
-    <!-- Bloomview visual-rhythm: real Google-review cards (additive, verbatim reviews) -->
-    <section data-section="how-it-works" class="sbs-hiw fade-up" aria-label="How working with Shea Business Solutions works" style="background:var(--charcoal);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem">
-      <div style="max-width:1000px;margin:0 auto">
-        <p style="color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 .4rem">Our Process</p>
-        <h2 style="color:var(--off-white);margin:0 0 1.5rem">Three steps to financial clarity in Celebration</h2>
-        <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem"><li style="background:var(--charcoal);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin:0"><div style="color:var(--gold);font-size:1.6rem;font-weight:700;line-height:1;margin:0 0 .6rem">01</div><h3 style="color:var(--off-white);font-size:1.1rem;margin:0 0 .5rem">Free consultation</h3><p style="color:var(--text-light);font-size:.92rem;line-height:1.6;margin:0;text-align:left">We start with a free call to understand your Orlando business, your pain points, and exactly what you need. No pressure, no commitment.</p></li><li style="background:var(--charcoal);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin:0"><div style="color:var(--gold);font-size:1.6rem;font-weight:700;line-height:1;margin:0 0 .6rem">02</div><h3 style="color:var(--off-white);font-size:1.1rem;margin:0 0 .5rem">Tailored plan</h3><p style="color:var(--text-light);font-size:.92rem;line-height:1.6;margin:0;text-align:left">We build a customized plan around your business size, industry, and goals. Clear scope of work and exact pricing before anything starts.</p></li><li style="background:var(--charcoal);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin:0"><div style="color:var(--gold);font-size:1.6rem;font-weight:700;line-height:1;margin:0 0 .6rem">03</div><h3 style="color:var(--off-white);font-size:1.1rem;margin:0 0 .5rem">We handle the rest</h3><p style="color:var(--text-light);font-size:.92rem;line-height:1.6;margin:0;text-align:left">Clean books every month, responsive support whenever you have questions, and financial clarity all year long.</p></li></ol>
-        <p style="margin:1.5rem 0 0"><a href="/bookkeeping-celebration-fl#quote-form" style="color:var(--gold);font-weight:600;text-decoration:none">Start with a free assessment &rsaquo;</a></p>
-      </div>
-    </section>
-
-
-    <!-- Bloomview visual-rhythm: meet-the-bookkeeper photo band (additive) -->
     <section data-section="who-we-are" class="sbs-about-band fade-up" aria-label="Meet Ryan Shea">
       <div class="sbs-about-inner">
         <figure class="sbs-about-fig"><picture><source type="image/webp" srcset="images/ryan_about-500.webp 500w, images/ryan_about.webp 900w" sizes="(max-width:768px) 210px, 250px"><img class="sbs-about-photo" src="images/ryan_about.webp" srcset="images/ryan_about-500.webp 500w, images/ryan_about.webp 900w" sizes="(max-width:768px) 210px, 250px" width="900" height="988" loading="lazy" alt="Ryan J. Shea, owner of Shea Business Solutions"></picture><figcaption>Ryan Shea, QuickBooks ProAdvisor</figcaption></figure>
         <div class="sbs-about-copy">
           <p class="sbs-about-eyebrow">Your Bookkeeper</p>
-          <h2>Meet Ryan Shea, the bookkeeper serving Celebration</h2>
-          <p>Shea Business Solutions is run by Ryan J. Shea, a Level 2 QuickBooks ProAdvisor and Certified Payroll Specialist. He keeps the books clean for small businesses across the Orlando area, from monthly bookkeeping and QuickBooks cleanup to payroll and tax preparation.</p>
-          <p>The work runs remotely and the answers come back the same business day. When something in your numbers needs a decision, you hear about it in plain language, not accountant speak.</p>
-          <div class="sbs-about-btns">
+          <h2>Meet Ryan Shea</h2>
+            <p>Ryan J. Shea runs Shea Business Solutions in Orlando. He is a Level 2 QuickBooks ProAdvisor and Certified Payroll Specialist. Ryan reviews your books with you, explains any open items and helps you decide what needs attention first.</p>
+            <div class="sbs-about-btns">
             <a class="sbs-btn sbs-btn-gold" href="tel:+16037598547">Call (603) 759-8547</a>
             <a class="sbs-btn sbs-btn-ghost" href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Free Meeting</a>
           </div>
         </div>
       </div>
     </section>
-    <section data-section="tax-crosslink" class="tax-crosslink" aria-label="Tax preparation services" style="max-width:1100px;margin:0 auto;padding:2rem 1.5rem;">
-        <h2 style="font-size:1.35rem;margin-bottom:0.5rem;">Tax preparation for Celebration businesses</h2>
-        <p style="font-size:0.95rem;line-height:1.6;">Beyond monthly bookkeeping, Shea Business Solutions prepares business and individual tax returns for clients throughout Central Florida. Explore <a href="https://www.sheabusinesssolutions.com/tax-windermere-fl">Windermere tax prep</a>, <a href="https://www.sheabusinesssolutions.com/tax-winter-park-fl">tax preparation in Winter Park</a>, and <a href="https://www.sheabusinesssolutions.com/tax-baldwin-park-fl">business tax returns in Baldwin Park</a>.</p>
-    </section>
 
     <div class="post-cta" data-section="closing-cta">
         <div class="post-cta-inner fade-up">
             <span class="section-label">Free Consultation</span>
-            <h2>Clean books for your <span class="gold">Celebration business</span></h2>
-            <p>Get a free, no-obligation review of where your books stand. We will tell you exactly what needs doing and quote it flat, with no surprises.</p>
+            <h2>Which costs do you share?</h2>
+            <p>Describe the office arrangement and types of bills you share. Keep patient information private.</p>
             <span class="post-cta-phone">(603) 759-8547</span>
             <div class="post-cta-btns">
                 <a href="tel:+16037598547" class="btn btn-primary">
@@ -801,7 +502,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <picture style="display:block"><source type="image/webp" srcset="images/logo_header_440.webp"><img width="440" height="142" loading="lazy" src="images/logo_header_440.webp" alt="Shea Business Solutions logo in the site footer, QuickBooks ProAdvisor in Orlando FL"></picture>
                 </div>
                 <p class="footer-tagline">QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</p>
-                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="footer-col">
                 <h3>Services</h3>
@@ -836,15 +537,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
         <div class="footer-social">
 
-
-
-
-
         </div>
         <div class="footer-preferred-source" style="text-align:center;padding:1.5rem 0 0">
-            <a href="https://www.google.com/preferences/source?q=sheabusinesssolutions.com" target="_blank" rel="noopener" aria-label="Add Shea Business Solutions as a preferred source on Google">
-                <img src="/images/google-preferred-source-badge-en.png" srcset="/images/google-preferred-source-badge-en@2x.png 2x" width="180" height="57" alt="Add as a preferred source on Google" loading="lazy" decoding="async" style="display:inline-block">
-            </a>
+            <a class="sbs-google-favorite" href="https://www.google.com/preferences/favorites?q=sheabusinesssolutions.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a>
         </div>
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
@@ -908,96 +603,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
         // Email links use their native mailto action.
 </script>
-    <script>
-    (function () {
-        var f = document.querySelector('.hero-lead-form');
-        if (!f) return;
-        f.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var b = f.querySelector('button');
-            b.disabled = true; b.textContent = 'Sending...';
-            fetch(f.action, { method: 'POST', body: new FormData(f) })
-                .then(function (r) { return r.json(); })
-                .then(function (d) {
-                    if (d.success) { f.hidden = true; document.querySelector('.hero-form-success').hidden = false; }
-                    else { b.disabled = false; b.textContent = 'Request a Free Assessment'; }
-                })
-                .catch(function () { b.disabled = false; b.textContent = 'Request a Free Assessment'; });
-        });
-    })();
-    </script>
-    <!-- GA4: inline-success lead conversion (sibling observer; the existing hero-lead-form handler is untouched) -->
-    <script type="text/plain" data-category="analytics">
-    (function () {
-        if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-        var s = document.querySelector('.hero-form-success');
-        if (!s) return;
-        var fired = false;
-        new MutationObserver(function () {
-            if (fired || s.hidden) return;
-            fired = true;
-            if (typeof gtag === 'function') {
-                gtag('event', 'generate_lead', { send_to: 'G-LYDBN7KGBN', form_id: 'hero-lead-form', page_location: location.href });
-            }
-        }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-    })();
-    </script>
-    <!-- Bloomview: first-party lead-log beacon. Sibling block - the .hero-lead-form handler and
-         the GA4 generate_lead observer above are untouched. Fire-and-forget: sendBeacon cannot
-         delay, block or fail the real web3forms submission. -->
-    <script>
-    (function () {
-        if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-        var f = document.querySelector('.hero-lead-form');
-        var s = document.querySelector('.hero-form-success');
-        if (!f || !s) return;
-        var snap = null;
-        f.addEventListener('submit', function () {
-            try {
-                var d = new FormData(f);
-                var bv = {}; try { bv = (window.bvAttr && window.bvAttr()) || {}; } catch (e) {} snap = {
-                    name: d.get('name') || '', phone: d.get('phone') || '',
-                    email: d.get('email') || '', message: d.get('message') || '',
-                    subject: d.get('subject') || '', form: 'hero-lead-form', page: location.href, ft: (window.bvgFT ? window.bvgFT() : ''), bv_channel: bv.bv_channel || '', bv_landing: bv.bv_landing || '', bv_evidence: bv.bv_evidence || ''
-                };
-            } catch (e) {}
-        }, true);
-        var sent = false;
-        new MutationObserver(function () {
-            if (sent || s.hidden || !snap) return;
-            sent = true;
-            try {
-                navigator.sendBeacon('/api/lead-log',
-                    new Blob([JSON.stringify(snap)], { type: 'text/plain;charset=UTF-8' }));
-            } catch (e) {}
-        }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-    })();
-    </script>
-<script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script>
-<!-- bvg-ty-redirect-2026-08-25 | Website Checklist v15 row 136: a lead form must land the visitor on the
-     real /thank-you/ URL, never an inline "thanks, we got it" text swap. PURE ADD - the existing inline
-     success handler and every conversion observer bound to .hero-form-success are untouched and fire first
-     (MutationObserver callbacks run as microtasks, ahead of this timer; sendBeacon survives the unload).
-     bvg_lead_pending is deliberately NOT set, so /thank-you/ does not re-fire lead_created / generate_lead /
-     the lead-log beacon for a lead this page already counted. -->
-<script>
-(function () {
-  if (window.__bvgTyRedirect) return; window.__bvgTyRedirect = true;
-  function wire() {
-    var s = document.querySelector('.hero-form-success');
-    if (!s) return;
-    var went = false;
-    new MutationObserver(function () {
-      if (went || s.hidden) return;
-      went = true;
-      setTimeout(function () { window.location.href = '/thank-you/'; }, 600);
-    }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
-  else wire();
-})();
-</script>
-
 
     <style>.sbs-sticky-cta{display:none}@media (max-width:768px){.sbs-sticky-cta{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:9000;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:var(--charcoal,#1A1A1A);border-top:1px solid var(--border-strong,rgba(201,168,76,.5))}.sbs-sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-family:'Jost','Jost Fallback',sans-serif;font-weight:600;font-size:.95rem;text-decoration:none}.sbs-sticky-call{background:var(--gold,#C9A84C);color:#1A1A1A}.sbs-sticky-quote{background:transparent;color:var(--gold,#C9A84C);border:1px solid var(--gold,#C9A84C)}body{padding-bottom:76px}.mobile-call-cta{display:none!important}.sbs-sticky-cta{animation:sbsStickyIn .28s ease-out both}}@keyframes sbsStickyIn{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){.sbs-sticky-cta{animation:none}}@media print{.sbs-sticky-cta{display:none}}</style>
 

@@ -52,7 +52,7 @@
         menu.addEventListener('click', function (event) {
             if (event.target.closest('a[href]')) setMenu(false, false);
         });
-        window.matchMedia('(min-width: 769px)').addEventListener('change', function (event) {
+        window.matchMedia('(min-width: 1280px)').addEventListener('change', function (event) {
             if (event.matches) setMenu(false, false);
         });
     }

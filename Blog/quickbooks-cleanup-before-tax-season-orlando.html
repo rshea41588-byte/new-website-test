@@ -5,18 +5,9 @@
     <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
     <link rel="stylesheet" href="/assets/site-consent.css">
     <script defer src="/assets/vendor/cookieconsent/cookieconsent.umd.js"></script>
+    <script defer src="/assets/site-measurement.js"></script>
     <script defer src="/assets/site-consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script type="text/plain" data-category="analytics">/* perf-defer-3p-2026-09-08: load GA (gtag.js) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://www.googletagmanager.com/gtag/js?id=G-LYDBN7KGBN';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-    <script type="text/plain" data-category="analytics">
-        window.dataLayer = window.dataLayer || [];
 
-        gtag('js', new Date());
-        gtag('config', 'G-LYDBN7KGBN'); // Bloomview Growth agency GA4 (added alongside, does not replace)
-    </script>
-    <!-- GA4: phone-call click tracking (sibling listener; does not touch the OpenAI Ads tel listener) -->
-    <script type="text/plain" data-category="analytics">document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','phone_call',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,80),page_location:location.href});}},true);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://www.sheabusinesssolutions.com/images/favicon.ico" type="image/x-icon">
@@ -41,7 +32,7 @@
       "headline": "QuickBooks Cleanup Before Tax Season: The Orlando Small Business Checklist",
       "description": "A step-by-step QuickBooks cleanup checklist Orlando small businesses can run before tax season: reconciliations, 1099s, RT-6 payroll ties, sales tax, and TPP prep.",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-07-16",
+      "dateModified": "2026-12-29",
       "author": {
         "@type": "Person", "@id": "https://www.sheabusinesssolutions.com/#ryan-shea", "worksFor": {"@id": "https://www.sheabusinesssolutions.com/#business"},
         "name": "Ryan Shea",
@@ -858,94 +849,6 @@
         /* == end BV footer balance == */
     </style>
 
-
-  <!-- OpenAI Ads Measurement Pixel -->
-  <script type="text/plain" data-category="marketing">
-    window.oaiq = window.oaiq || function () { (window.oaiq.q = window.oaiq.q || []).push(arguments); };
-    oaiq("init", { pixelId: "1F5g6WgWCyxiUeo7YqJkgL" });
-  </script>
-  <script type="text/plain" data-category="marketing">/* perf-defer-3p-2026-09-08: load OpenAI pixel (oaiq) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-  <!-- OpenAI Ads conversions v2 (Bloomview 2026-08-27): ONE optimization signal, three actions.
-       lead_created fires on form submit, Calendly click AND tel: click - it is the single conversion
-       event the campaign optimizes on (Ads Manager allows only one per campaign). appointment_scheduled
-       and custom phone_call ALSO fire, as reporting-only breakdowns. -->
-  <script type="text/plain" data-category="marketing">
-  /* Bloomview first-touch attribution (2026-08-25). Ads land on one page and the visitor often
-     submits on another, so the lead beacon was recording the SUBMIT page - an ad lead read as
-     organic. Stash the first page of the session once; bvgFT() flattens it onto every lead. */
-  (function () {
-    try {
-      if (!sessionStorage.getItem("bvg_ft")) {
-        var q = new URLSearchParams(location.search);
-        var ft = { landing: (location.pathname + location.search).slice(0, 200), ref: (document.referrer || "").slice(0, 200) };
-        ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-          var v = q.get(k); if (v) ft[k] = v.slice(0, 120);
-        });
-        sessionStorage.setItem("bvg_ft", JSON.stringify(ft));
-      }
-    } catch (e) {}
-  })();
-  window.bvgFT = function () {
-    try {
-      var raw = sessionStorage.getItem("bvg_ft"); if (!raw) return "";
-      var f = JSON.parse(raw), out = [];
-      if (f.landing) out.push("landing=" + f.landing);
-      if (f.ref) out.push("ref=" + f.ref);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-        if (f[k]) out.push(k + "=" + f[k]);
-      });
-      return out.join(" | ");
-    } catch (e) { return ""; }
-  };
-  (function () {
-    if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-    if (window.__bvgOaiq2) return; window.__bvgOaiq2 = true;
-    function eid(p) { return p + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10); }
-    function once(k) { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return true; } }
-    function fire(n, d, o) { try { oaiq("measure", n, d, o); } catch (e) {} }
-
-    /* phone_call - CUSTOM event, reporting only (a custom event cannot be a campaign
-       objective). It ALSO fires lead_created, which is the event the campaign optimizes on.
-       Each source has its own dedup key, so a phone tap no longer consumes the session's
-       one lead_created and a later real form lead still counts. Corrected 2026-09-03. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
-      if (!a || !once("oaiq_call_fired")) return;
-      fire("custom", { type: "custom" }, { custom_event_name: "phone_call", event_id: eid("call") });
-      lead("call"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* appointment_scheduled - fires on the Calendly CTA CLICK.
-       WARNING: counts booking INTENT, not a completed booking. The booking completes on
-       calendly.com, where this pixel does not run. Dylan's explicit call, 2026-08-25. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="calendly.com"]') : null;
-      if (!a || !once("oaiq_appt_fired")) return;
-      fire("appointment_scheduled", { type: "customer_action" }, { event_id: eid("appt") });
-      lead("book"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* lead_created - real form leads. Two success paths exist on this site:
-       (a) redirect pages (home, services...): web3forms redirects to /thank-you/ and the submit
-           handler leaves bvg_lead_pending in sessionStorage. This block runs in <head>, so it
-           reads that stash BEFORE the body script on /thank-you/ removes it. It never removes it.
-           Gating on the stash means a refresh or direct visit to /thank-you/ is NOT counted.
-       (b) inline pages (city/money pages): the existing handler un-hides .hero-form-success. */
-    function lead(src) { if (once("oaiq_lead_fired_" + (src || "form"))) fire("lead_created", { type: "customer_action" }, { event_id: eid("lead") }); }
-    try { window.bvgLead = lead; } catch (e) {}
-    try {
-      if (/\/thank-you(\/|\/index\.html)?$/.test(location.pathname) && sessionStorage.getItem("bvg_lead_pending")) lead("form");
-    } catch (e) {}
-    function wireInline() {
-      var s = document.querySelector(".hero-form-success");
-      if (!s) return;
-      new MutationObserver(function () { if (!s.hidden) lead("form"); }).observe(s, { attributes: true, attributeFilter: ["hidden"] });
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireInline);
-    else wireInline();
-  })();
-  </script>
 <style>
 /* SBS visibility fixes 2026-08-06 (rev2: nav overlay + blog table + blog caption + content link color) — CSS only, additive */
 nav.breadcrumb{position:static;height:auto;padding:0;background:none;backdrop-filter:none;border-bottom:none;z-index:auto;}
@@ -969,10 +872,9 @@ main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-r
 @media (prefers-reduced-motion: reduce) { .fade-up, .fade-up.animate, .fade-up.visible, .fade-up.fu-force { opacity: 1; transform: none; transition: none; animation: none; } }
 @media print { .fade-up, .fade-up.animate, .fade-up.visible, .fade-up.fu-force { opacity: 1 !important; transform: none !important; transition: none !important; } }
 </style>
-<!-- callrail swap.js href-only (bloomview 2026-09-30): visible number stays real, tel: link swaps --><script type="text/plain" data-category="marketing">(function(){if(!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname))return;var NS='6037598547'.split(','),SRC='https://cdn.callrail.com/companies/768771260/e20dabd56acbcf5c3d0f/12/swap.js',sep='[\\s.\\-\\u00a0\\u2010-\\u2015]?',pats=[];for(var i=0;i<NS.length;i++){var n=NS[i];pats.push('(\\+?1'+sep+')?\\(?'+n.slice(0,3)+'\\)?'+sep+n.slice(3,6)+sep+n.slice(6));}var R=new RegExp(pats.join('|'),'g');function skip(e){for(;e&&e.nodeType===1;e=e.parentNode){var t=e.tagName;if(t==='SCRIPT'||t==='STYLE'||t==='NOSCRIPT'||t==='TEXTAREA'||t==='TITLE'||e.hasAttribute('data-calltrk-noswap'))return true;}return false;}function wrap(root){if(!root||!root.nodeType)return;if(root.nodeType===3)root=root.parentNode;if(!root||skip(root))return;var w=document.createTreeWalker(root,4,null),n,list=[];while((n=w.nextNode())){R.lastIndex=0;if(R.test(n.nodeValue)&&!skip(n.parentNode))list.push(n);}for(var i=0;i<list.length;i++){var t=list[i];if(!t.parentNode)continue;var s=document.createElement('span');s.setAttribute('data-calltrk-noswap','');s.style.cssText='font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:inherit';t.parentNode.replaceChild(s,t);s.appendChild(t);}}function go(){try{wrap(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++)wrap(a[j]);}}).observe(document.body,{childList:true,subtree:true});}catch(e){}load();}function load(){var s=document.createElement('script');s.async=1;s.src=SRC;(document.head||document.documentElement).appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 
 <style>.sbs-proof-strip{display:flex!important;align-items:center;justify-content:center;gap:.45rem;line-height:1.2;flex-wrap:wrap}.sbs-proof-strip span{display:inline!important;line-height:1.2;margin:0;padding:0;white-space:nowrap}.sbs-proof-strip:hover{background:var(--charcoal-light)}.post-hero,.blog-hero{padding-top:2.2rem!important}@media(max-width:640px){.sbs-proof-strip{font-size:.85rem}}</style>
-<script type="text/plain" data-category="marketing" data-src="/assets/bv-attr.js" defer></script>
+
 <style>.fact-card{margin:1.7rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:10px;background:rgba(201,168,76,0.05)}</style>
 <style>
 /* SBS tap targets 2026-08-12 — 40px minimum tap targets on mobile, CSS only, additive */
@@ -995,6 +897,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body>
@@ -1053,7 +956,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
     </nav>
 <main>
     <a data-section="social-proof" class="sbs-proof-strip" href="https://www.google.com/maps?cid=13996863349911463635" target="_blank" rel="noopener nofollow" aria-label="Rated 5.0 from 23 Google reviews - open the Google Business Profile" style="display:block;width:100%;background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);border-bottom:1px solid rgba(201,168,76,.22);padding:.6rem 1rem;text-align:center;text-decoration:none;margin-top:80px"><span style="color:#C9A84C;letter-spacing:2px;font-size:.95rem" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span style="color:var(--off-white);font-size:.9rem;font-weight:700">5.0</span> <span style="color:var(--text-light);font-size:.9rem">from 23 Google reviews</span></a>
-
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
@@ -1125,12 +1027,11 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
       </div>
     </section>
 
-
     <!-- ARTICLE BODY -->
     <article class="article-wrapper">
         <div class="article-body">
 
-            <p class="fade-up">Here is the short version. Before tax season, an Orlando small business needs every bank and credit card account reconciled through December 31, the bank feed fully categorized, duplicates removed, contractor payments matched to W-9s for January 31 form 1099-NEC deadlines, payroll totals tied out against quarterly RT-6 filings, sales tax remittances reconciled, and a fixed-asset list ready for the tangible personal property return due April 1. Work through those in order and your tax preparer gets a clean file instead of a shoebox.</p>
+            <p class="fade-up">Here is the short version. Before tax season, an Orlando small business needs every bank and credit card account reconciled through December 31, the bank feed fully categorized, duplicates removed, contractor payments matched to W-9s for any required Forms 1099-NEC, payroll totals tied out against quarterly RT-6 filings, sales tax remittances reconciled, and a fixed-asset list ready for the tangible personal property return due April 1. Work through those in order and your tax preparer gets a clean file instead of a shoebox.</p>
     <!-- bvg-l2-inlink --><p class="fade-up">This guide is published by <a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a>, a QuickBooks Level 2 ProAdvisor practice in Orlando, FL. The same sequence is run as a project on the <a href="https://www.sheabusinesssolutions.com/quickbooks-cleanup-orlando">QuickBooks cleanup in Orlando</a> page.</p>
             <p class="fade-up">The rest of this guide walks each step with the Orlando-specific details attached. It is the same sequence we run on client files every December and January at Shea Business Solutions, and none of it requires anything fancier than QuickBooks Online and a few honest afternoons.</p>
 
@@ -1140,7 +1041,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <p class="fade-up">Add the growth in places like Lake Nona and the St. Cloud corridor, where plenty of owners opened their doors recently and are facing their first full tax season, and January becomes the month the shoebox gets opened. The good news: a focused cleanup in December or early January is a manageable project. The same cleanup in late March is a fire drill.</p>
 
             <h2 class="fade-up">The pre-tax-season checklist</h2>
-
 
             <h3 class="fade-up">1. Reconcile every account through year end</h3>
 
@@ -1162,11 +1062,11 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <h3 class="fade-up">5. Match contractor payments and collect W-9s now</h3>
 
-            <p class="fade-up">Form 1099-NEC is due to your contractors and the IRS by January 31, and the form is only as good as the W-9 behind it. Run a report of everyone you paid for services during the year, check the running totals, and chase the missing W-9s in December, while the contractor still answers the phone. The time to collect a W-9 is before the final invoice gets paid, not after.</p>
+            <p class="fade-up">Review each service vendor’s W-9 and annual payment total. For 2026 the general threshold is $2,000 in qualifying payments per recipient, with exceptions for payee type, payment method and backup withholding. For required Forms 1099-NEC, the usual January 31 deadline moves to February 1, 2027.</p>
 
             <h3 class="fade-up">6. Tie payroll to your RT-6 filings</h3>
 
-            <p class="fade-up">Florida has no state income tax, but employers file an RT-6 reemployment tax report every quarter, paid on the first $7,000 of each employee's wages. Before tax season, tie the four quarterly filings back to what QuickBooks says you actually paid in wages. The W-2 totals you issue in January have to agree with both.</p>
+            <p class="fade-up">Employers subject to Florida reemployment tax file quarterly RT-6 reports. The tax applies to the first $7,000 in covered wages per employee each calendar year. Reconcile gross wages, taxable wages and excluded amounts separately. Document differences between Florida wage reports and federal W-2 boxes.</p>
             <p class="fade-up">Restaurants carry an extra layer here because reported tips flow through payroll too. We rebuilt this exact process for an Orlando restaurant with 15 employees on weekly payroll and tip reporting, and the lesson was simple: reconcile payroll quarterly, not annually. Our guide to <a href="https://www.sheabusinesssolutions.com/Blog/payroll-taxes-florida-small-business" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">Florida payroll taxes</a> covers the employer side in detail.</p>
 
             <h3 class="fade-up">7. Reconcile sales tax remittances</h3>
@@ -1176,7 +1076,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <h3 class="fade-up">8. Build the fixed-asset list for the TPP return</h3>
 
-            <p class="fade-up">April 1 brings the tangible personal property return, filed with the county property appraiser, covering business equipment, furniture, and fixtures. Kitchen hoods, gym racks, machine tools, office desks, all of it. The first $25,000 of assessed value is exempt, but only if the return actually gets filed.</p>
+            <p class="fade-up">Check equipment, furniture and fixtures held on January 1 against the prior asset list. Form DR-405 generally goes to the county property appraiser by April 1. A timely filing can qualify up to $25,000 of assessed value for exemption. Check for a waiver in later years.</p>
             <p class="fade-up">The pre-season job is a clean asset list: what you own, what you paid, and what you bought or disposed of during the year. Scan the year's larger purchases for anything that got expensed but belongs on the asset list.</p>
 
             <h3 class="fade-up">9. Check loan balances against statements</h3>
@@ -1198,7 +1098,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <h2 class="fade-up">Two deadlines that are not about the IRS</h2>
 
-            <p class="fade-up">Owners of pass-through businesses also carry quarterly federal estimated payments, and the fourth-quarter payment lands in mid-January, right in the middle of this checklist. Estimates are hard to size on books that are three months behind, which is its own argument for doing the cleanup in December.</p>
+            <p class="fade-up">Owners of pass-through businesses may need federal estimated payments. If regular installments apply, the last one for a calendar year is usually due in mid-January. Estimates are hard to size on books that are three months behind, which is its own argument for doing the cleanup in December.</p>
             <p class="fade-up">And keep the April 1 tangible property deadline separate in your head from the income-tax deadline. Different return, different office, different date. Plenty of Orlando owners file their income taxes on time every year and never realize the county return exists until the assessment notice arrives.</p>
 
             <h2 class="fade-up">The Orlando industry quick-hits</h2>
@@ -1219,10 +1119,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <h2 class="fade-up">When to hand it to a professional</h2>
 
             <p class="fade-up">If steps one through four are already done and current, the rest is a weekend. If the file has not been reconciled since spring, or the P&amp;L stopped making sense months ago, be honest about the scope. A professional <a href="https://www.sheabusinesssolutions.com/quickbooks-cleanup-orlando" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">QuickBooks cleanup</a> reconciles every open month, strips duplicates, fixes miscategorized transactions, and resolves the old uncleared entries distorting the balance sheet.</p>
-            <p class="fade-up">At Shea Business Solutions every cleanup starts with a free look at your file and ends with a flat quote before any work begins. Once the file is clean, monthly bookkeeping starts at $350 per month, payroll support starts at $100 per month, and tax preparation starts at $90, so staying clean costs less than getting clean.</p>
+            <p class="fade-up">At Shea Business Solutions every cleanup starts with a free look at your file and is billed against a prepaid hourly retainer. Once the file is clean, monthly bookkeeping starts at $350 per month, payroll support starts at $100 per month, and tax preparation starts at $90, so staying clean costs less than getting clean.</p>
 
             <h2 class="fade-up">Common questions about pre-season cleanups</h2>
-
 
             <h3 class="fade-up">How long does the checklist take?</h3>
 
@@ -1246,7 +1145,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
         <!-- AUTHOR BOX -->
         <!-- LAST UPDATED -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: July 16, 2026</p>
+        <aside class="sbs-references"><strong>Official guidance</strong><p><a href="https://www.irs.gov/instructions/i1099mec">IRS Form 1099 instructions</a> · <a href="https://floridarevenue.com/taxes/taxesfees/Pages/reemployment.aspx">Florida reemployment tax</a> · <a href="https://floridarevenue.com/property/Pages/Taxpayers_TangiblePersonalProperty.aspx">Florida tangible personal property rules</a> · <a href="https://www.irs.gov/instructions/iw2w3">IRS Form W-2 instructions</a></p></aside>
+        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: December 29, 2026</p>
 
         <div class="author-box fade-up">
             <div class="author-avatar">RS</div>
@@ -1264,7 +1164,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         <div class="post-cta-inner fade-up">
             <span class="section-label">Free QuickBooks Assessment</span>
             <h2>Get tax-season ready <span class="gold">before January</span></h2>
-            <p>Get a free, no-obligation review of your QuickBooks file. We'll identify what needs fixing and give you a flat-rate quote with no surprises.</p>
+            <p>Get a free, no-obligation review of your QuickBooks file. We'll identify what needs fixing and explain the prepaid hourly retainer for cleanup.</p>
             <span class="post-cta-phone">(603) 759-8547</span>
             <div class="post-cta-btns">
                 <a href="tel:+16037598547" class="btn btn-primary">
@@ -1296,7 +1196,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <picture style="display:block"><source type="image/webp" srcset="../images/logo_header_440.webp"><img width="440" height="142" src="../images/logo_header_440.png" alt="Shea Business Solutions logo in the site footer, QuickBooks ProAdvisor in Orlando FL" loading="lazy"></picture>
                 </div>
                 <p class="footer-tagline">QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</p>
-                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="footer-col">
                 <h3>Services</h3>
@@ -1317,7 +1217,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="tel:+16037598547">(603) 759-8547</a>
                 <a href="mailto:ryan@sheabusinesssolutions.com">ryan@sheabusinesssolutions.com</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Meeting</a>
-                <p style="margin-top:0.75rem;font-size:0.78rem;">Orlando, FL Area<br>Regular business hours</p>
                 <p style="margin-top:0.5rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Regular business hours</p>
             </div>
             <div class="footer-col">
@@ -1330,15 +1229,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
         <div class="footer-social">
 
-
-
-
-
         </div>
         <div class="footer-preferred-source" style="text-align:center;padding:1.5rem 0 0">
-            <a href="https://www.google.com/preferences/source?q=sheabusinesssolutions.com" target="_blank" rel="noopener" aria-label="Add Shea Business Solutions as a preferred source on Google">
-                <img src="/images/google-preferred-source-badge-en.png" srcset="/images/google-preferred-source-badge-en@2x.png 2x" width="180" height="57" alt="Add as a preferred source on Google" loading="lazy" decoding="async" style="display:inline-block">
-            </a>
+            <a class="sbs-google-favorite" href="https://www.google.com/preferences/favorites?q=sheabusinesssolutions.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a>
         </div>
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
@@ -1393,7 +1286,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
         // Email links use their native mailto action.
 </script>
-<script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script>
+
 <script>/* L5 2026-09-02: reveal failsafe - force-reveal every section at 1200ms no matter what */
 setTimeout(function(){try{document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}catch(e){}},1200);
 try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}}catch(e){}

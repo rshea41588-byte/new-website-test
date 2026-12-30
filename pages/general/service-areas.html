@@ -2,37 +2,26 @@
 <html lang="en">
 
 <head>
-    <!-- perf: resource hints (added by Bloomview 2026-09-04) -->
+
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-400-latin.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/jost-400-latin.woff2" crossorigin>
     <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
     <link rel="stylesheet" href="/assets/site-consent.css">
     <script defer src="/assets/vendor/cookieconsent/cookieconsent.umd.js"></script>
+    <script defer src="/assets/site-forms.js"></script>
+    <script defer src="/assets/site-measurement.js"></script>
     <script defer src="/assets/site-consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script type="text/plain" data-category="analytics">/* perf-defer-3p-2026-09-08: load GA (gtag.js) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://www.googletagmanager.com/gtag/js?id=G-LYDBN7KGBN';e.async=1;document.head.appendChild(e);}/*psi100-interaction-only-20260926*/['pointerdown','keydown','touchstart','scroll'].forEach(function(x){addEventListener(x,L,{once:true,passive:true});});})();</script>
-    <script type="text/plain" data-category="analytics">
-        window.dataLayer = window.dataLayer || [];
 
-        gtag('js', new Date());
-        gtag('config', 'G-LYDBN7KGBN'); // Bloomview Growth agency GA4 (added alongside, does not replace)
-    </script>
-    <!-- GA4: phone-call click tracking (sibling listener; does not touch the OpenAI Ads tel listener) -->
-    <script type="text/plain" data-category="analytics">document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','phone_call',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,80),page_location:location.href});}},true);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="icon" href="images/icon1.png" type="image/png" sizes="48x48">
-    <title>Orlando Service Areas | Shea Business Solutions</title>
-    <meta name="description" content="Orlando-area towns served by Shea Business Solutions: bookkeeping in 12 and tax prep in 5 across Orange, Seminole and Osceola counties. Call (603) 759-8547.">
-    <meta name="keywords" content="bookkeeping services Orlando, Orlando bookkeeping services, bookkeeper Orlando FL, small business bookkeeping Orlando, monthly bookkeeping Orlando, QuickBooks bookkeeper Orlando">
-    <meta name="geo.region" content="US-FL">
-    <meta name="geo.placename" content="Orlando, Florida">
+    <title>Orlando Bookkeeping &amp; Tax Service Areas | Shea Business Solutions</title>
+    <meta name="description" content="Browse 17 Central Florida communities for local bookkeeping and tax guides, including Spanish-language help in Kissimmee. Based in Orlando.">
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/service-areas">
     <link rel="describedby" type="text/markdown" href="/llms.txt" title="Plain text summary for AI agents">
-    <meta property="og:title" content="Orlando Service Areas | Shea Business Solutions Bookkeeping &amp; Tax">
-    <meta property="og:description" content="Orlando-area towns served by Shea Business Solutions: bookkeeping in 12 and tax prep in 5 across Orange, Seminole and Osceola counties. Call (603) 759-8547.">
+    <meta property="og:title" content="Orlando Bookkeeping &amp; Tax Service Areas | Shea Business Solutions">
+    <meta property="og:description" content="Browse 17 Central Florida communities for local bookkeeping and tax guides, including Spanish-language help in Kissimmee. Based in Orlando.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/service-areas">
     <meta property="og:type" content="website">
     <script type="application/ld+json">
@@ -65,7 +54,13 @@
       "email": "ryan@sheabusinesssolutions.com",
       "image": "https://www.sheabusinesssolutions.com/images/logo.png",
       "priceRange": "$$",
-      "sameAs": ["https://www.facebook.com/SheaBusinessSolutions", "https://www.instagram.com/sheabusinesssolutions/", "https://www.youtube.com/@SheaBusinessSolutions", "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459", "https://www.sheabusinesssolutionsreviews.com/"],
+      "sameAs": [
+        "https://www.facebook.com/SheaBusinessSolutions",
+        "https://www.instagram.com/sheabusinesssolutions/",
+        "https://www.youtube.com/@SheaBusinessSolutions",
+        "https://www.bbb.org/us/fl/orlando/profile/bookkeeping-services/shea-business-solutions-llc-0733-235977459",
+        "https://www.sheabusinesssolutionsreviews.com/"
+      ],
       "knowsAbout": [
         "Bookkeeping",
         "Monthly bookkeeping",
@@ -80,60 +75,21 @@
       "areaServed": [
         {
           "@type": "City",
-          "name": "Orlando",
-          "sameAs": "https://en.wikipedia.org/wiki/Orlando,_Florida"
+          "name": "Orlando, Florida"
         },
         {
-          "@type": "AdministrativeArea",
+          "@type": "Place",
           "name": "Central Florida"
         }
       ],
-
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Bookkeeping, Payroll & Tax Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Monthly Bookkeeping",
-              "description": "Full-service monthly bookkeeping including transaction categorization, bank and credit card reconciliation, and P&L and balance sheet reporting for small businesses."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "QuickBooks Setup and Cleanup",
-              "description": "QuickBooks Online setup and multi-year cleanup by a Level 2 Certified ProAdvisor, including chart-of-accounts builds and balance sheet corrections."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Full-Service Payroll",
-              "description": "Payroll setup and processing through QuickBooks Payroll, covering Florida payroll taxes, federal filings, and year-end W-2s and 1099s."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Tax Preparation and Planning",
-              "description": "Year-round tax planning and return preparation for small businesses, partnerships, S-Corps, LLCs, and individuals."
-            }
-          }
-        ]
-      }
+      "description": "Orlando-based bookkeeping, payroll and tax preparation for individuals and small businesses."
     },
     {
       "@type": "CollectionPage",
       "@id": "https://www.sheabusinesssolutions.com/service-areas#webpage",
       "url": "https://www.sheabusinesssolutions.com/service-areas",
-      "name": "Orlando Service Areas",
-      "description": "Orlando-area towns served by Shea Business Solutions: bookkeeping in 12 and tax prep in 5 across Orange, Seminole and Osceola counties. Call (603) 759-8547.",
+      "name": "Orlando Bookkeeping & Tax Service Areas | Shea Business Solutions",
+      "description": "Browse 17 Central Florida communities for local bookkeeping and tax guides, including Spanish-language help in Kissimmee. Based in Orlando.",
       "about": {
         "@id": "https://www.sheabusinesssolutions.com/#business"
       },
@@ -142,86 +98,155 @@
       },
       "mainEntity": {
         "@id": "https://www.sheabusinesssolutions.com/service-areas#areas"
-      }
+      },
+      "dateModified": "2026-12-29",
+      "inLanguage": "en-US"
     },
     {
       "@type": "ItemList",
       "@id": "https://www.sheabusinesssolutions.com/service-areas#areas",
-      "name": "Orlando-area towns served",
+      "name": "Bookkeeping and tax guides by service area",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Apopka, FL",
+          "name": "Apopka Bookkeeping, Payroll & Job Costs",
           "url": "https://www.sheabusinesssolutions.com/bookkeeping-apopka-fl"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Baldwin Park, FL",
+          "name": "Baldwin Park Bookkeeping & QuickBooks Help",
           "url": "https://www.sheabusinesssolutions.com/bookkeeping-baldwin-park-fl"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Celebration, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl"
+          "name": "Baldwin Park Tax Preparation for Individuals & Businesses",
+          "url": "https://www.sheabusinesssolutions.com/tax-baldwin-park-fl"
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "Dr. Phillips, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-dr-phillips-fl"
+          "name": "Celebration Bookkeeping & Monthly Financial Reports",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl"
         },
         {
           "@type": "ListItem",
           "position": 5,
-          "name": "Kissimmee, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl"
+          "name": "Dr. Phillips Bookkeeping & Payroll Services",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-dr-phillips-fl"
         },
         {
           "@type": "ListItem",
           "position": 6,
-          "name": "Lake Nona, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-lake-nona-fl"
+          "name": "Dr. Phillips Tax Preparation for Individuals & Businesses",
+          "url": "https://www.sheabusinesssolutions.com/tax-dr-phillips-fl"
         },
         {
           "@type": "ListItem",
           "position": 7,
-          "name": "Oviedo, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-oviedo-fl"
+          "name": "Kissimmee Bookkeeping & QuickBooks Cleanup",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl"
         },
         {
           "@type": "ListItem",
           "position": 8,
-          "name": "Sanford, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-sanford-fl"
+          "name": "Contabilidad en Kissimmee y ayuda con QuickBooks",
+          "url": "https://www.sheabusinesssolutions.com/contabilidad-kissimmee-fl"
         },
         {
           "@type": "ListItem",
           "position": 9,
-          "name": "St. Cloud, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl"
+          "name": "Lake Nona Bookkeeping for Small Businesses",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-lake-nona-fl"
         },
         {
           "@type": "ListItem",
           "position": 10,
-          "name": "Windermere, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl"
+          "name": "Lake Nona Tax Preparation for Individuals & Businesses",
+          "url": "https://www.sheabusinesssolutions.com/tax-lake-nona-fl"
         },
         {
           "@type": "ListItem",
           "position": 11,
-          "name": "Winter Park, FL",
-          "url": "https://www.sheabusinesssolutions.com/bookkeeping-winter-park-fl"
+          "name": "Lee Vista Bookkeeping, Payroll & Invoicing",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-lee-vista-fl"
         },
         {
           "@type": "ListItem",
           "position": 12,
-          "name": "Winter Springs, FL",
+          "name": "Oviedo Bookkeeping for Small Businesses",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-oviedo-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Randal Park Bookkeeping & QuickBooks Cleanup",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-randal-park-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Sanford Bookkeeping & QuickBooks Services",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-sanford-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "St. Cloud Bookkeeping & QuickBooks Job Costing",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Storey Park Bookkeeping for Small Businesses",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-storey-park-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Vista East Bookkeeping & Small Business Expenses",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-vista-east-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Waterford Lakes Bookkeeping & QuickBooks Services",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-waterford-lakes-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Windermere Bookkeeping & QuickBooks Services",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Windermere Tax Preparation & Self-Employment Income",
+          "url": "https://www.sheabusinesssolutions.com/tax-windermere-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Winter Park Bookkeeping & QuickBooks Cleanup",
+          "url": "https://www.sheabusinesssolutions.com/bookkeeping-winter-park-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Winter Park Tax Preparation for Individuals & Businesses",
+          "url": "https://www.sheabusinesssolutions.com/tax-winter-park-fl"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Winter Springs Bookkeeping & Customer Invoices",
           "url": "https://www.sheabusinesssolutions.com/bookkeeping-winter-springs-fl"
         }
-      ]
+      ],
+      "numberOfItems": 23
     },
     {
       "@type": "FAQPage",
@@ -229,45 +254,38 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Which Orlando-area towns does Shea Business Solutions serve?",
+          "name": "Do you have an office in every area listed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Twelve towns have a dedicated bookkeeping page: Apopka, Baldwin Park, Celebration, Dr. Phillips, Kissimmee, Lake Nona, Oviedo, Sanford, St. Cloud, Windermere, Winter Park and Winter Springs. Five of those also have a tax preparation page. Businesses elsewhere in the metro are welcome too."
+            "text": "Shea Business Solutions is based in Orlando. These guides describe communities we serve. Most work takes place online, with phone or video consultations and in-person meetings by arrangement."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you work with businesses in Seminole County as well as Orange County?",
+          "name": "Can you help if my type of business is different from the example?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Oviedo and Sanford are both in Seminole County and both have their own page. Orange, Seminole and Osceola counties are all inside the normal service area."
+            "text": "Yes. The examples show particular bookkeeping or tax questions. Tell us about your industry, the accounts you use and the help you need so we can confirm the fit."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need to be near Orlando for you to handle my books?",
+          "name": "What if my area only has a bookkeeping guide?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. All bookkeeping, payroll and tax services are delivered online. We work with you by phone, video and shared access to the records needed for your service."
+            "text": "The directory includes five dedicated tax guides. You can ask about tax preparation, payroll or QuickBooks cleanup anywhere in our service area, including Orange, Osceola and Seminole counties."
           }
         },
         {
           "@type": "Question",
-          "name": "Can we meet in person somewhere in the Orlando metro?",
+          "name": "What should I include in the first message?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Services are primarily delivered online, with in person meetings available by arrangement. Consultations take place by phone or video, and QuickBooks questions can be reviewed through screen sharing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who actually does the work on my Orlando account?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our owner, a QuickBooks Level 2 Certified ProAdvisor and Certified QuickBooks Payroll Specialist, handles the work directly. Every call, text, and email is answered the same business day, and the work runs remotely in QuickBooks Online and QuickBooks Payroll."
+            "text": "A short description of your business, the time period and the issue is enough. Please leave out bank details, tax IDs, passwords and private records. We will discuss how to share documents during the consultation."
           }
         }
-      ]
+      ],
+      "inLanguage": "en-US"
     },
     {
       "@type": "BreadcrumbList",
@@ -318,96 +336,10 @@
     }
   ]
 }
-</script>
+    </script>
     <style>/*psi100-fonts-20260926*//*psi100-jost-optional-20260926*/@font-face{font-family:'Jost Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('Arimo');font-weight:300 600;size-adjust:93.08%;ascent-override:114.96%;descent-override:40.29%;line-gap-override:0%;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF,U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}select{font-family:"Jost",sans-serif!important}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/cormorant-garamond-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/cormorant-garamond-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Jost';font-style:normal;font-weight:300 600;font-display:optional;src:url(/fonts/jost-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Jost';font-style:normal;font-weight:300 600;font-display:optional;src:url(/fonts/jost-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
     <style>:root{--gold:#C9A84C;--gold-light:#E2C97E;--gold-dark:#A07830;--charcoal:#1A1A1A;--charcoal-mid:#252525;--charcoal-light:#2E2E2E;--off-white:#F5F2EC;--text-muted:#9A9A8A;--text-light:#CCCCBB;--border:rgba(201,168,76,0.2);--border-strong:rgba(201,168,76,0.5)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Jost','Jost Fallback',sans-serif;background:var(--charcoal);color:var(--off-white);font-weight:300;line-height:1.7;overflow-x:hidden}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--charcoal)}::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2;color:var(--off-white)}.gold{color:var(--gold)}.section-label{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.7rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:1rem}nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 2rem;height:80px;display:flex;align-items:center;justify-content:space-between;background:rgba(26,26,26,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:all 0.3s ease}nav.scrolled{height:60px;background:rgba(20,20,20,0.98)}.nav-logo{display:block;text-decoration:none;line-height:0}.nav-logo img{height:70px;width:220px;display:block;object-fit:contain}.nav-links{display:flex;align-items:center;gap:3rem;list-style:none}.nav-links a{font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);text-decoration:none;transition:color 0.2s;position:relative}.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;right:100%;height:1px;background:var(--gold);transition:right 0.3s ease}.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{right:0}.nav-links a.active{color:var(--gold)}.nav-links a.active::after{right:0}.nav-cta{display:flex;align-items:center;gap:1rem}.nav-phone{font-size:0.82rem;font-weight:500;color:var(--gold);text-decoration:none;letter-spacing:0.05em;display:flex;align-items:center;gap:0.4rem;transition:opacity 0.2s}.nav-phone:hover{opacity:0.8}.btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 2rem;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.85rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.3s ease}.btn-primary{background:var(--gold);color:var(--charcoal)}.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.3)}.btn-outline{background:transparent;color:var(--gold);border:1px solid var(--border-strong)}.btn-outline:hover{background:rgba(201,168,76,0.08);border-color:var(--gold);transform:translateY(-2px)}.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}.hamburger span{display:block;width:24px;height:2px;background:var(--gold);transition:all 0.3s}.mobile-menu{display:none;position:fixed;top:80px;left:0;right:0;background:rgba(20,20,20,0.99);backdrop-filter:blur(12px);z-index:999;padding:2rem;border-bottom:1px solid var(--border);flex-direction:column;gap:1.5rem}.mobile-menu.open{display:flex}.mobile-menu a{font-size:1rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);text-decoration:none;transition:color 0.2s}.mobile-menu a:hover{color:var(--gold)}.post-hero{padding:140px 2rem 70px;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--border)}.post-hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(201,168,76,0.08) 0%,transparent 70%);pointer-events:none}.post-hero-inner{max-width:780px;margin:0 auto;position:relative}.post-category-tag{display:inline-block;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.68rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border-strong);padding:0.35rem 0.9rem;margin-bottom:1.5rem}.post-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1.25rem;line-height:1.15}.post-meta{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;font-size:0.8rem;color:var(--text-muted);letter-spacing:0.04em}.post-meta-item{display:flex;align-items:center;gap:0.4rem}.post-meta-divider{width:4px;height:4px;border-radius:50%;background:var(--gold-dark);display:inline-block}.article-wrapper{max-width:780px;margin:0 auto;padding:70px 2rem 80px}.article-body p{font-size:1rem;color:var(--text-light);line-height:1.85;margin-bottom:1.5rem}.article-body h2{font-size:1.85rem;margin-top:3rem;margin-bottom:1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border)}.article-body h3{font-size:1.35rem;margin-top:2rem;margin-bottom:0.75rem;color:var(--gold-light)}.article-body ul,.article-body ol{margin:1rem 0 1.5rem 1.5rem}.article-body ul li,.article-body ol li{font-size:1rem;color:var(--text-light);line-height:1.8;margin-bottom:0.5rem}.article-body ul li::marker{color:var(--gold)}.article-body ol li::marker{color:var(--gold);font-weight:600}.article-body strong{color:var(--off-white);font-weight:500}.article-body a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.callout-box{background:var(--charcoal-mid);border-left:3px solid var(--gold);padding:1.5rem 1.75rem;margin:2rem 0}.callout-box p{margin-bottom:0 !important;font-size:0.95rem !important}.author-box{display:flex;align-items:flex-start;gap:1.5rem;background:var(--charcoal-mid);border:1px solid var(--border);padding:2rem;margin-top:3rem}.author-avatar{width:64px;height:64px;border-radius:50%;background:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--charcoal)}.author-info h3{font-size:1.15rem;margin-bottom:0.25rem}.author-info .author-title{font-size:0.78rem;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase;font-weight:500;margin-bottom:0.6rem;display:block}.author-info p{font-size:0.9rem;color:var(--text-muted);line-height:1.65}.post-cta{background:var(--charcoal-mid);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:70px 2rem;text-align:center;margin-top:4rem}.post-cta-inner{max-width:600px;margin:0 auto}.post-cta h2{font-size:2.2rem;margin-bottom:0.75rem}.post-cta p{color:var(--text-muted);margin-bottom:2rem;font-size:1rem}.post-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}.post-cta-phone{font-size:1.3rem;font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--gold);letter-spacing:0.04em;margin-bottom:1.5rem;display:block}footer{background:var(--charcoal-mid);border-top:1px solid var(--border);padding:60px 2rem 0}.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border)}.footer-logo img{height:55px;width:auto;margin-bottom:1.25rem}.footer-tagline{font-size:0.85rem;color:var(--text-muted);line-height:1.7}.footer-col h3{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem}.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:0.75rem}.footer-col ul a,.footer-col a{font-size:0.85rem;color:var(--text-muted);text-decoration:none;transition:color 0.2s;display:block}.footer-col ul a:hover,.footer-col a:hover{color:var(--gold)}.footer-social{max-width:1200px;margin:0 auto;padding:1.5rem 0;display:flex;gap:1.25rem;align-items:center;border-bottom:1px solid var(--border)}.footer-social a{color:var(--text-muted);transition:color 0.2s;display:flex;align-items:center}.footer-social a:hover{color:var(--gold)}.footer-social svg{width:18px;height:18px}.footer-bottom{max-width:1200px;margin:0 auto;padding:1.5rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.footer-copy{font-size:0.78rem;color:var(--text-muted)}.footer-legal{display:flex;gap:1.5rem}.footer-legal a{font-size:0.78rem;color:var(--text-muted);text-decoration:none;transition:color 0.2s}.footer-legal a:hover{color:var(--gold)}@media (max-width:768px){.nav-links,.nav-cta{display:none}body{padding-bottom:4.5rem}.hamburger{display:flex}.footer-inner{grid-template-columns:1fr 1fr;gap:2rem}.footer-bottom{flex-direction:column;text-align:center}.author-box{flex-direction:column}.post-hero{padding:120px 1.5rem 50px}.article-wrapper{padding:50px 1.5rem 60px}}@media (max-width:480px){.footer-inner{grid-template-columns:1fr}}.fade-up{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease}.fade-up.visible{opacity:1;transform:none}.fade-up.fu-force{opacity:1;transform:none;transition:none;animation:none}@media (prefers-reduced-motion:reduce){.fade-up,.fade-up.animate,.fade-up.visible,.fade-up.fu-force{opacity:1;transform:none;transition:none;animation:none}}@media print{.fade-up,.fade-up.animate,.fade-up.visible,.fade-up.fu-force{opacity:1 !important;transform:none !important;transition:none !important}}.mobile-call-cta{display:none;position:fixed;bottom:0;left:0;right:0;width:100%;justify-content:center;background:var(--gold);color:var(--charcoal);font-family:'Jost','Jost Fallback',sans-serif;font-weight:700;font-size:1.05rem;letter-spacing:0.03em;text-decoration:none;padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom));z-index:998;white-space:nowrap;box-shadow:0 -4px 24px rgba(0,0,0,0.35);align-items:center;gap:0.6rem}@media (max-width:768px){.mobile-call-cta{display:flex}}.breadcrumb{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.78rem;letter-spacing:0.05em;color:rgba(255,255,255,0.55);margin-bottom:1.1rem;display:flex;gap:0.5rem;align-items:center;justify-content:center}.breadcrumb a{color:var(--gold);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.footer-brand iframe{max-width:340px}.post-hero .post-hero-inner{max-width:1080px}.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:2.5rem;align-items:center;text-align:left}.hero-grid:not(:has(.hero-form-card)){grid-template-columns:1fr}.hero-grid .breadcrumb{justify-content:flex-start}.hero-form-card{background:rgba(10,10,10,0.55);border:1px solid rgba(201,168,76,0.35);border-radius:12px;padding:1.6rem;backdrop-filter:blur(4px);text-align:left}.hero-form-title{font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--off-white);margin-bottom:0.3rem}.hero-form-sub{font-size:0.82rem;color:rgba(255,255,255,0.65);margin-bottom:1rem}.hero-form-card label{display:block;font-size:0.7rem;letter-spacing:0.07em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:0.3rem}.hero-form-card input,.hero-form-card textarea{width:100%;padding:0.6rem 0.75rem;margin-bottom:0.85rem;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.18);border-radius:6px;color:var(--off-white);font-family:'Jost','Jost Fallback',sans-serif;font-size:0.9rem}.hero-form-btn{width:100%;padding:0.8rem 1rem;background:var(--gold);color:#141414;border:0;border-radius:6px;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.9rem;font-weight:600;letter-spacing:0.04em;cursor:pointer}.hero-form-btn:hover{background:var(--gold-light)}.hero-form-success p{color:var(--gold);font-size:0.95rem;padding:1rem 0}.mid-cta{margin:2.5rem 0;padding:1.6rem;border:1px solid rgba(201,168,76,0.35);border-radius:12px;text-align:center;background:rgba(201,168,76,0.06)}.mid-cta-text{margin-bottom:1rem}.mid-cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}@media (max-width:900px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-grid .breadcrumb{justify-content:center}.hero-form-card{margin-top:1.6rem}}.faq-acc{margin:1rem 0 0}.faq-item{border:1px solid var(--border);border-radius:10px;margin-bottom:0.75rem;background:rgba(255,255,255,0.02);overflow:hidden}.faq-item summary{list-style:none;cursor:pointer;padding:1.1rem 3rem 1.1rem 1.3rem;position:relative;font-family:'Jost','Jost Fallback',sans-serif;font-weight:600;font-size:1.05rem;color:var(--off-white);transition:color .2s}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:'+';position:absolute;right:1.3rem;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--gold);transition:transform .25s;line-height:1}.faq-item[open] summary::after{content:'\2212'}.faq-item summary:hover{color:var(--gold)}.faq-item .faq-a{padding:0 1.3rem 1.2rem;color:var(--text-light)}.faq-item .faq-a p{margin:0 0 0.6rem}.faq-item .faq-a p:last-child{margin-bottom:0}.faq-item[open]{border-color:var(--border-strong)}.check-list{list-style:none;margin:1.4rem 0;padding:0;display:grid;gap:0.7rem}.check-list li{position:relative;padding-left:1.9rem;color:var(--text-light)}.check-list li::before{content:'\2713';position:absolute;left:0;top:0;color:var(--gold);font-weight:700}.pull-quote{margin:1.9rem 0;padding:0.3rem 0 0.3rem 1.5rem;border-left:3px solid var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.55rem;line-height:1.4;color:var(--off-white);font-style:italic}.fact-card{margin:1.7rem 0;padding:1.4rem 1.5rem;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:10px;background:rgba(201,168,76,0.05)}.fact-card h4{font-family:'Jost','Jost Fallback',sans-serif;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8rem;color:var(--gold);margin:0 0 0.7rem}.fact-card p{margin:0 0 0.6rem;color:var(--text-light)}.fact-card p:last-child{margin-bottom:0}.compare-table{width:100%;border-collapse:collapse;margin:1.7rem 0;font-size:0.98rem}.compare-table th,.compare-table td{text-align:left;padding:0.8rem 1rem;border-bottom:1px solid var(--border)}.compare-table th{color:var(--gold);font-family:'Jost','Jost Fallback',sans-serif;text-transform:uppercase;letter-spacing:0.05em;font-size:0.78rem}.compare-table td{color:var(--text-light)}.compare-table tr:last-child td{border-bottom:none}.sbs-trust-band{background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid var(--gold-dark);border-bottom:1px solid rgba(201,168,76,.18);padding:2.75rem 1.5rem}.sbs-trust-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}.sbs-trust-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.7rem}.sbs-trust-ico{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.35);color:var(--gold);flex:none}.sbs-trust-ico svg{width:22px;height:22px}.sbs-trust-item h2,.sbs-trust-item .sbs-trust-label{font-size:1rem;line-height:1.35;margin:0;color:var(--off-white);font-weight:600;letter-spacing:0}.sbs-about-band{background:var(--charcoal);border-top:1px solid rgba(201,168,76,.18);padding:4rem 1.5rem}.sbs-about-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:250px 1fr;gap:2.75rem;align-items:center}.sbs-about-photo{width:100%;height:auto;border-radius:12px;border:1px solid rgba(201,168,76,.3);display:block;object-fit:cover;box-shadow:0 18px 42px rgba(0,0,0,.4)}.sbs-about-eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 .6rem}.sbs-about-copy h2{margin:0 0 1rem;color:var(--off-white)}.sbs-about-copy p{color:var(--text-light);margin:0 0 1rem;line-height:1.75;text-align:left}.sbs-about-btns{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.6rem}.sbs-btn{display:inline-block;padding:.85rem 1.5rem;border-radius:8px;font-weight:600;font-size:.98rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}.sbs-btn-gold{background:var(--gold);color:var(--charcoal)}.sbs-btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,168,76,.3)}.sbs-btn-ghost{border:1px solid rgba(201,168,76,.5);color:var(--gold)}.sbs-btn-ghost:hover{background:rgba(201,168,76,.1)}.article-body h2::before,.post-body h2::before{content:"";display:block;width:52px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:1rem;opacity:.85}@media(max-width:768px){.sbs-trust-inner{grid-template-columns:repeat(2,1fr);gap:1.9rem 1rem}.sbs-trust-band{padding:2.25rem 1.25rem}.sbs-about-inner{grid-template-columns:1fr;gap:1.9rem;text-align:center}.sbs-about-copy p{text-align:left}.sbs-about-photo{max-width:210px;margin:0 auto}.sbs-about-btns{justify-content:center}.sbs-about-band{padding:3rem 1.25rem}}.article-body>ul.fade-up{list-style:none;margin:1.9rem 0 2.1rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}.article-body>ul.fade-up>li{position:relative;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.25rem 1.25rem 1.25rem 3rem;margin:0;line-height:1.6;color:var(--text-light);font-size:.98rem}.article-body>ul.fade-up>li::marker{content:none}.article-body>ul.fade-up>li::before{content:"\2713";position:absolute;left:1.05rem;top:1.2rem;width:1.35rem;height:1.35rem;display:flex;align-items:center;justify-content:center;background:var(--gold);color:var(--charcoal);border-radius:50%;font-size:.82rem;font-weight:700;line-height:1}.article-body>ul.fade-up>li strong{display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.3rem}.article-body h2.fade-up{position:relative}.article-body h2.fade-up::after{content:"";display:block;width:44px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px;margin-top:.6rem}.fact-card{position:relative;overflow:hidden}.fact-card::before{content:"\201C";position:absolute;top:-.7rem;right:.9rem;font-family:'Cormorant Garamond',serif;font-size:5rem;color:var(--gold);opacity:.14;line-height:1;pointer-events:none}.bv-proof-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:2.2rem 0 2.6rem}.bv-proof-tile{background:var(--charcoal-mid);padding:1.5rem 1rem;text-align:center;display:flex;flex-direction:column;gap:.4rem}.bv-proof-num{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.95rem;color:var(--gold);line-height:1}.bv-proof-lab{font-size:.82rem;color:var(--text-muted);line-height:1.35}@media(max-width:640px){.bv-proof-strip{grid-template-columns:repeat(2,1fr)}.bv-proof-tile{padding:1.25rem .75rem}.bv-proof-num{font-size:1.7rem}}@media(max-width:430px){.bv-proof-strip{grid-template-columns:1fr}.sbs-trust-inner{grid-template-columns:1fr}}.article-body a.btn{text-decoration:none}.article-body a.btn-primary{color:var(--charcoal)}.article-body a.btn-outline{color:var(--gold)}.nav-links{gap:2.2rem}.nav-links>li{position:relative}.nav-links>li>a,.nav-links>li>.nav-trigger{font-family:'Jost','Jost Fallback',sans-serif;font-size:0.76rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);text-decoration:none;background:none;border:none;cursor:pointer;transition:color 0.2s;display:inline-flex;align-items:center;gap:0.35rem;padding:0.5rem 0}.nav-links>li>a:hover,.nav-links>li>.nav-trigger:hover,.nav-links>li:hover>.nav-trigger{color:var(--gold)}.nav-caret{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform 0.25s ease}.nav-links>li:hover .nav-caret{transform:rotate(-135deg) translateY(-2px)}.dropdown{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);background:rgba(22,22,22,0.99);backdrop-filter:blur(14px);border:1px solid var(--border);padding:1.25rem;min-width:300px;opacity:0;visibility:hidden;transition:opacity 0.22s ease,transform 0.22s ease,visibility 0.22s;box-shadow:0 24px 60px rgba(0,0,0,0.5);z-index:1000}.dropdown.wide{min-width:560px;display:grid;grid-template-columns:1fr 1fr;gap:0.25rem 1.75rem}.nav-links>li:hover .dropdown,.nav-links>li:focus-within .dropdown{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}.dropdown::before{content:'';position:absolute;top:-12px;left:0;right:0;height:12px}.dd-group-label{grid-column:1 / -1;font-size:0.62rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);padding:0.4rem 0.5rem;border-bottom:1px solid var(--border);margin-bottom:0.25rem}.dd-group-label:not(:first-child){margin-top:0.75rem}.dropdown a.dd-link{display:block;font-family:'Jost','Jost Fallback',sans-serif;font-size:0.82rem;font-weight:300;letter-spacing:0.02em;text-transform:none;color:var(--text-light);text-decoration:none;padding:0.5rem 0.6rem;border-left:2px solid transparent;transition:all 0.18s ease}.dropdown a.dd-link::after{display:none}.dropdown a.dd-link:hover{color:var(--gold);background:rgba(201,168,76,0.06);border-left-color:var(--gold)}.mm-section{border-bottom:1px solid var(--border)}.mm-toggle{width:100%;background:none;border:none;color:var(--off-white);font-family:'Jost','Jost Fallback',sans-serif;font-size:0.95rem;font-weight:400;letter-spacing:0.08em;text-transform:uppercase;text-align:left;padding:0.85rem 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}.mm-toggle .plus{color:var(--gold);font-size:1.3rem;font-weight:300;transition:transform 0.25s}.mm-section.open .mm-toggle .plus{transform:rotate(45deg)}.mm-panel{display:none;flex-direction:column;padding:0 0 0.75rem 0.75rem}.mm-section.open .mm-panel{display:flex}.mm-panel a{color:var(--text-light);text-decoration:none;font-size:0.85rem;letter-spacing:0.02em;padding:0.5rem 0}.mm-panel a:hover{color:var(--gold)}.mm-cta{margin-top:1.25rem;display:flex;flex-direction:column;gap:0.75rem}.footer-inner{max-width:1320px}@media (min-width:1264px){.footer-inner{grid-template-columns:1.25fr 1.9fr 1fr 1.15fr 1.15fr;gap:1.5rem 1.6rem;align-items:start}.footer-col ul.footer-list-2col{columns:2;column-gap:1.3rem}}</style>
-  <!-- OpenAI Ads Measurement Pixel -->
-  <script type="text/plain" data-category="marketing">
-    window.oaiq = window.oaiq || function () { (window.oaiq.q = window.oaiq.q || []).push(arguments); };
-    oaiq("init", { pixelId: "1F5g6WgWCyxiUeo7YqJkgL" });
-  </script>
-  <script type="text/plain" data-category="marketing">/* perf-defer-3p-2026-09-08: load OpenAI pixel (oaiq) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';e.async=1;document.head.appendChild(e);}/*psi100-interaction-only-20260926*/['pointerdown','keydown','touchstart','scroll'].forEach(function(x){addEventListener(x,L,{once:true,passive:true});});})();</script>
-  <!-- OpenAI Ads conversions v2 (Bloomview 2026-08-27): ONE optimization signal, three actions.
-       lead_created fires on form submit, Calendly click AND tel: click - it is the single conversion
-       event the campaign optimizes on (Ads Manager allows only one per campaign). appointment_scheduled
-       and custom phone_call ALSO fire, as reporting-only breakdowns. -->
-  <script type="text/plain" data-category="marketing">
-  /* Bloomview first-touch attribution (2026-08-25). Ads land on one page and the visitor often
-     submits on another, so the lead beacon was recording the SUBMIT page - an ad lead read as
-     organic. Stash the first page of the session once; bvgFT() flattens it onto every lead. */
-  (function () {
-    try {
-      if (!sessionStorage.getItem("bvg_ft")) {
-        var q = new URLSearchParams(location.search);
-        var ft = { landing: (location.pathname + location.search).slice(0, 200), ref: (document.referrer || "").slice(0, 200) };
-        ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-          var v = q.get(k); if (v) ft[k] = v.slice(0, 120);
-        });
-        sessionStorage.setItem("bvg_ft", JSON.stringify(ft));
-      }
-    } catch (e) {}
-  })();
-  window.bvgFT = function () {
-    try {
-      var raw = sessionStorage.getItem("bvg_ft"); if (!raw) return "";
-      var f = JSON.parse(raw), out = [];
-      if (f.landing) out.push("landing=" + f.landing);
-      if (f.ref) out.push("ref=" + f.ref);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-        if (f[k]) out.push(k + "=" + f[k]);
-      });
-      return out.join(" | ");
-    } catch (e) { return ""; }
-  };
-  (function () {
-    if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-    if (window.__bvgOaiq2) return; window.__bvgOaiq2 = true;
-    function eid(p) { return p + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10); }
-    function once(k) { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return true; } }
-    function fire(n, d, o) { try { oaiq("measure", n, d, o); } catch (e) {} }
 
-    /* phone_call - CUSTOM event, reporting only (a custom event cannot be a campaign
-       objective). It ALSO fires lead_created, which is the event the campaign optimizes on.
-       Each source has its own dedup key, so a phone tap no longer consumes the session's
-       one lead_created and a later real form lead still counts. Corrected 2026-09-03. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
-      if (!a || !once("oaiq_call_fired")) return;
-      fire("custom", { type: "custom" }, { custom_event_name: "phone_call", event_id: eid("call") });
-      lead("call"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* appointment_scheduled - fires on the Calendly CTA CLICK.
-       WARNING: counts booking INTENT, not a completed booking. The booking completes on
-       calendly.com, where this pixel does not run. Dylan's explicit call, 2026-08-25. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="calendly.com"]') : null;
-      if (!a || !once("oaiq_appt_fired")) return;
-      fire("appointment_scheduled", { type: "customer_action" }, { event_id: eid("appt") });
-      lead("book"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* lead_created - real form leads. Two success paths exist on this site:
-       (a) redirect pages (home, services...): web3forms redirects to /thank-you/ and the submit
-           handler leaves bvg_lead_pending in sessionStorage. This block runs in <head>, so it
-           reads that stash BEFORE the body script on /thank-you/ removes it. It never removes it.
-           Gating on the stash means a refresh or direct visit to /thank-you/ is NOT counted.
-       (b) inline pages (city/money pages): the existing handler un-hides .hero-form-success. */
-    function lead(src) { if (once("oaiq_lead_fired_" + (src || "form"))) fire("lead_created", { type: "customer_action" }, { event_id: eid("lead") }); }
-    try { window.bvgLead = lead; } catch (e) {}
-    try {
-      if (/\/thank-you(\/|\/index\.html)?$/.test(location.pathname) && sessionStorage.getItem("bvg_lead_pending")) lead("form");
-    } catch (e) {}
-    function wireInline() {
-      var s = document.querySelector(".hero-form-success");
-      if (!s) return;
-      new MutationObserver(function () { if (!s.hidden) lead("form"); }).observe(s, { attributes: true, attributeFilter: ["hidden"] });
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireInline);
-    else wireInline();
-  })();
-  </script>
 <style>nav.breadcrumb{position:static;height:auto;padding:0;background:none;backdrop-filter:none;border-bottom:none;z-index:auto}.sbs-blog table{background:#fff}.sbs-blog tbody td{color:#1a1a1a}body .sbs-blog p.cap{color:#f5f2ec}main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-related a:not([class]),footer a:not([class]){color:var(--gold,#C9A84C)}.article-body a:not([class]),.sbs-blog a:not([class]),main .tax-crosslink a:not([class]){text-decoration:underline;text-underline-offset:2px}</style>
 <style>@media (max-width:768px){.footer-col ul{gap:0}.footer-col ul li a{display:block;padding:9px 0}.footer-col a{padding:9px 0;margin-bottom:0}.footer-social a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px}nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px}.back-to-blog a{padding:10px 0}.hamburger{min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:10px}}</style>
 <style>@media(max-width:600px){.post-meta{flex-direction:column;align-items:center;gap:.45rem}.post-meta .post-meta-divider{display:none}}</style>
@@ -415,10 +347,9 @@
 <style>.post-hero{background:var(--charcoal-mid)}</style>
 <style>.hero-copy{min-width:0}.hero-lead-form{display:block}.hero-lead-form[hidden]{display:none}.form-rating{align-items:center}.form-proof{font-style:normal}.bv-jobline{display:block}.sbs-entity-facts,.sbs-directions,.sbs-reviews-band,.sbs-closing-form,.sbsfaq,.sbsfaq-item,.stat-item,.sbs-area-map,.footer-brand,.tldr-eyebrow,.bvcalc-disclaimer,.sbs-access{box-sizing:border-box}</style>
 <style>main>section[data-section="hero"]{background:var(--charcoal)!important}main>section[data-section="reviews"]{background:var(--charcoal-mid)!important}main>[data-section="closing-cta"]{background:var(--charcoal)!important}</style>
-<!-- callrail swap.js href-only (bloomview 2026-09-30): visible number stays real, tel: link swaps --><script type="text/plain" data-category="marketing">(function(){if(!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname))return;var NS='6037598547'.split(','),SRC='https://cdn.callrail.com/companies/768771260/e20dabd56acbcf5c3d0f/12/swap.js',sep='[\\s.\\-\\u00a0\\u2010-\\u2015]?',pats=[];for(var i=0;i<NS.length;i++){var n=NS[i];pats.push('(\\+?1'+sep+')?\\(?'+n.slice(0,3)+'\\)?'+sep+n.slice(3,6)+sep+n.slice(6));}var R=new RegExp(pats.join('|'),'g');function skip(e){for(;e&&e.nodeType===1;e=e.parentNode){var t=e.tagName;if(t==='SCRIPT'||t==='STYLE'||t==='NOSCRIPT'||t==='TEXTAREA'||t==='TITLE'||e.hasAttribute('data-calltrk-noswap'))return true;}return false;}function wrap(root){if(!root||!root.nodeType)return;if(root.nodeType===3)root=root.parentNode;if(!root||skip(root))return;var w=document.createTreeWalker(root,4,null),n,list=[];while((n=w.nextNode())){R.lastIndex=0;if(R.test(n.nodeValue)&&!skip(n.parentNode))list.push(n);}for(var i=0;i<list.length;i++){var t=list[i];if(!t.parentNode)continue;var s=document.createElement('span');s.setAttribute('data-calltrk-noswap','');s.style.cssText='font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:inherit';t.parentNode.replaceChild(s,t);s.appendChild(t);}}function go(){try{wrap(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++)wrap(a[j]);}}).observe(document.body,{childList:true,subtree:true});}catch(e){}load();}function load(){var s=document.createElement('script');s.async=1;s.src=SRC;(document.head||document.documentElement).appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 
 <style>section.sbs-closing-form>div{grid-template-columns:minmax(0,1fr)!important;max-width:800px!important}</style>
-<script type="text/plain" data-category="marketing" data-src="/assets/bv-attr.js" defer></script>
+
 <style id="ui-pr-20261005">.sbs-reviews-band+.article-wrapper,.sbs-trust-band+.post-body-wrap{border-top:1px solid rgba(201,168,76,.18);padding-top:5.5rem}.article-wrapper+.sbs-town-map,.tax-crosslink+.post-cta{padding-top:5.5rem}@media(max-width:768px){.sbs-reviews-band+.article-wrapper,.sbs-trust-band+.post-body-wrap,.article-wrapper+.sbs-town-map,.tax-crosslink+.post-cta{padding-top:4rem}}</style>
 <style id="ui-pr2-tail">.sbs-tail-band{border-top:1px solid rgba(201,168,76,.18);padding:5.5rem max(3rem,calc((100% - 668px)/2)) 4rem}@media(max-width:768px){.sbs-tail-band{padding:4rem 1.5rem 3rem}}</style>
 <style>
@@ -442,6 +373,8 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+    <link rel="stylesheet" href="/assets/service-areas.css">
 </head>
 
 <body>
@@ -481,7 +414,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <li><a href="https://www.sheabusinesssolutions.com/#process">Process</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/#testimonials">Reviews</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/#about">About</a></li>
-            <li><a href="https://www.sheabusinesssolutions.com/#contact">Contact</a></li>
+            <li><a href="#quote-form">Contact</a></li>
             <li><a href="https://www.sheabusinesssolutions.com/Blog/">Blog</a></li>
         </ul>
         <div class="nav-cta">
@@ -531,7 +464,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <a href="https://www.sheabusinesssolutions.com/#testimonials" onclick="closeMenu()">Reviews</a>
             <a href="https://www.sheabusinesssolutions.com/#about" onclick="closeMenu()">About</a>
             <a href="https://www.sheabusinesssolutions.com/#faq" onclick="closeMenu()">FAQ</a>
-            <a href="https://www.sheabusinesssolutions.com/#contact" onclick="closeMenu()">Contact</a>
+            <a href="#quote-form" onclick="closeMenu()">Contact</a>
             <a href="https://www.sheabusinesssolutions.com/Blog/" onclick="closeMenu()">Blog</a>
             <div class="mm-cta">
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener" class="btn btn-primary">Schedule Meeting</a>
@@ -547,49 +480,141 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <div class="hero-copy">
             <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://www.sheabusinesssolutions.com/">Home</a><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Service Areas</span></nav>
             <span class="post-category-tag">Service Areas</span>
-            <h1>Orlando Service Areas for <br><span class="gold">Bookkeeping &amp; Tax</span></h1>
-            <div class="post-meta" style="margin-top:1.5rem;"><span class="post-meta-item">11 Towns</span><span class="post-meta-divider"></span><span class="post-meta-item">3 Counties</span><span class="post-meta-divider"></span><span class="post-meta-item">5.0 on Google</span></div>
+            <h1>Orlando-area <span class="gold">bookkeeping &amp; tax services</span></h1>
+            <p class="area-intro">Find a practical guide for your business in one of 17 Central Florida communities. Shea Business Solutions works from Orlando, with phone and video consultations and in-person meetings by arrangement.</p>
+            <div class="area-quicklinks"><a href="#area-directory">Find your area</a><a href="#quote-form">Request a free assessment</a></div>
         </div>
             </div>
         </div>
     </section>
 
-        <section data-section="article" class="article-wrapper"><div class="article-body" style="max-width:1000px;margin:0 auto;padding:3.5rem 1.5rem"><p style="color:var(--text-light);line-height:1.8;font-size:1.06rem"><a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a> works with small businesses across the Orlando metro, covering Orange, Seminole and Osceola counties. Twelve towns have a dedicated bookkeeping page and five also have a tax preparation page.</p><p style="color:var(--text-light);line-height:1.8;font-size:1.06rem">The work is handled remotely, so a business in Sanford gets the same turnaround as one in Celebration. Call <a href="tel:+16037598547" style="color:var(--gold)">(603) 759-8547</a> or open the page for your town.</p>
-        <!-- Bloomview entity block (additive) -->
-    <div data-section="about-business" class="sbs-entity-facts fade-up" role="region" aria-label="About Shea Business Solutions Bookkeeping &amp; Tax" style="max-width:1100px;margin:2rem auto 0;padding:1.75rem 1.5rem;background:var(--charcoal-mid);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:12px">
-      <p class="sbs-about-eyebrow" style="margin-top:0">About Shea Business Solutions Bookkeeping &amp; Tax</p>
-      <ul class="check-list">
-      <li>Shea Business Solutions Bookkeeping &amp; Tax is an Orlando accounting firm run by Ryan Shea, a QuickBooks Level 2 Certified ProAdvisor and Certified Payroll Specialist.</li>
-      <li>The firm provides monthly bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</li>
-      <li>It works from Orlando and serves Orlando along with nearby Central Florida communities, among them Lake Nona, Winter Park, Celebration, and Kissimmee.</li>
-      <li>Its ProAdvisor certification comes from <a href="https://quickbooks.intuit.com/" target="_blank" rel="noopener">Intuit</a>, maker of QuickBooks, and the day-to-day work runs inside QuickBooks Online and QuickBooks Payroll.</li>
-      <li>Shea Business Solutions Bookkeeping &amp; Tax answers every call, text, and email the same business day.</li>
-      </ul>
+    <section data-section="article" class="area-directory" id="area-directory">
+        <h2>Find your community</h2>
+        <p>Choose an area to see examples, records to gather and questions to ask. Each guide covers a different business situation. You can contact us directly from any page.</p>
+        <ul class="area-list">
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Apopka</h3>
+                <a href="/bookkeeping-apopka-fl">Bookkeeping · Plant batches, shrink and delivery costs</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Baldwin Park</h3>
+                <a href="/bookkeeping-baldwin-park-fl">Bookkeeping · Gift cards and store credit</a>
+                <a href="/tax-baldwin-park-fl">Tax prep · Equipment, leases and opening a storefront</a>
+            </li>
+            <li>
+                <p class="area-kicker">Osceola County</p>
+                <h3>Celebration</h3>
+                <a href="/bookkeeping-celebration-fl">Bookkeeping · Shared office costs and reimbursements</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Dr. Phillips</h3>
+                <a href="/bookkeeping-dr-phillips-fl">Bookkeeping · Delivery apps and dinner deposits</a>
+                <a href="/tax-dr-phillips-fl">Tax prep · Tips, service charges and payroll</a>
+            </li>
+            <li>
+                <p class="area-kicker">Osceola County</p>
+                <h3>Kissimmee</h3>
+                <a href="/bookkeeping-kissimmee-fl">Bookkeeping · Rental payouts and owner statements</a>
+                <a href="/contabilidad-kissimmee-fl" lang="es" hreflang="es">Contabilidad · Reservas y servicios de limpieza en español</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Lake Nona</h3>
+                <a href="/bookkeeping-lake-nona-fl">Bookkeeping · Membership billing and class credits</a>
+                <a href="/tax-lake-nona-fl">Tax prep · W-2 pay and independent clinical work</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Lee Vista</h3>
+                <a href="/bookkeeping-lee-vista-fl">Bookkeeping · Airport transfers and hotel accounts</a>
+            </li>
+            <li>
+                <p class="area-kicker">Seminole County</p>
+                <h3>Oviedo</h3>
+                <a href="/bookkeeping-oviedo-fl">Bookkeeping · Profit per event and vendor fees</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Randal Park</h3>
+                <a href="/bookkeeping-randal-park-fl">Bookkeeping · Rent, deposits and district assessments</a>
+            </li>
+            <li>
+                <p class="area-kicker">Seminole County</p>
+                <h3>Sanford</h3>
+                <a href="/bookkeeping-sanford-fl">Bookkeeping · Taproom pours and packaged inventory</a>
+            </li>
+            <li>
+                <p class="area-kicker">Osceola County</p>
+                <h3>St. Cloud</h3>
+                <a href="/bookkeeping-st-cloud-fl">Bookkeeping · Change orders, draws and retainage</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Storey Park</h3>
+                <a href="/bookkeeping-storey-park-fl">Bookkeeping · Grounds contracts and extra work</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Vista East</h3>
+                <a href="/bookkeeping-vista-east-fl">Bookkeeping · Mileage, tolls and mobile service calls</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Waterford Lakes</h3>
+                <a href="/bookkeeping-waterford-lakes-fl">Bookkeeping · Online pickup, returns and chargebacks</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Windermere</h3>
+                <a href="/bookkeeping-windermere-fl">Bookkeeping · Advance orders and Friday pickups</a>
+                <a href="/tax-windermere-fl">Tax prep · Workspace records and business travel</a>
+            </li>
+            <li>
+                <p class="area-kicker">Orange County</p>
+                <h3>Winter Park</h3>
+                <a href="/bookkeeping-winter-park-fl">Bookkeeping · Shop and Saturday market sales</a>
+                <a href="/tax-winter-park-fl">Tax prep · Owner pay and business returns</a>
+            </li>
+            <li>
+                <p class="area-kicker">Seminole County</p>
+                <h3>Winter Springs</h3>
+                <a href="/bookkeeping-winter-springs-fl">Bookkeeping · Recurring invoices and missed payments</a>
+            </li>
+        </ul>
+        <h2>Services and starting prices</h2>
+        <p><a href="/bookkeeping-services-orlando">Monthly bookkeeping</a> starts at $350 per month, <a href="/payroll-services-orlando">payroll</a> at $100 per month and <a href="/small-business-tax-prep-orlando">tax preparation</a> at $90 per return. For <a href="/quickbooks-cleanup-orlando">QuickBooks cleanup</a>, we review the file for free and agree on a prepaid hourly retainer before work begins. View <a href="/services">all services</a> for details.</p>
+        <figure class="sbs-area-map" style="margin:2rem auto 0;max-width:1100px"><iframe hidden data-sbs-map-src="https://maps.google.com/maps?q=28.5384,-81.3789&amp;z=9&amp;output=embed" width="100%" height="320" style="border:0;border-radius:12px;display:block" loading="lazy" title="Greater Orlando service area map" referrerpolicy="no-referrer"></iframe><figcaption style="font-size:.85rem;opacity:.75;margin-top:.6rem">Greater Orlando service area covered by Shea Business Solutions.</figcaption></figure>
+        <p class="area-date">Shea Business Solutions · <time datetime="2026-12-29">Updated December 29, 2026</time></p>
+    </section>
+
+    <section data-section="reviews" class="sbs-reviews-band fade-up" aria-label="Client reviews" style="background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem"><div style="max-width:1000px;margin:0 auto"><p style="color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 .4rem;text-align:center">5.0 on Google</p><h2 style="color:var(--off-white);margin:0 0 2rem;text-align:center">What Orlando-area clients say</h2><p class="sbs-rv-sel" style="margin:-1.4rem 0 1.6rem;text-align:center;color:var(--text-muted);font-size:.9rem">A selection of 3 client reviews, quoted word for word.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem"><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Ryan and his team have literally saved me!  I thought I was doing a good job until she tore down my file and helped me build it back the RIGHT way!  Our P&amp;L finally makes sense after all these years. I highly recommend Shea Business Solutions!</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Kristen Klimas <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span><span class="bv-jobline" style="display:block;color:var(--text-muted);font-weight:400;font-size:.82rem;margin-top:.3rem">Tore down the file and built it back; the P&amp;L finally makes sense</span></cite></blockquote><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Absolute pleasure to work with and the help Ryan provided me was immense! He made the complicated simple and i'll be sure to refer him to my family and friends for sure! Thanks again Ryan.</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Derek Bernier <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span></cite></blockquote><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Ryan is extremely knowledgeable and very trustworthy when it comes to doing my taxes. He is the absolute best and I highly recommend him if you are in need of services. Ryan is available whenever you need him, never hesitate to ask him anything, he is professional and honest. Thank me later if you hire him because Ryan is your guy!</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Yily Rivera <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span><span class="bv-jobline" style="display:block;color:var(--text-muted);font-weight:400;font-size:.82rem;margin-top:.3rem">Tax preparation</span></cite></blockquote></div></div></section>
+
+    <div class="area-guide">
+        <div id="area-faq" data-section="faq">
+            <h2>Frequently asked questions</h2>
+            <details>
+                <summary>Do you have an office in every area listed?</summary>
+                <p>Shea Business Solutions is based in Orlando. These guides describe communities we serve. Most work takes place online, with phone or video consultations and in-person meetings by arrangement.</p>
+            </details>
+            <details>
+                <summary>Can you help if my type of business is different from the example?</summary>
+                <p>Yes. The examples show particular bookkeeping or tax questions. Tell us about your industry, the accounts you use and the help you need so we can confirm the fit.</p>
+            </details>
+            <details>
+                <summary>What if my area only has a bookkeeping guide?</summary>
+                <p>The directory includes five dedicated tax guides. You can ask about tax preparation, payroll or QuickBooks cleanup anywhere in our service area, including Orange, Osceola and Seminole counties.</p>
+            </details>
+            <details>
+                <summary>What should I include in the first message?</summary>
+                <p>A short description of your business, the time period and the issue is enough. Please leave out bank details, tax IDs, passwords and private records. We will discuss how to share documents during the consultation.</p>
+            </details>
+        </div>
     </div>
 
-    <!-- Bloomview pricing posture (additive) -->
-        <p class="fade-up" style="margin-top:1.5rem"><strong>Pricing:</strong> monthly bookkeeping starts at $350 per month, payroll at $100 per month, and tax preparation from $90 per return. Every engagement starts with a free consultation and a fixed monthly price quoted before any work begins.</p>
-
-        <!-- bvg-l2-inlink --><p style="color:var(--text-light);line-height:1.8;font-size:1.06rem">Every town below is served by <a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a> from Orlando, FL, and the work itself is described under <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">bookkeeping services in Orlando</a>.</p><h2 class="fade-up" style="color:var(--off-white);margin:2.4rem 0 .4rem">Bookkeeping by town</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.4rem 0 2.4rem"><a href="https://www.sheabusinesssolutions.com/bookkeeping-apopka-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Apopka, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Apopka, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-baldwin-park-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Baldwin Park, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Baldwin Park, Orange County.<br><span style="color:var(--gold);font-size:.86rem">Tax preparation in Baldwin Park &rsaquo;</span></span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-celebration-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Celebration, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Celebration, Osceola County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-dr-phillips-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Dr. Phillips, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Dr. Phillips, Orange County.<br><span style="color:var(--gold);font-size:.86rem">Tax preparation in Dr. Phillips &rsaquo;</span></span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-kissimmee-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Kissimmee, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Kissimmee, Osceola County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-lake-nona-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Lake Nona, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Lake Nona, Orange County.<br><span style="color:var(--gold);font-size:.86rem">Tax preparation in Lake Nona &rsaquo;</span></span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-oviedo-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Oviedo, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Oviedo, Seminole County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-sanford-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Sanford, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Sanford, Seminole County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-st-cloud-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">St. Cloud, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in St. Cloud, Osceola County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-randal-park-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Randal Park, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Randal Park, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-storey-park-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Storey Park, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Storey Park, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-vista-east-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Vista East, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Vista East, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-lee-vista-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Lee Vista, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Lee Vista, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-waterford-lakes-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Waterford Lakes, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Waterford Lakes, Orange County.</span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-windermere-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Windermere, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Windermere, Orange County.<br><span style="color:var(--gold);font-size:.86rem">Tax preparation in Windermere &rsaquo;</span></span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-winter-park-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Winter Park, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Winter Park, Orange County.<br><span style="color:var(--gold);font-size:.86rem">Tax preparation in Winter Park &rsaquo;</span></span></a><a href="https://www.sheabusinesssolutions.com/bookkeeping-winter-springs-fl" style="display:block;background:var(--charcoal-mid);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:12px;padding:1.35rem;text-decoration:none"><strong style="display:block;font-family:'Jost','Jost Fallback',sans-serif;color:var(--gold-light);font-weight:600;margin-bottom:.4rem;font-size:1.02rem">Winter Springs, FL</strong><span style="color:var(--text-light);font-size:.93rem;line-height:1.6">Bookkeeping in Winter Springs, Seminole County.</span></a></div><h2 class="fade-up" style="color:var(--off-white);margin:2.4rem 0 .6rem">Tax preparation by town</h2><p style="color:var(--text-light);line-height:1.8">Dedicated tax preparation pages: <a href="https://www.sheabusinesssolutions.com/tax-baldwin-park-fl" style="color:var(--gold)">Baldwin Park tax prep</a>, <a href="https://www.sheabusinesssolutions.com/tax-dr-phillips-fl" style="color:var(--gold)">Dr. Phillips tax prep</a>, <a href="https://www.sheabusinesssolutions.com/tax-lake-nona-fl" style="color:var(--gold)">Lake Nona tax prep</a>, <a href="https://www.sheabusinesssolutions.com/tax-windermere-fl" style="color:var(--gold)">Windermere tax prep</a>, <a href="https://www.sheabusinesssolutions.com/tax-winter-park-fl" style="color:var(--gold)">Winter Park tax prep</a>.</p><h2 style="color:var(--off-white);margin:2.4rem 0 .75rem">Online service across the Orlando metro</h2><p style="color:var(--text-light);line-height:1.8">Services are primarily delivered online, with in person meetings available by arrangement across Orange, Seminole and Osceola counties. Your business location helps us understand the local records and filing requirements that apply, while consultations and ongoing work take place remotely.</p><h2 class="fade-up" style="color:var(--off-white);margin:2.6rem 0 .6rem">Counties in the service area, and what each one changes</h2><p style="color:var(--text-light);line-height:1.8">The towns on this page sit across three counties, and the county decides which offices get a business's local paperwork. The bookkeeping and the tax return themselves stay the same.</p><p style="color:var(--text-light);line-height:1.8"><strong>Orange County</strong> covers Apopka, Baldwin Park, Dr. Phillips, Lake Nona, Windermere and Winter Park.</p><div class="fact-card"><p style="color:var(--text-light);line-height:1.8">Tangible personal property returns and property values run through the <a href="https://www.ocpafl.org/" target="_blank" rel="noopener" style="color:var(--gold)">Orange County Property Appraiser</a>, and payments and business tax receipts run through the <a href="https://www.octaxcol.com/" target="_blank" rel="noopener" style="color:var(--gold)">Orange County Tax Collector</a>. Businesses inside Orlando city limits, Baldwin Park and Lake Nona among them, also answer to the city on top of the county.</p></div><p style="color:var(--text-light);line-height:1.8"><strong>Osceola County</strong> covers Celebration, Kissimmee and St. Cloud.</p><p style="color:var(--text-light);line-height:1.8">Local business tax receipts and tangible personal property payments go through the <a href="https://osceolataxcollector.org/" target="_blank" rel="noopener" style="color:var(--gold)">Osceola County Tax Collector</a>. This is the corner of the metro where short-term rental and hospitality work is most common, and rental activity brings its own sales and tourist development tax filings that a general ledger has to be built to carry.</p><div class="fact-card"><p style="color:var(--text-light);line-height:1.8"><strong>Seminole County</strong> covers Oviedo, Sanford and Winter Springs. Business tax receipts there run through the <a href="https://seminolecounty.tax/" target="_blank" rel="noopener" style="color:var(--gold)">Seminole County Tax Collector</a>, and in Sanford a business also renews a city receipt, which our guide to <a href="https://www.sheabusinesssolutions.com/Blog/business-tax-receipt-rules-sanford-fl-bookkeeping" style="color:var(--gold)">business tax receipts in Sanford</a> explains. We work with Sanford and Oviedo clients entirely online, so no trip to Orlando is needed.</p></div><p style="color:var(--text-light);line-height:1.8">Florida has no personal state income tax, so for most small operators the state filings that matter are sales tax, reemployment tax on payroll, and the county paperwork above. A federal return still has to be filed, and if the entity is an S corporation the payroll has to be right before the return can be.</p><p style="color:var(--text-light);line-height:1.8">If you are not sure which county your address falls in, the town page for your area names it, and every town page is linked above. The <a href="https://www.sheabusinesssolutions.com/services" style="color:var(--gold)">services list</a> covers what the monthly work includes once the county question is settled.</p></div><figure class="sbs-area-map" style="margin:2rem auto 0;max-width:1100px"><iframe hidden data-sbs-map-src="https://maps.google.com/maps?q=28.5384,-81.3789&amp;z=9&amp;output=embed" width="100%" height="320" style="border:0;border-radius:12px;display:block" loading="lazy" title="Greater Orlando service area map" referrerpolicy="no-referrer-when-downgrade"></iframe><figcaption style="font-size:.85rem;opacity:.75;margin-top:.6rem">Greater Orlando service area covered by Shea Business Solutions.</figcaption></figure></section>
-            <div class="sbs-tail-band"><h2 class="fade-up">Which service fits</h2>
-            <div style="overflow-x:auto" class="fade-up">
-            <table style="width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:.97rem;background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;overflow:hidden">
-              <thead><tr><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Service</th><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Best when</th><th style="text-align:left;padding:.7rem .8rem;background:rgba(201,168,76,.10);color:var(--off-white);border-bottom:1px solid var(--border);font-weight:600">Starts at</th></tr></thead>
-              <tbody><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Monthly bookkeeping</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">The books are current and you want them kept that way, reconciled and reported every month</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$350 per month</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Catch-up and cleanup</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">Months or years of reconciliations are missing, or the balance sheet no longer ties out</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">Flat quote after the file is reviewed</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Payroll</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">You have employees and need Florida payroll taxes, federal filings, W-2s and 1099s handled</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$100 per month</td></tr><tr><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6"><strong>Tax preparation</strong></td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">You need the business or personal return filed, with planning through the year</td><td style="padding:.7rem .8rem;color:var(--text-light);border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6">$90 per return</td></tr></tbody>
-            </table>
-            </div>
-            <p class="fade-up" style="font-size:.92rem;opacity:.8">Starting prices are the ones published across this site; exact scope and price are confirmed before any work begins.</p>
-
-        <!-- LAST UPDATED -->
-        <p class="fade-up" style="margin-top:2.5rem;font-size:0.9rem;opacity:0.75;">Last updated: August 6, 2026</p></div>
-
-<section data-section="reviews" class="sbs-reviews-band fade-up" aria-label="Client reviews" style="background:linear-gradient(160deg,var(--charcoal-light) 0%,var(--charcoal-mid) 100%);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem"><div style="max-width:1000px;margin:0 auto"><p style="color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 .4rem;text-align:center">5.0 on Google</p><h2 style="color:var(--off-white);margin:0 0 2rem;text-align:center">What Orlando-area clients say</h2><p class="sbs-rv-sel" style="margin:-1.4rem 0 1.6rem;text-align:center;color:var(--text-muted);font-size:.9rem">A selection of 3 client reviews, quoted word for word.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem"><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Ryan and his team have literally saved me!  I thought I was doing a good job until she tore down my file and helped me build it back the RIGHT way!  Our P&amp;L finally makes sense after all these years. I highly recommend Shea Business Solutions!</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Kristen Klimas <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span><span class="bv-jobline" style="display:block;color:var(--text-muted);font-weight:400;font-size:.82rem;margin-top:.3rem">Tore down the file and built it back; the P&amp;L finally makes sense</span></cite></blockquote><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Absolute pleasure to work with and the help Ryan provided me was immense! He made the complicated simple and i'll be sure to refer him to my family and friends for sure! Thanks again Ryan.</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Derek Bernier <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span></cite></blockquote><blockquote style="background:var(--charcoal);border:1px solid rgba(201,168,76,.18);border-left:3px solid var(--gold);border-radius:10px;padding:1.5rem;margin:0"><span aria-hidden="true" style="color:var(--gold);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p style="color:var(--text-light);margin:.6rem 0 .9rem;line-height:1.6">Ryan is extremely knowledgeable and very trustworthy when it comes to doing my taxes. He is the absolute best and I highly recommend him if you are in need of services. Ryan is available whenever you need him, never hesitate to ask him anything, he is professional and honest. Thank me later if you hire him because Ryan is your guy!</p><cite style="color:var(--off-white);font-style:normal;font-weight:600">Yily Rivera <span style="color:var(--text-muted);font-weight:400;font-size:.85rem">&middot; Verified Google review</span><span class="bv-jobline" style="display:block;color:var(--text-muted);font-weight:400;font-size:.82rem;margin-top:.3rem">Tax preparation</span></cite></blockquote></div></div></section>
-    <section data-section="faq" class="sbsfaq fade-up" aria-label="Frequently asked questions" style="background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem"><div style="max-width:900px;margin:0 auto"><h2 style="color:var(--off-white);margin:0 0 1.6rem">Frequently asked questions</h2><details open class="sbsfaq-item" style="background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem;margin-bottom:.75rem"><summary style="cursor:pointer;color:var(--gold-light);font-weight:600;font-family:'Jost','Jost Fallback',sans-serif">Which Orlando-area towns does Shea Business Solutions serve?</summary><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">Twelve towns have a dedicated bookkeeping page: Apopka, Baldwin Park, Celebration, Dr. Phillips, Kissimmee, Lake Nona, Oviedo, Sanford, St. Cloud, Windermere, Winter Park and Winter Springs.</p><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">Five of those also have a tax preparation page. Businesses elsewhere in the metro are welcome too.</p></details><details class="sbsfaq-item" style="background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem;margin-bottom:.75rem"><summary style="cursor:pointer;color:var(--gold-light);font-weight:600;font-family:'Jost','Jost Fallback',sans-serif">Do you work with businesses in Seminole County as well as Orange County?</summary><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">Yes. Oviedo and Sanford are both in Seminole County and both have their own page. Orange, Seminole and Osceola counties are all inside the normal service area.</p></details><details class="sbsfaq-item" style="background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem;margin-bottom:.75rem"><summary style="cursor:pointer;color:var(--gold-light);font-weight:600;font-family:'Jost','Jost Fallback',sans-serif">Do I need to be near Orlando for you to handle my books?</summary><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">No. All bookkeeping, payroll and tax services are delivered online. We work with you by phone, video and shared access to the records needed for your service.</p></details><details class="sbsfaq-item" style="background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem;margin-bottom:.75rem"><summary style="cursor:pointer;color:var(--gold-light);font-weight:600;font-family:'Jost','Jost Fallback',sans-serif">Can we meet in person somewhere in the Orlando metro?</summary><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">No. Services are primarily delivered online, with in person meetings available by arrangement. Consultations take place by phone or video, and QuickBooks questions can be reviewed through screen sharing.</p></details><details class="sbsfaq-item" style="background:var(--charcoal-mid);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.25rem;margin-bottom:.75rem"><summary style="cursor:pointer;color:var(--gold-light);font-weight:600;font-family:'Jost','Jost Fallback',sans-serif">Who actually does the work on my Orlando account?</summary><p style="color:var(--text-light);line-height:1.7;margin:.8rem 0 0">Our owner, a QuickBooks Level 2 Certified ProAdvisor and Certified QuickBooks Payroll Specialist, handles the work directly. Every call, text, and email is answered the same business day, and the work runs remotely in QuickBooks Online and QuickBooks Payroll.</p></details></div></section>
-
-
-
-    <!-- Bloomview closing lead band (additive, L5 2026-09-02): row 261 - a rendered form on the hub page types -->
-    <section data-section="closing-cta" class="sbs-closing-form fade-up" aria-label="Request a free assessment" style="background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem">
+    <section data-section="contact" class="sbs-closing-form fade-up" aria-label="Request a free assessment" style="background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);padding:3.5rem 1.5rem">
       <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:start">
         <div>
           <p style="color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 .4rem">Free Assessment</p>
@@ -613,8 +638,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <input id="cf-phone" type="tel" name="phone" placeholder="(555) 000-0000" required style="width:100%;padding:.65rem;background:var(--charcoal-mid);color:var(--off-white);border:1px solid var(--border);border-radius:8px" autocomplete="tel">
             <label for="cf-msg" style="display:block;color:var(--text-light);font-size:.88rem;margin:.7rem 0 .25rem">What do you need help with? *</label>
             <textarea id="cf-msg" name="message" rows="3" placeholder="Behind on the books, payroll, cleanup, setup..." required style="width:100%;padding:.65rem;background:var(--charcoal-mid);color:var(--off-white);border:1px solid var(--border);border-radius:8px"></textarea>
+            <p class="form-privacy">Web3Forms delivers this request to us. Leave out tax IDs, bank details and other sensitive information. <a href="/privacy-policy">Privacy Policy</a></p>
+            <label class="sbs-share" hidden><input type="checkbox" autocomplete="off" disabled><span>This is a non-tax inquiry. I agree to share my name and phone number with Bloomview Growth to measure marketing results (optional).</span></label>
             <button type="submit" class="hero-form-btn" style="margin-top:1.1rem;width:100%;padding:.8rem 1.5rem;background:var(--gold);color:var(--charcoal);border:0;border-radius:8px;font-weight:700;cursor:pointer">Request a Free Assessment</button>
-          <p class="form-privacy">Read our <a href="/privacy-policy">Privacy Policy</a> before sending your details.</p>
 </form>
           <div class="hero-form-success" hidden><p>Message received. We'll be in touch the same business day.</p></div>
         </div>
@@ -628,7 +654,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <picture style="display:block"><source type="image/webp" srcset="images/logo_header_440.webp"><img width="440" height="142" loading="lazy" src="images/logo_header_440.webp" alt="Shea Business Solutions logo in the site footer, QuickBooks ProAdvisor in Orlando FL"></picture>
                 </div>
                 <p class="footer-tagline">QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</p>
-                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="footer-col">
                 <h3>Services</h3>
@@ -663,15 +689,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
         <div class="footer-social">
 
-
-
-
-
         </div>
         <div class="footer-preferred-source" style="text-align:center;padding:1.5rem 0 0">
-            <a href="https://www.google.com/preferences/source?q=sheabusinesssolutions.com" target="_blank" rel="noopener" aria-label="Add Shea Business Solutions as a preferred source on Google">
-                <img src="/images/google-preferred-source-badge-en.png" srcset="/images/google-preferred-source-badge-en@2x.png 2x" width="180" height="57" alt="Add as a preferred source on Google" loading="lazy" decoding="async" style="display:inline-block">
-            </a>
+            <a class="sbs-google-favorite" href="https://www.google.com/preferences/favorites?q=sheabusinesssolutions.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a>
         </div>
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
@@ -734,95 +754,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         }, 600));
 
         // Email links use their native mailto action.
-</script>
-    <script>
-    (function () {
-        var f = document.querySelector('.hero-lead-form');
-        if (!f) return;
-        f.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var b = f.querySelector('button');
-            b.disabled = true; b.textContent = 'Sending...';
-            fetch(f.action, { method: 'POST', body: new FormData(f) })
-                .then(function (r) { return r.json(); })
-                .then(function (d) {
-                    if (d.success) { f.hidden = true; document.querySelector('.hero-form-success').hidden = false; }
-                    else { b.disabled = false; b.textContent = 'Request a Free Assessment'; }
-                })
-                .catch(function () { b.disabled = false; b.textContent = 'Request a Free Assessment'; });
-        });
-    })();
-    </script>
-    <!-- GA4: inline-success lead conversion (sibling observer; the existing hero-lead-form handler is untouched) -->
-    <script type="text/plain" data-category="analytics">
-    (function () {
-        if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-        var s = document.querySelector('.hero-form-success');
-        if (!s) return;
-        var fired = false;
-        new MutationObserver(function () {
-            if (fired || s.hidden) return;
-            fired = true;
-            if (typeof gtag === 'function') {
-                gtag('event', 'generate_lead', { send_to: 'G-LYDBN7KGBN', form_id: 'hero-lead-form', page_location: location.href });
-            }
-        }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-    })();
-    </script>
-    <!-- Bloomview: first-party lead-log beacon. Sibling block - the .hero-lead-form handler and
-         the GA4 generate_lead observer above are untouched. Fire-and-forget: sendBeacon cannot
-         delay, block or fail the real web3forms submission. -->
-    <script>
-    (function () {
-        if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-        var f = document.querySelector('.hero-lead-form');
-        var s = document.querySelector('.hero-form-success');
-        if (!f || !s) return;
-        var snap = null;
-        f.addEventListener('submit', function () {
-            try {
-                var d = new FormData(f);
-                var bv = {}; try { bv = (window.bvAttr && window.bvAttr()) || {}; } catch (e) {} snap = {
-                    name: d.get('name') || '', phone: d.get('phone') || '',
-                    email: d.get('email') || '', message: d.get('message') || '',
-                    subject: d.get('subject') || '', form: 'hero-lead-form', page: location.href, ft: (window.bvgFT ? window.bvgFT() : ''), bv_channel: bv.bv_channel || '', bv_landing: bv.bv_landing || '', bv_evidence: bv.bv_evidence || ''
-                };
-            } catch (e) {}
-        }, true);
-        var sent = false;
-        new MutationObserver(function () {
-            if (sent || s.hidden || !snap) return;
-            sent = true;
-            try {
-                navigator.sendBeacon('/api/lead-log',
-                    new Blob([JSON.stringify(snap)], { type: 'text/plain;charset=UTF-8' }));
-            } catch (e) {}
-        }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-    })();
-    </script>
-<script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script>
-<!-- bvg-ty-redirect-2026-08-25 | Website Checklist v15 row 136: a lead form must land the visitor on the
-     real /thank-you/ URL, never an inline "thanks, we got it" text swap. PURE ADD - the existing inline
-     success handler and every conversion observer bound to .hero-form-success are untouched and fire first
-     (MutationObserver callbacks run as microtasks, ahead of this timer; sendBeacon survives the unload).
-     bvg_lead_pending is deliberately NOT set, so /thank-you/ does not re-fire lead_created / generate_lead /
-     the lead-log beacon for a lead this page already counted. -->
-<script>
-(function () {
-  if (window.__bvgTyRedirect) return; window.__bvgTyRedirect = true;
-  function wire() {
-    var s = document.querySelector('.hero-form-success');
-    if (!s) return;
-    var went = false;
-    new MutationObserver(function () {
-      if (went || s.hidden) return;
-      went = true;
-      setTimeout(function () { window.location.href = '/thank-you/'; }, 600);
-    }).observe(s, { attributes: true, attributeFilter: ['hidden'] });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
-  else wire();
-})();
 </script>
 
     <style>.sbs-sticky-cta{display:none}@media (max-width:768px){.sbs-sticky-cta{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:9000;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:var(--charcoal,#1A1A1A);border-top:1px solid var(--border-strong,rgba(201,168,76,.5))}.sbs-sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-family:'Jost','Jost Fallback',sans-serif;font-weight:600;font-size:.95rem;text-decoration:none}.sbs-sticky-call{background:var(--gold,#C9A84C);color:#1A1A1A}.sbs-sticky-quote{background:transparent;color:var(--gold,#C9A84C);border:1px solid var(--gold,#C9A84C)}body{padding-bottom:76px}.mobile-call-cta{display:none!important}.sbs-sticky-cta{animation:sbsStickyIn .28s ease-out both}}@keyframes sbsStickyIn{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){.sbs-sticky-cta{animation:none}}@media print{.sbs-sticky-cta{display:none}}</style>

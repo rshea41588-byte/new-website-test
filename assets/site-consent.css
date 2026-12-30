@@ -31,6 +31,17 @@
     min-height: 44px;
 }
 .sbs-cookie-settings:focus-visible { outline: 2px solid #c9a84c; outline-offset: 3px; }
+#cc-main a { color: #e2c97e; text-decoration: underline; }
+.sbs-policy-links { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin: 1rem auto; }
+.sbs-policy-links a { color: #e2c97e; }
+@media (max-width: 640px) {
+    #cc-main .cm--bar .cm__btns { padding: .5rem .75rem !important; }
+    #cc-main .cm--bar .cm__btn-group { display: grid !important; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+    #cc-main .cm--bar .cm__btn-group .cm__btn { margin: 0 !important; min-width: 0; min-height: 44px; padding: .5rem; }
+    #cc-main .cm--bar .cm__texts { padding: .65rem .9rem 0; }
+    #cc-main .cm--bar .cm__title { padding: 0 !important; }
+    #cc-main .cm--bar .cm__desc { margin: 0; padding: .3rem 0 .4rem !important; font-size: .875rem; line-height: 1.35; }
+}
 .sbs-map-placeholder {
     display: flex;
     flex-direction: column;

@@ -5,18 +5,9 @@
     <link rel="stylesheet" href="/assets/vendor/cookieconsent/cookieconsent.css">
     <link rel="stylesheet" href="/assets/site-consent.css">
     <script defer src="/assets/vendor/cookieconsent/cookieconsent.umd.js"></script>
+    <script defer src="/assets/site-measurement.js"></script>
     <script defer src="/assets/site-consent.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script type="text/plain" data-category="analytics">/* perf-defer-3p-2026-09-08: load GA (gtag.js) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://www.googletagmanager.com/gtag/js?id=G-LYDBN7KGBN';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-    <script type="text/plain" data-category="analytics">
-        window.dataLayer = window.dataLayer || [];
 
-        gtag('js', new Date());
-        gtag('config', 'G-LYDBN7KGBN'); // Bloomview Growth agency GA4 (added alongside, does not replace)
-    </script>
-    <!-- GA4: phone-call click tracking (sibling listener; does not touch the OpenAI Ads tel listener) -->
-    <script type="text/plain" data-category="analytics">document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','phone_call',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,80),page_location:location.href});}},true);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://www.sheabusinesssolutions.com/images/favicon.ico" type="image/x-icon">
@@ -29,7 +20,7 @@
     <link rel="canonical" href="https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando">
     <link rel="describedby" type="text/markdown" href="https://www.sheabusinesssolutions.com/llms.txt" title="Plain text summary for AI agents">
     <meta property="og:title" content="What Is a QuickBooks ProAdvisor? Level 1 vs Level 2 | Shea Business Solutions Bookkeeping &amp; Tax">
-    <meta property="og:description" content="Not all QuickBooks ProAdvisors are equal. Learn what ProAdvisor certification means, the difference between Level 1 and Level 2, and why it matters for your Orlando business.">
+    <meta property="og:description" content="Compare QuickBooks Online Level 1 and Level 2, verify an advisor’s credentials and ask practical questions before hiring a bookkeeper in Orlando.">
     <meta property="og:url" content="https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando">
     <meta property="og:type" content="article">
     <script type="application/ld+json">
@@ -39,16 +30,12 @@
     {
       "@type": "Article",
       "headline": "What Is a QuickBooks ProAdvisor and Why Does Certification Level Matter?",
-      "description": "Not all QuickBooks ProAdvisors are equal. Learn what ProAdvisor certification means, the difference between Level 1 and Level 2, and why it matters for your Orlando business.",
+      "description": "Compare QuickBooks Online Level 1 and Level 2, verify an advisor’s credentials and ask practical questions before hiring a bookkeeper in Orlando.",
       "author": {
         "@type": "Person", "@id": "https://www.sheabusinesssolutions.com/#ryan-shea", "worksFor": {"@id": "https://www.sheabusinesssolutions.com/#business"},
         "name": "Ryan Shea",
-        "jobTitle": "QuickBooks Level 2 ProAdvisor",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Shea Business Solutions Bookkeeping & Tax",
-          "url": "https://www.sheabusinesssolutions.com"
-        }
+        "url": "https://www.sheabusinesssolutions.com/#about",
+        "jobTitle": "QuickBooks Level 2 ProAdvisor"
       },
       "publisher": {
         "@type": ["AccountingService", "Organization"], "@id": "https://www.sheabusinesssolutions.com/#business",
@@ -60,7 +47,7 @@
         }
       },
       "datePublished": "2025-06-01",
-      "dateModified": "2025-06-01",
+      "dateModified": "2026-12-29",
       "url": "https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando",
       "mainEntityOfPage": "https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando",
       "@id": "https://www.sheabusinesssolutions.com/Blog/quickbooks-proadvisor-orlando#article"
@@ -73,7 +60,7 @@
           "name": "What is a QuickBooks ProAdvisor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An accounting or bookkeeping professional trained and certified by Intuit on QuickBooks products. Certification means passing an official Intuit exam and maintaining a ProAdvisor account, with a public listing in the Find-a-ProAdvisor directory."
+            "text": "A ProAdvisor is a member of Intuit’s program for accounting professionals. Ask which QuickBooks product and certification level the advisor currently holds."
           }
         },
         {
@@ -81,7 +68,7 @@
           "name": "What separates Level 1 from Level 2 certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Level 1 is the entry exam covering QuickBooks Online basics like bank feeds, invoicing, and basic reporting. Level 2 is the advanced certification covering payroll, inventory, job costing, complex reporting, and file reconstructions, and it takes extensive real-world QuickBooks experience to pass."
+            "text": "Intuit requires QuickBooks Online Level 1 before Level 2, its advanced credential. Ask about hands-on experience with the work you need, such as cleanup or payroll."
           }
         },
         {
@@ -89,7 +76,7 @@
           "name": "Where can I verify a ProAdvisor's certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Intuit's public Find-a-ProAdvisor directory at proadvisor.intuit.com lists certified advisors and can be searched by location, industry, and specialty."
+            "text": "Ask to see a current certificate. You can also check Intuit’s Find a ProAdvisor directory if the advisor has published a profile."
           }
         }
       ],
@@ -886,94 +873,6 @@
         }
         /* == end BV footer balance == */
     </style>
-  <!-- OpenAI Ads Measurement Pixel -->
-  <script type="text/plain" data-category="marketing">
-    window.oaiq = window.oaiq || function () { (window.oaiq.q = window.oaiq.q || []).push(arguments); };
-    oaiq("init", { pixelId: "1F5g6WgWCyxiUeo7YqJkgL" });
-  </script>
-  <script type="text/plain" data-category="marketing">/* perf-defer-3p-2026-09-08: load OpenAI pixel (oaiq) off the critical path (first interaction or idle); inline queue shim buffers events until it loads — no loss */
-(function(){var d=0;function L(){if(d)return;d=1;var e=document.createElement('script');e.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';e.async=1;document.head.appendChild(e);}var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];function H(){L();ev.forEach(function(x){removeEventListener(x,H,{passive:true});});}ev.forEach(function(x){addEventListener(x,H,{passive:true});});if('requestIdleCallback'in window){requestIdleCallback(L,{timeout:4000});}else{setTimeout(L,4000);}})();</script>
-  <!-- OpenAI Ads conversions v2 (Bloomview 2026-08-27): ONE optimization signal, three actions.
-       lead_created fires on form submit, Calendly click AND tel: click - it is the single conversion
-       event the campaign optimizes on (Ads Manager allows only one per campaign). appointment_scheduled
-       and custom phone_call ALSO fire, as reporting-only breakdowns. -->
-  <script type="text/plain" data-category="marketing">
-  /* Bloomview first-touch attribution (2026-08-25). Ads land on one page and the visitor often
-     submits on another, so the lead beacon was recording the SUBMIT page - an ad lead read as
-     organic. Stash the first page of the session once; bvgFT() flattens it onto every lead. */
-  (function () {
-    try {
-      if (!sessionStorage.getItem("bvg_ft")) {
-        var q = new URLSearchParams(location.search);
-        var ft = { landing: (location.pathname + location.search).slice(0, 200), ref: (document.referrer || "").slice(0, 200) };
-        ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-          var v = q.get(k); if (v) ft[k] = v.slice(0, 120);
-        });
-        sessionStorage.setItem("bvg_ft", JSON.stringify(ft));
-      }
-    } catch (e) {}
-  })();
-  window.bvgFT = function () {
-    try {
-      var raw = sessionStorage.getItem("bvg_ft"); if (!raw) return "";
-      var f = JSON.parse(raw), out = [];
-      if (f.landing) out.push("landing=" + f.landing);
-      if (f.ref) out.push("ref=" + f.ref);
-      ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","oppref"].forEach(function (k) {
-        if (f[k]) out.push(k + "=" + f[k]);
-      });
-      return out.join(" | ");
-    } catch (e) { return ""; }
-  };
-  (function () {
-    if (!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname)) return;
-    if (window.__bvgOaiq2) return; window.__bvgOaiq2 = true;
-    function eid(p) { return p + "_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10); }
-    function once(k) { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return true; } }
-    function fire(n, d, o) { try { oaiq("measure", n, d, o); } catch (e) {} }
-
-    /* phone_call - CUSTOM event, reporting only (a custom event cannot be a campaign
-       objective). It ALSO fires lead_created, which is the event the campaign optimizes on.
-       Each source has its own dedup key, so a phone tap no longer consumes the session's
-       one lead_created and a later real form lead still counts. Corrected 2026-09-03. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
-      if (!a || !once("oaiq_call_fired")) return;
-      fire("custom", { type: "custom" }, { custom_event_name: "phone_call", event_id: eid("call") });
-      lead("call"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* appointment_scheduled - fires on the Calendly CTA CLICK.
-       WARNING: counts booking INTENT, not a completed booking. The booking completes on
-       calendly.com, where this pixel does not run. Dylan's explicit call, 2026-08-25. */
-    document.addEventListener("click", function (ev) {
-      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="calendly.com"]') : null;
-      if (!a || !once("oaiq_appt_fired")) return;
-      fire("appointment_scheduled", { type: "customer_action" }, { event_id: eid("appt") });
-      lead("book"); /* ALSO count it as lead_created - the single event the campaign optimizes on */
-    }, true);
-
-    /* lead_created - real form leads. Two success paths exist on this site:
-       (a) redirect pages (home, services...): web3forms redirects to /thank-you/ and the submit
-           handler leaves bvg_lead_pending in sessionStorage. This block runs in <head>, so it
-           reads that stash BEFORE the body script on /thank-you/ removes it. It never removes it.
-           Gating on the stash means a refresh or direct visit to /thank-you/ is NOT counted.
-       (b) inline pages (city/money pages): the existing handler un-hides .hero-form-success. */
-    function lead(src) { if (once("oaiq_lead_fired_" + (src || "form"))) fire("lead_created", { type: "customer_action" }, { event_id: eid("lead") }); }
-    try { window.bvgLead = lead; } catch (e) {}
-    try {
-      if (/\/thank-you(\/|\/index\.html)?$/.test(location.pathname) && sessionStorage.getItem("bvg_lead_pending")) lead("form");
-    } catch (e) {}
-    function wireInline() {
-      var s = document.querySelector(".hero-form-success");
-      if (!s) return;
-      new MutationObserver(function () { if (!s.hidden) lead("form"); }).observe(s, { attributes: true, attributeFilter: ["hidden"] });
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wireInline);
-    else wireInline();
-  })();
-  </script>
-
 
 <style>
 /* SBS visibility fixes 2026-08-06 (rev2: nav overlay + blog table + blog caption + content link color) — CSS only, additive */
@@ -984,10 +883,9 @@ body .sbs-blog p.cap{color:#f5f2ec;}
 main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-related a:not([class]),footer a:not([class]){color:var(--gold,#C9A84C);}
 .article-body a:not([class]),.sbs-blog a:not([class]),main .tax-crosslink a:not([class]){text-decoration:underline;text-underline-offset:2px;}
 </style>
-<!-- callrail swap.js href-only (bloomview 2026-09-30): visible number stays real, tel: link swaps --><script type="text/plain" data-category="marketing">(function(){if(!/(^|\.)sheabusinesssolutions\.com$/.test(location.hostname))return;var NS='6037598547'.split(','),SRC='https://cdn.callrail.com/companies/768771260/e20dabd56acbcf5c3d0f/12/swap.js',sep='[\\s.\\-\\u00a0\\u2010-\\u2015]?',pats=[];for(var i=0;i<NS.length;i++){var n=NS[i];pats.push('(\\+?1'+sep+')?\\(?'+n.slice(0,3)+'\\)?'+sep+n.slice(3,6)+sep+n.slice(6));}var R=new RegExp(pats.join('|'),'g');function skip(e){for(;e&&e.nodeType===1;e=e.parentNode){var t=e.tagName;if(t==='SCRIPT'||t==='STYLE'||t==='NOSCRIPT'||t==='TEXTAREA'||t==='TITLE'||e.hasAttribute('data-calltrk-noswap'))return true;}return false;}function wrap(root){if(!root||!root.nodeType)return;if(root.nodeType===3)root=root.parentNode;if(!root||skip(root))return;var w=document.createTreeWalker(root,4,null),n,list=[];while((n=w.nextNode())){R.lastIndex=0;if(R.test(n.nodeValue)&&!skip(n.parentNode))list.push(n);}for(var i=0;i<list.length;i++){var t=list[i];if(!t.parentNode)continue;var s=document.createElement('span');s.setAttribute('data-calltrk-noswap','');s.style.cssText='font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:inherit';t.parentNode.replaceChild(s,t);s.appendChild(t);}}function go(){try{wrap(document.body);new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++)wrap(a[j]);}}).observe(document.body,{childList:true,subtree:true});}catch(e){}load();}function load(){var s=document.createElement('script');s.async=1;s.src=SRC;(document.head||document.documentElement).appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 
 <style>.sbs-proof-strip{display:flex!important;align-items:center;justify-content:center;gap:.45rem;line-height:1.2;flex-wrap:wrap}.sbs-proof-strip span{display:inline!important;line-height:1.2;margin:0;padding:0;white-space:nowrap}.sbs-proof-strip:hover{background:var(--charcoal-light)}.post-hero,.blog-hero{padding-top:2.2rem!important}@media(max-width:640px){.sbs-proof-strip{font-size:.85rem}}</style>
-<script type="text/plain" data-category="marketing" data-src="/assets/bv-attr.js" defer></script>
+
 <style>
 /* SBS tap targets 2026-08-12 — 40px minimum tap targets on mobile, CSS only, additive */
 @media (max-width:768px){
@@ -1009,6 +907,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <meta property="og:image:alt" content="Ryan Shea, founder of Shea Business Solutions">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.sheabusinesssolutions.com/images/ryan_hero.jpeg">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body>
@@ -1067,7 +966,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
     </nav>
 <main>
     <a data-section="social-proof" class="sbs-proof-strip" href="https://www.google.com/maps?cid=13996863349911463635" target="_blank" rel="noopener nofollow" aria-label="Rated 5.0 from 23 Google reviews - open the Google Business Profile" style="display:block;width:100%;background:var(--charcoal-mid);border-top:1px solid rgba(201,168,76,.18);border-bottom:1px solid rgba(201,168,76,.22);padding:.6rem 1rem;text-align:center;text-decoration:none;margin-top:80px"><span style="color:#C9A84C;letter-spacing:2px;font-size:.95rem" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span style="color:var(--off-white);font-size:.9rem;font-weight:700">5.0</span> <span style="color:var(--text-light);font-size:.9rem">from 23 Google reviews</span></a>
-
 
     <div class="mobile-menu" id="mobileMenu">
             <div class="mm-section">
@@ -1136,132 +1034,87 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
       </div>
     </section>
 
-
     <!-- ARTICLE -->
     <article class="article-wrap">
         <div class="article-body fade-up">
 
-            <p>If you've ever searched for bookkeeping help in Orlando, you've almost certainly come across the term <strong>QuickBooks ProAdvisor</strong>. It's printed on business cards, featured on websites, and listed in professional directories across Central Florida. But here's what most business owners don't realize: <em>not all QuickBooks ProAdvisors are the same</em>. There's a significant difference between someone who passed a basic online quiz and someone who has earned advanced certification through years of hands-on QuickBooks experience.</p>
-    <!-- bvg-l2-inlink --><p>This guide is published by <a href="https://www.sheabusinesssolutions.com/">Shea Business Solutions</a>, a QuickBooks Level 2 ProAdvisor practice in Orlando, FL. What that certification covers in practice is set out on the <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor in Orlando</a> page.</p>
-
-            <p>Understanding what ProAdvisor certification actually means, and why the level of certification matters, can save you from costly bookkeeping mistakes and help you find the right financial partner for your business from day one.</p>
+            <p>A <strong>QuickBooks ProAdvisor</strong> can help you set up QuickBooks, reconcile accounts and make sense of your reports. For QuickBooks Online, Intuit offers two certification levels. Level 2 builds on Level 1. Neither badge tells you how many files someone has cleaned up or what industries they know.</p>
+            <p>Start with the problem you need to solve. If your contractor payments look right in the bank but your job reports show a loss, ask how the bookkeeper would trace one payment from the statement to the subcontractor bill and the job. Their answer will tell you how they work.</p>
 
             <!-- ============================== -->
             <h2>What is a QuickBooks ProAdvisor?</h2>
 
-            <p>A <strong>QuickBooks ProAdvisor</strong> is an accounting or bookkeeping professional who has been trained and certified by Intuit, the company behind QuickBooks, on one or more QuickBooks products. The ProAdvisor program is Intuit's way of recognizing professionals who have demonstrated competence in using QuickBooks to manage business finances.</p>
-
-            <p>Here's what being a certified ProAdvisor actually involves:</p>
+            <p>Intuit runs the ProAdvisor program. Ask which product an advisor is certified in, when they last renewed and who will work on your file. A QuickBooks Online credential concerns software skills. Ask separately about payroll training or any tax or accounting license you need.</p>
 
             <ul>
-                <li><strong>Passing an official Intuit exam</strong> that tests knowledge of QuickBooks features, workflows, and best practices</li>
-                <li><strong>Maintaining a ProAdvisor account</strong> through Intuit's QuickBooks Online Accountant platform, which gives advisors access to a suite of professional tools not available to regular users</li>
-                <li><strong>Listing in the Find-a-ProAdvisor directory</strong> at <em>proadvisor.intuit.com</em>: a public directory where business owners can search for certified advisors by location, industry, and specialty</li>
-                <li><strong>Access to wholesale QuickBooks pricing</strong> for clients, which can save small businesses money on their subscriptions</li>
-                <li><strong>Exclusive ProAdvisor tools</strong> including advanced reporting dashboards, batch client management, and accountant-only features</li>
+            <li>Ask to see the current certificate with the advisor’s name, product and level.</li>
+                <li>Check the <a href="https://quickbooks.intuit.com/find-an-accountant/">Intuit directory</a> for published profiles. Eligible advisors choose whether to make a profile public.</li>
+                <li>Ask for a walkthrough using sample data. A bookkeeper should be able to show how a correction affects your reports without revealing another client’s records.</li>
             </ul>
 
-            <p>In short, a ProAdvisor has made a documented commitment to mastering QuickBooks, but the depth of that commitment varies dramatically depending on which certification level they've earned.</p>
-
             <!-- ============================== -->
-            <h2>QuickBooks ProAdvisor Level 1 vs Level 2, what's the difference?</h2>
-
-            <p>Intuit offers multiple tiers of ProAdvisor certification, and most business owners assume that any "certified" ProAdvisor is equally qualified. That assumption can be expensive. Here's what separates the two primary certification levels:</p>
+            <h2>How do Level 1 and Level 2 compare?</h2>
 
             <div class="comparison-grid">
                 <div class="comparison-card">
-                    <h3>Level 1, QuickBooks online certification</h3>
+            <h3>QuickBooks Online Level 1</h3>
                     <ul>
-                        <li>Entry-level exam covering QuickBooks Online basics</li>
-                        <li>Topics: bank feeds, invoicing, basic reporting</li>
-                        <li>Covers standard business workflows only</li>
-                        <li>No payroll, inventory, or advanced integration knowledge required</li>
-                        <li>Attainable in a short time with minimal QuickBooks experience</li>
-                        <li>Suitable for bookkeepers handling straightforward client books</li>
+                        <li>Intuit’s first QuickBooks Online certification</li>
+                        <li>Required before Level 2</li>
+                        <li>For monthly work, ask how the advisor reconciles accounts and reviews unusual balances.</li>
                     </ul>
+
                 </div>
                 <div class="comparison-card">
-                    <h3>Level 2, QuickBooks online advanced certification</h3>
+            <h3>QuickBooks Online Level 2</h3>
                     <ul>
-                        <li>Advanced exam with significantly harder questions</li>
-                        <li>Covers payroll, inventory, job costing, and complex reporting</li>
-                        <li>Requires deep knowledge of cleanups and file reconstructions</li>
-                        <li>Tests proficiency with third-party app integrations</li>
-                        <li>Requires extensive real-world QuickBooks experience to pass</li>
-                        <li>Designed for advisors handling complex or growing businesses</li>
+                        <li>Previously called QuickBooks Online Advanced</li>
+                        <li>Builds on the Level 1 certification</li>
+                        <li>For a cleanup, ask how the advisor checks opening balances, finds duplicate entries and protects closed periods.</li>
                     </ul>
+
                 </div>
             </div>
 
-            <p>The Level 2 exam is <em>substantially</em> more difficult than Level 1. It requires a thorough understanding of how QuickBooks handles edge cases, complex transactions, multi-year reconciliations, and industry-specific setups. Many experienced bookkeepers attempt the Level 2 exam multiple times before passing. It is not a checkbox, it is a genuine credential.</p>
+            <p>Intuit offers annual recertification for both levels. When a Level 2 advisor passes the Level 2 recertification, that also renews Level 1.</p>
 
             <div class="callout-box">
-                <p><strong>Quick fact:</strong> Ryan Shea at Shea Business Solutions holds a <strong><a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">QuickBooks Level 2 ProAdvisor certification</a></strong>: the advanced tier, along with separate payroll certification. This places him among the top tier of QuickBooks professionals serving the Orlando and Central Florida area.</p>
+            <p>Ryan Shea holds the QuickBooks Online Level 2 credential. Learn how <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">Shea Business Solutions works with Orlando businesses</a>.</p>
             </div>
 
             <!-- ============================== -->
-            <h2>What can a Level 2 ProAdvisor do that Level 1 cannot?</h2>
-
-            <p>The difference isn't just a badge, it translates directly into what a ProAdvisor can actually do for your business. Here's a practical breakdown of what a Level 2 certified QuickBooks ProAdvisor in Orlando can handle that a Level 1 advisor typically cannot:</p>
+            <h2>How to check whether an advisor fits your business</h2>
+            <p>Ask the advisor to walk you through a situation like yours. Here are examples of what a useful answer covers.</p>
 
             <h3>Advanced QuickBooks cleanups &amp; file reconstructions</h3>
-            <p>When a business's QuickBooks file has been neglected, mismanaged, or set up incorrectly, it takes real expertise to untangle it. A Level 2 ProAdvisor can audit a file going back multiple years, identify data integrity issues, correct miscategorized transactions, and restore the books to an accurate state. This is one of the most common (and most valuable) services we provide to new clients in Orlando.</p>
+            <p>For a <a href="/quickbooks-cleanup-orlando">QuickBooks cleanup</a>, ask which month the books last agreed with the statements. A sound plan starts with that evidence and identifies any gaps in the records before changing transactions.</p>
 
             <h3>Payroll certification &amp; processing</h3>
-            <p>Payroll inside QuickBooks is its own discipline. A Level 2 ProAdvisor with payroll certification understands how to set up payroll correctly from scratch, process multi-state payroll, handle payroll tax filings, and reconcile payroll liability accounts. Payroll errors are among the most costly mistakes a small business can make, and they're almost always avoidable with the right advisor.</p>
+            <p>Ask how they match the payroll register to withdrawals, wages and amounts owed for taxes. Find out who files each return and who responds to notices.</p>
 
             <h3>Custom chart of accounts design</h3>
-            <p>One of the biggest mistakes new QuickBooks users make is accepting the default chart of accounts without customizing it to their industry. A Level 2 ProAdvisor knows how to design a chart of accounts that reflects how your business actually earns revenue and spends money, giving you reports that are genuinely useful, not just technically accurate.</p>
+            <p>Ask which categories help you run your business. A contractor may want separate costs for labor, materials and equipment rentals. A gym may need membership income separated from personal training sales.</p>
 
             <h3>Third-party app integration setup</h3>
-            <p>Many Orlando businesses rely on industry-specific software that needs to sync with QuickBooks. A Level 2 ProAdvisor has the technical knowledge to set up and troubleshoot integrations with platforms like <strong>Mindbody</strong> (fitness and wellness studios), <strong>Shopify</strong> (e-commerce), <strong>Square</strong>, <strong>Toast</strong> (restaurants), <strong>Gusto</strong>, and more. Poor integration setup is a common source of duplicate transactions and data errors.</p>
+            <p>If a payment processor deposits $970 after taking $30 in fees on a $1,000 sale, ask the advisor to show you the sale, the fee and the bank match. Adding the $970 deposit as another sale would overstate income.</p>
 
             <h3>Inventory &amp; job costing</h3>
-            <p>Product-based businesses and contractors need more than basic bookkeeping. Inventory tracking and job costing inside QuickBooks require advanced configuration and ongoing maintenance. A Level 2 ProAdvisor understands how to set up items, classes, and job tracking so you always know your true cost of goods and profitability by project.</p>
+            <p>Ask to see how the advisor assigns a bill to a specific job. If you hold inventory, ask how they investigate differences between the count on the shelf and the quantity in QuickBooks.</p>
 
             <h3>Complex multi-year reconciliations</h3>
-            <p>Bank reconciliations are the backbone of clean books. When reconciliations have been skipped, done incorrectly, or never started at all, restoring them takes a methodical, expert approach. A Level 2 ProAdvisor can work backwards through years of transactions to reconcile accounts accurately, something that Level 1 advisors rarely have the training or experience to do.</p>
+            <p>Ask how they would handle a missing statement or an unexplained opening balance. A careful review identifies what is missing and which periods could change before anyone adjusts a filed year.</p>
 
             <h3>Audit preparation &amp; financial reporting</h3>
-            <p>Whether you're preparing for a bank loan, an investor, a tax audit, or simply want to understand your financial position, a Level 2 ProAdvisor can generate and interpret the reports that matter: Profit &amp; Loss, Balance Sheet, Cash Flow Statement, Accounts Receivable Aging, and custom management reports tailored to your decision-making needs.</p>
+            <p>Ask the advisor to show you why a profitable month can still leave you short of cash. An answer that connects unpaid invoices, inventory purchases and loan payments to the bank balance is more useful than a list of report names.</p>
 
             <!-- ============================== -->
             <h2>How to find a certified QuickBooks ProAdvisor in Orlando</h2>
 
-            <p>Intuit maintains an official directory at <strong>proadvisor.intuit.com</strong> where you can search for certified ProAdvisors by ZIP code, city, and specialty. When browsing the directory or evaluating any ProAdvisor, ask these key questions before hiring:</p>
-
-            <ul>
-                <li><strong>What certification level are you?</strong>: Don't assume. Ask directly whether they hold Level 1 or Level 2 certification.</li>
-                <li><strong>Are you certified in QuickBooks Payroll?</strong>: Payroll certification is separate from the main ProAdvisor exam. If you need payroll help, confirm this credential specifically.</li>
-                <li><strong>How long have you been using QuickBooks?</strong>: Certification is a snapshot in time. Years of hands-on experience matter enormously, especially for cleanups and complex setups.</li>
-                <li><strong>What industries do you primarily serve?</strong>: A bookkeeper who works exclusively with restaurants may not be the right fit for a law firm or retail business. Industry familiarity affects the quality of your chart of accounts, reporting, and advice.</li>
-                <li><strong>Do you have client reviews or references?</strong>: Look for Google reviews, BBB accreditation, and any published testimonials from real clients in the Orlando area.</li>
-            </ul>
-
-            <p>Don't be shy about asking these questions. A qualified ProAdvisor will welcome them, it's exactly what a serious business owner should ask. Any advisor who deflects or can't answer clearly is giving you important information about their level of expertise.</p>
-
-            <!-- ============================== -->
-            <h2>Why Ryan Shea is Orlando's go-to QuickBooks ProAdvisor</h2>
-
-            <p>At <strong><a href="https://www.sheabusinesssolutions.com/" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px;">Shea Business Solutions</a></strong>, we've built our reputation in the Orlando, FL area on one thing: doing the work right, every time. Here's what sets us apart from the dozens of bookkeepers and QuickBooks users calling themselves ProAdvisors in Central Florida:</p>
-
-            <ul>
-                <li><strong>QuickBooks Level 2 ProAdvisor certified</strong>: The advanced certification, not the introductory tier. We passed the hard exam.</li>
-                <li><strong>Certified QuickBooks Payroll specialist</strong>: We handle payroll with the same precision and compliance focus as your financials.</li>
-                <li><strong>10+ years of QuickBooks experience</strong>: Certifications validate knowledge; experience is where that knowledge actually gets tested and refined.</li>
-                <li><strong>5.0 Google rating</strong>: Real reviews from real Orlando-area business owners who trusted us with their books.</li>
-                <li><strong>Same-day response standard</strong>: Your questions and concerns get answered fast. We don't leave clients waiting days to hear back on financial issues that matter to their business.</li>
-                <li><strong>Serving all of Central Florida</strong>: Orlando, Winter Park, Kissimmee, Lake Nona, Dr. Phillips, Maitland, Altamonte Springs, and beyond. Services are primarily delivered online, with in person meetings available by arrangement throughout the region, with consultations by phone or video.</li>
-            </ul>
-
-            <p>When you work with Shea Business Solutions, you're not getting a bookkeeper who passed a basic quiz and calls themselves a ProAdvisor. You're getting a genuinely advanced-certified QuickBooks expert who has spent years in the trenches helping Orlando small businesses get their finances right.</p>
-
-            <p>Whether you need a one-time QuickBooks cleanup, ongoing monthly bookkeeping, payroll processing, or help setting up QuickBooks from scratch for a new business, we have the training, the credentials, and the experience to do it correctly the first time.</p>
-
-            <p>Ready to work with an actual QuickBooks Level 2 ProAdvisor in Orlando? <a href="https://www.sheabusinesssolutions.com/#contact">Reach out today</a> for a free, no-pressure consultation. We'll take a look at your current books, tell you exactly what we see, and give you a clear plan to get your finances working for your business, not against it.</p>
+            <p>Ask who will reconcile your accounts each month, which reports you will receive and how questions are handled. If you need past periods corrected, ask how the advisor will distinguish catch-up work from the ongoing monthly fee.</p>
+            <p>At <a href="/">Shea Business Solutions</a>, Ryan starts with a free file review. Cleanup is billed against a prepaid hourly retainer after that review. Monthly bookkeeping is priced separately. <a href="/contact">Request a consultation</a> and describe the problem without sending statements, tax returns or passwords through the contact form.</p>
+            <aside class="sbs-references"><strong>Intuit guidance</strong><p><a href="https://quickbooks.intuit.com/learn-support/en-us/help-article/accountant-certification/frequently-asked-questions-proadvisor/L7LgoI6Z6_US_en_US">Training, exams and recertification</a> · <a href="https://quickbooks.intuit.com/learn-support/en-us/help-article/pap-website/create-proadvisor-profile/L4TVGFCG1_US_en_US">Publishing a ProAdvisor profile</a></p></aside>
 
         </div><!-- end article-body -->
-
 
             <!-- FAQ (added 2026-07-22, ADD-only) -->
             <section class="sbsfaq">
@@ -1285,21 +1138,21 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
             <h2 class="fade-up">Quick answers</h2>
                 <details open class="sbsfaq-item">
                     <summary>What is a QuickBooks ProAdvisor?</summary>
-                    <div class="sbsfaq-a"><p>An accounting or bookkeeping professional trained and certified by Intuit on QuickBooks products. Certification means passing an official Intuit exam and maintaining a ProAdvisor account, with a public listing in the Find-a-ProAdvisor directory.</p></div>
+                    <div class="sbsfaq-a"><p>A ProAdvisor is a member of Intuit’s program for accounting professionals. Ask which QuickBooks product and certification level the advisor currently holds.</p></div>
                 </details>
                 <details class="sbsfaq-item">
                     <summary>What separates Level 1 from Level 2 certification?</summary>
-                    <div class="sbsfaq-a"><p>Level 1 is the entry exam covering QuickBooks Online basics like bank feeds, invoicing, and basic reporting. Level 2 is the advanced certification covering payroll, inventory, job costing, complex reporting, and file reconstructions, and it takes extensive real-world QuickBooks experience to pass.</p></div>
+                    <div class="sbsfaq-a"><p>Intuit requires QuickBooks Online Level 1 before Level 2, its advanced credential. Ask about hands-on experience with the work you need, such as cleanup or payroll.</p></div>
                 </details>
                 <details class="sbsfaq-item">
                     <summary>Where can I verify a ProAdvisor's certification?</summary>
-                    <div class="sbsfaq-a"><p>Intuit's public Find-a-ProAdvisor directory at proadvisor.intuit.com lists certified advisors and can be searched by location, industry, and specialty.</p></div>
+                    <div class="sbsfaq-a"><p>Ask to see a current certificate. You can also check Intuit’s Find a ProAdvisor directory if the advisor has published a profile.</p></div>
                 </details>
             </section>
 
         <!-- AUTHOR BOX -->
         <!-- LAST UPDATED -->
-        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: June 1, 2025</p>
+        <p class="fade-up" style="margin-top: 2.5rem; font-size: 0.9rem; opacity: 0.75;">Last updated: December 29, 2026</p>
 
         <div class="author-box fade-up">
             <div class="author-avatar">RS</div>
@@ -1350,7 +1203,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                     <picture style="display:block"><source type="image/webp" srcset="../images/logo_header_440.webp"><img width="440" height="142" src="../images/logo_header_440.png" alt="Shea Business Solutions logo in the site footer, QuickBooks ProAdvisor in Orlando FL" loading="lazy"></picture>
                 </div>
                 <p class="footer-tagline">QuickBooks Level 2 ProAdvisor offering bookkeeping, payroll, and tax preparation for small businesses in Orlando, FL.</p>
-                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe hidden data-sbs-map-src="https://maps.google.com/maps?cid=13996863349911463635&amp;output=embed" width="100%" height="170" style="border:0;border-radius:8px;margin-top:1rem;display:block;max-width:340px;" loading="lazy" title="Shea Business Solutions Bookkeeping &amp; Tax on Google Maps" referrerpolicy="no-referrer"></iframe>
             </div>
             <div class="footer-col">
                 <h3>Services</h3>
@@ -1371,7 +1224,6 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="tel:+16037598547">(603) 759-8547</a>
                 <a href="mailto:ryan@sheabusinesssolutions.com">ryan@sheabusinesssolutions.com</a>
                 <a href="https://calendly.com/sheabusinesssolutions/free-60-minute-accounting-consultation" target="_blank" rel="noopener">Schedule a Meeting</a>
-                <p style="margin-top:0.75rem;font-size:0.78rem;">Orlando, FL Area<br>Regular business hours</p>
                 <p style="margin-top:0.5rem;font-size:0.78rem;">Shea Business Solutions Bookkeeping &amp; Tax<br>1809 Great Falls Way<br>Orlando, FL 32824<br>Regular business hours</p>
             </div>
             <div class="footer-col">
@@ -1384,15 +1236,9 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
         </div>
         <div class="footer-social">
 
-
-
-
-
         </div>
         <div class="footer-preferred-source" style="text-align:center;padding:1.5rem 0 0">
-            <a href="https://www.google.com/preferences/source?q=sheabusinesssolutions.com" target="_blank" rel="noopener" aria-label="Add Shea Business Solutions as a preferred source on Google">
-                <img src="/images/google-preferred-source-badge-en.png" srcset="/images/google-preferred-source-badge-en@2x.png 2x" width="180" height="57" alt="Add as a preferred source on Google" loading="lazy" decoding="async" style="display:inline-block">
-            </a>
+            <a class="sbs-google-favorite" href="https://www.google.com/preferences/favorites?q=sheabusinesssolutions.com" target="_blank" rel="noopener noreferrer">Add to favorites on Google</a>
         </div>
         <div class="footer-bottom">
             <p class="footer-copy">&copy; 2025 Shea Business Solutions LLC. All rights reserved.</p>
@@ -1447,7 +1293,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
         // Email links use their native mailto action.
 </script>
-<script type="text/plain" data-category="marketing">(function(){var seen={};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var h=a.getAttribute('href')||'',p=h.slice(4),t=(a.textContent||'').trim().slice(0,80);if(typeof gtag==='function'){gtag('event','phone_call',{phone_number:p,link_text:t,page_location:location.href});}var now=Date.now();if(seen[h]&&now-seen[h]<3000)return;seen[h]=now;try{if(navigator.sendBeacon){navigator.sendBeacon('https://bloomviewgrowth.com/collect/phone-click.php',new URLSearchParams({phone:p,text:t,page:location.pathname+location.search}));}}catch(err){}},true);})();</script>
+
 <script>/* L5 2026-09-02: reveal failsafe - force-reveal every section at 1200ms no matter what */
 setTimeout(function(){try{document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}catch(e){}},1200);
 try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.fade-up').forEach(function(el){el.classList.add('visible','fu-force')})}}catch(e){}

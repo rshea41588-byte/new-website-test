@@ -1,163 +1,189 @@
 (function () {
     'use strict';
-    var consent = window.CookieConsent;
-    if (!consent) return;
+    const cc = window.CookieConsent;
+    const es = document.documentElement.lang.startsWith('es');
+    const restricted = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+    const revision = restricted ? 3 : 2;
+    const maps = document.querySelectorAll('iframe[data-sbs-map-src]');
+    const categories = { necessary: { enabled: true, readOnly: true } };
+    const analyticsKeys = /^(_ga(?:_|$)|_gid$|_gat|_gac_)/;
+    const adKeys = /^(_gcl|_fbp|_fbc|_oai|oaiq|__oppref$|__obref$|calltrk|callrail)/i;
+    let previous = { analytics: false, marketing: false, external: false };
 
-    function allowed(category) {
-        return consent.acceptedCategory(category);
-    }
-
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () {
-        var command = arguments[0];
-        var name = arguments[1];
-        var options = arguments[2] || {};
-        if (command === 'config' || command === 'event') {
-            var destination = command === 'config' ? name : options.send_to || '';
-            var category = /^(AW|DC)-/.test(destination) || name === 'conversion' ? 'marketing' : 'analytics';
-            if (!allowed(category)) return;
-        }
-        window.dataLayer.push(arguments);
-    };
-    window.gtag('consent', 'default', {
-        analytics_storage: 'denied', ad_storage: 'denied',
-        ad_user_data: 'denied', ad_personalization: 'denied'
-    });
-
-    function updateGoogleConsent() {
-        var analytics = allowed('analytics');
-        var marketing = allowed('marketing');
-        window['ga-disable-G-LYDBN7KGBN'] = !analytics;
-        window.gtag('consent', 'update', {
-            analytics_storage: analytics ? 'granted' : 'denied',
-            ad_storage: marketing ? 'granted' : 'denied',
-            ad_user_data: marketing ? 'granted' : 'denied',
-            ad_personalization: marketing ? 'granted' : 'denied'
-        });
-        if (!marketing) {
-            try {
-                localStorage.removeItem('bv_ft');
-                sessionStorage.removeItem('bvg_ft');
-            } catch (error) { /* Storage may be disabled. */ }
-        }
-        if (allowed('external')) {
-            document.querySelectorAll('iframe[data-sbs-map-src]').forEach(function (frame) {
-                if (!frame.src) frame.src = frame.dataset.sbsMapSrc;
-                frame.hidden = false;
-                if (frame.previousElementSibling && frame.previousElementSibling.classList.contains('sbs-map-placeholder')) {
-                    frame.previousElementSibling.hidden = true;
+    function erase(pattern) {
+        try {
+            document.cookie.split(';').forEach(function (pair) {
+                const name = pair.split('=')[0].trim();
+                if (!pattern.test(name)) return;
+                const expiry = name + '=; Max-Age=0; Path=/; SameSite=Lax';
+                document.cookie = expiry;
+                if (location.hostname === 'www.sheabusinesssolutions.com') {
+                    document.cookie = expiry + '; Domain=sheabusinesssolutions.com';
                 }
             });
-        }
+        } catch (error) { /* Storage may be blocked. */ }
+    }
+    // Retire the old attribution snapshots, including any unsent personal data.
+    try { localStorage.removeItem('bv_ft'); } catch (error) {}
+    try {
+        ['bvg_lead_pending', 'bvg_ft', 'oaiq_call_fired', 'oaiq_appt_fired',
+            'oaiq_lead_fired_call', 'oaiq_lead_fired_book', 'oaiq_lead_fired_form'].forEach(function (key) {
+            sessionStorage.removeItem(key);
+        });
+    } catch (error) {}
+    erase(/^(calltrk|callrail)/i);
+    function clearAds() {
+        erase(adKeys);
+        try { localStorage.removeItem('_gcl_ls'); } catch (error) {}
+    }
+    if (!cc) {
+        erase(analyticsKeys);
+        clearAds();
+        return;
     }
 
-    function cookieRules(pattern) {
-        return [
-            { name: pattern },
-            { name: pattern, domain: '.sheabusinesssolutions.com' },
-            { name: pattern, domain: 'sheabusinesssolutions.com' }
-        ];
+    if (!restricted) {
+        categories.analytics = {};
+        categories.marketing = {};
+    }
+    categories.external = {};
+    function accepted(key) { return Boolean(categories[key] && cc.acceptedCategory(key)); }
+
+    function sync() {
+        const choices = {
+            analytics: accepted('analytics'),
+            marketing: accepted('marketing'),
+            external: accepted('external')
+        };
+        const unload = (previous.analytics && !choices.analytics) || (previous.marketing && !choices.marketing);
+        previous = choices;
+        if (!choices.analytics) erase(analyticsKeys);
+        if (!choices.marketing) clearAds();
+        maps.forEach(function (frame) {
+            frame.hidden = !choices.external;
+            frame.previousElementSibling.hidden = choices.external;
+            if (!choices.external) frame.removeAttribute('src');
+            else if (!frame.hasAttribute('src')) frame.src = frame.dataset.sbsMapSrc;
+        });
+        try { window.sbsMeasurement?.update(choices); }
+        finally { if (unload) location.reload(); } // Unload SDKs already running.
     }
 
-    var spanish = document.documentElement.lang.toLowerCase().indexOf('es') === 0;
-    document.querySelectorAll('iframe[data-sbs-map-src]').forEach(function (frame) {
-        var placeholder = document.createElement('div');
+    maps.forEach(function (frame) {
+        const placeholder = document.createElement('div');
         placeholder.className = 'sbs-map-placeholder';
-        var description = document.createElement('p');
-        description.textContent = spanish ? 'Google proporciona este mapa. Puede cargarlo sin permitir analítica ni publicidad.' : 'This map is provided by Google. You can load it separately from analytics and advertising.';
-        var load = document.createElement('button');
+        const description = document.createElement('p');
+        description.textContent = es
+            ? 'Al activar los mapas, Google recibirá su dirección IP y podrá usar cookies. Su elección se guardará para este sitio.'
+            : 'Enabling maps shares your IP address with Google and may allow cookies. This choice applies across the site.';
+        const load = document.createElement('button');
         load.type = 'button';
-        load.textContent = spanish ? 'Cargar mapa de Google' : 'Load Google map';
+        load.textContent = es ? 'Permitir Google Maps' : 'Allow Google Maps';
         load.addEventListener('click', function () {
-            var categories = ['external'];
-            ['analytics', 'marketing'].forEach(function (category) { if (allowed(category)) categories.push(category); });
-            consent.acceptCategory(categories);
-            consent.hide();
+            cc.acceptCategory(['external', ...['analytics', 'marketing'].filter(accepted)]);
+            cc.hide();
         });
         placeholder.append(description, load);
         frame.before(placeholder);
     });
-    var settings = document.createElement('button');
+
+    const settings = document.createElement('button');
     settings.type = 'button';
     settings.className = 'sbs-cookie-settings';
-    settings.textContent = spanish ? 'Preferencias de cookies' : 'Cookie settings';
-    settings.addEventListener('click', function () { consent.showPreferences(); });
-    var footer = document.querySelector('.footer-legal') || document.querySelector('footer');
-    if (footer) footer.appendChild(settings);
+    settings.textContent = es ? 'Preferencias de cookies' : 'Cookie settings';
+    settings.addEventListener('click', function () { cc.showPreferences(); });
+    (document.querySelector('.footer-legal') || document.querySelector('footer'))?.appendChild(settings);
+    document.querySelectorAll('[data-sbs-preferences]').forEach(function (button) {
+        button.hidden = false;
+        button.addEventListener('click', function () { cc.showPreferences(); });
+    });
 
-    consent.run({
-        mode: 'opt-in',
-        revision: 1,
+    const links = es
+        ? '<a href="/privacy-policy" hreflang="en">Privacidad</a> · <a href="/cookie-policy" hreflang="en">Cookies</a> (en inglés)'
+        : '<a href="/privacy-policy">Privacy</a> · <a href="/cookie-policy">Cookies</a>';
+    const google = '<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">'
+        + (es ? 'Uso de datos de Google' : 'How Google uses data') + '</a>';
+    const message = restricted
+        ? (es ? 'Su señal de privacidad bloquea el análisis y los anuncios. Google Maps es opcional.'
+            : 'Your browser’s privacy signal blocks analytics and ads. Google Maps is optional.')
+        : (es ? 'Usamos cookies opcionales para Google Analytics, anuncios de Google y OpenAI y Google Maps.'
+            : 'Optional cookies support Google Analytics, Google and OpenAI ad measurement, and Google Maps.');
+    const sections = [
+        { title: es ? 'Sus opciones' : 'Your choices', description: message + ' ' + links + '. ' + google },
+        { title: es ? 'Necesarias' : 'Necessary', linkedCategory: 'necessary',
+            description: es ? 'Guardamos su elección durante 182 días. Puede cambiarla al pie de la página. No necesita cookies opcionales para contactarnos.'
+                : 'We remember your choice for 182 days. Change it in the footer. You can contact us without optional cookies.' }
+    ];
+    if (!restricted) {
+        sections.push(
+            { title: es ? 'Análisis' : 'Analytics', linkedCategory: 'analytics',
+                description: es ? 'Google Analytics permite a Shea y su agencia Bloomview Growth medir visitas y acciones mediante identificadores del navegador.'
+                    : 'Google Analytics uses browser identifiers to measure visits and actions for Shea and our agency, Bloomview Growth.' },
+            { title: es ? 'Medición de anuncios' : 'Ad measurement', linkedCategory: 'marketing',
+                description: es ? 'Google Ads y OpenAI usan identificadores y eventos para medir anuncios. Esta opción no permite compartir sus datos de contacto.'
+                    : 'Google Ads and OpenAI use identifiers and events to measure ads. This does not authorize sharing your contact details.' }
+        );
+    }
+    sections.push({ title: 'Google Maps', linkedCategory: 'external',
+        description: es ? 'Permite mapas de Google en este sitio. Google recibe su dirección IP y puede usar cookies.'
+            : 'Show embedded maps on this site. Google receives your IP address and may use cookies.' });
+    const accept = restricted ? (es ? 'Permitir mapas' : 'Allow maps') : (es ? 'Aceptar todo' : 'Accept all');
+    const decline = es ? 'Solo necesarias' : 'Necessary only';
+    const language = es ? 'es' : 'en';
+    const translation = {
+        consentModal: {
+            title: es ? 'Sus opciones de privacidad' : 'Your privacy choices',
+            description: message + ' ' + links,
+            acceptAllBtn: accept, acceptNecessaryBtn: decline, showPreferencesBtn: es ? 'Preferencias' : 'Preferences'
+        },
+        preferencesModal: {
+            title: es ? 'Preferencias de cookies' : 'Cookie preferences',
+            acceptAllBtn: accept, acceptNecessaryBtn: decline,
+            savePreferencesBtn: es ? 'Guardar preferencias' : 'Save preferences',
+            closeIconLabel: es ? 'Cerrar preferencias' : 'Close preferences', sections
+        }
+    };
+
+    // Only send versioned choices, not the page URL, form fields or advertising identifiers.
+    function receipt(event) {
+        if (location.origin !== 'https://www.sheabusinesssolutions.com') return;
+        const cookie = event.cookie;
+        if (!event.changedCategories && cookie.categories.length === 1) return;
+        fetch('/api/consent', {
+            method: 'POST', credentials: 'omit', referrerPolicy: 'origin', keepalive: true,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ id: cookie.consentId, revision, language, categories: cookie.categories })
+        }).catch(function () { /* Storage or network errors never override the visitor's choice. */ });
+    }
+
+    let changes;
+    try { changes = new BroadcastChannel('sbs-cookie-changes'); } catch (error) {}
+    if (changes) changes.onmessage = function (event) {
+        // Only unload an active integration when its permission was withdrawn elsewhere.
+        if (Array.isArray(event.data) && Object.keys(previous).some(function (key) {
+            return previous[key] && !event.data.includes(key);
+        })) location.reload();
+    };
+    function changed(event) {
+        receipt(event);
+        changes?.postMessage(event.cookie.categories);
+    }
+    window.addEventListener('pageshow', function (event) {
+        if (event.persisted && (previous.analytics || previous.marketing || previous.external)) location.reload();
+    });
+    cc.run({
+        mode: 'opt-in', revision, hideFromBots: false, manageScriptTags: false,
         disablePageInteraction: false,
         cookie: { name: 'sbs_cookie_consent', domain: '', expiresAfterDays: 182, sameSite: 'Lax' },
         guiOptions: {
             consentModal: { layout: 'bar inline', position: 'bottom', equalWeightButtons: true },
             preferencesModal: { layout: 'box', equalWeightButtons: true }
         },
-        onConsent: updateGoogleConsent,
-        onChange: function (event) {
-            updateGoogleConsent();
-            if (event.changedCategories.some(function (category) { return !allowed(category); })) {
-                // Reload after saving a withdrawal to unload previously enabled trackers.
-                window.location.reload();
-            }
-        },
-        categories: {
-            necessary: { enabled: true, readOnly: true },
-            analytics: { autoClear: { cookies: cookieRules(/^(_ga|_gid|_gat)/) } },
-            marketing: { autoClear: { cookies: cookieRules(/^(_gcl|_fbp|_fbc|_oai|oaiq|calltrk|callrail)/) } },
-            external: {}
-        },
-        language: {
-            default: spanish ? 'es' : 'en',
-            translations: {
-                en: {
-                    consentModal: {
-                        title: 'Your privacy choices',
-                        description: 'We use necessary storage to make this site work. You can also allow analytics and advertising tools. Your choice does not affect contacting us.',
-                        acceptAllBtn: 'Accept all',
-                        acceptNecessaryBtn: 'Necessary only',
-                        showPreferencesBtn: 'Preferences'
-                    },
-                    preferencesModal: {
-                        title: 'Cookie preferences',
-                        acceptAllBtn: 'Accept all',
-                        acceptNecessaryBtn: 'Necessary only',
-                        savePreferencesBtn: 'Save preferences',
-                        closeIconLabel: 'Close preferences',
-                        sections: [
-                            { title: 'Your choice', description: 'Choose which optional tools may run. Change your choice any time using Cookie settings in the footer.' },
-                            { title: 'Necessary', description: 'Remembers your privacy choice and supports website features such as sending a consultation request.', linkedCategory: 'necessary' },
-                            { title: 'Analytics', description: 'Allows Google Analytics to measure visits and interactions so we can improve this website.', linkedCategory: 'analytics' },
-                            { title: 'Advertising', description: 'Allows Google Ads, OpenAI advertising measurement, CallRail, and marketing attribution tools to measure advertising and inquiries.', linkedCategory: 'marketing' },
-                            { title: 'External content', description: 'Allows embedded Google Maps to load. You can use maps separately from analytics and advertising.', linkedCategory: 'external' }
-                        ]
-                    }
-                },
-                es: {
-                    consentModal: {
-                        title: 'Sus opciones de privacidad',
-                        description: 'Usamos almacenamiento necesario para que este sitio funcione. Puede permitir herramientas de análisis y publicidad. Su elección no afecta la posibilidad de contactarnos.',
-                        acceptAllBtn: 'Aceptar todo',
-                        acceptNecessaryBtn: 'Solo necesarias',
-                        showPreferencesBtn: 'Preferencias'
-                    },
-                    preferencesModal: {
-                        title: 'Preferencias de cookies',
-                        acceptAllBtn: 'Aceptar todo',
-                        acceptNecessaryBtn: 'Solo necesarias',
-                        savePreferencesBtn: 'Guardar preferencias',
-                        closeIconLabel: 'Cerrar preferencias',
-                        sections: [
-                            { title: 'Su elección', description: 'Elija qué herramientas opcionales pueden funcionar. Puede cambiar su elección con el botón de preferencias en el pie de página.' },
-                            { title: 'Necesarias', description: 'Recuerda su elección de privacidad y permite funciones como enviar una solicitud de consulta.', linkedCategory: 'necessary' },
-                            { title: 'Análisis', description: 'Permite que Google Analytics mida visitas e interacciones para mejorar este sitio.', linkedCategory: 'analytics' },
-                            { title: 'Publicidad', description: 'Permite que Google Ads, OpenAI, CallRail y las herramientas de atribución midan la publicidad y las consultas.', linkedCategory: 'marketing' },
-                            { title: 'Contenido externo', description: 'Permite cargar Google Maps sin permitir análisis ni publicidad.', linkedCategory: 'external' }
-                        ]
-                    }
-                }
-            }
-        }
+        categories, language: { default: language, translations: { [language]: translation } },
+        onFirstConsent: changed,
+        onConsent: sync,
+        onChange: function (event) { changed(event); sync(); }
+    }).then(function () {
+        if (!cc.validConsent()) { erase(analyticsKeys); clearAds(); }
     });
 })();
