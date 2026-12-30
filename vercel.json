@@ -91,8 +91,18 @@
       "permanent": true
     },
     {
+      "source": "/Blog/1099-nec-threshold-2026-contractor-payments.html",
+      "destination": "/Blog/1099-nec-threshold-2026-contractor-payments",
+      "permanent": true
+    },
+    {
       "source": "/Blog/1099-vs-w2-employee-florida-small-business.html",
       "destination": "/Blog/1099-vs-w2-employee-florida-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/529-plan-vs-trump-account-florida.html",
+      "destination": "/Blog/529-plan-vs-trump-account-florida",
       "permanent": true
     },
     {
@@ -203,6 +213,11 @@
     {
       "source": "/Blog/payroll-taxes-florida-small-business.html",
       "destination": "/Blog/payroll-taxes-florida-small-business",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/qbi-deduction-2026-small-business.html",
+      "destination": "/Blog/qbi-deduction-2026-small-business",
       "permanent": true
     },
     {
@@ -877,8 +892,16 @@
       "destination": "/pages/general/terms-of-service.html"
     },
     {
+      "source": "/Blog/1099-nec-threshold-2026-contractor-payments",
+      "destination": "/Blog/1099-nec-threshold-2026-contractor-payments.html"
+    },
+    {
       "source": "/Blog/1099-vs-w2-employee-florida-small-business",
       "destination": "/Blog/1099-vs-w2-employee-florida-small-business.html"
+    },
+    {
+      "source": "/Blog/529-plan-vs-trump-account-florida",
+      "destination": "/Blog/529-plan-vs-trump-account-florida.html"
     },
     {
       "source": "/Blog/accounts-receivable-vs-accounts-payable-quickbooks",
@@ -967,6 +990,10 @@
     {
       "source": "/Blog/payroll-taxes-florida-small-business",
       "destination": "/Blog/payroll-taxes-florida-small-business.html"
+    },
+    {
+      "source": "/Blog/qbi-deduction-2026-small-business",
+      "destination": "/Blog/qbi-deduction-2026-small-business.html"
     },
     {
       "source": "/Blog/quickbooks-cleanup-before-tax-season-orlando",

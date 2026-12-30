@@ -1,0 +1,93 @@
+/* Readable examples, jump links and comparison tables in the tax guides. */
+.post-hero h1, .post-body h2, .post-cta h2 {
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+}
+.post-hero .tax-intro {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--text-light);
+    max-width: 45rem;
+    margin: .75rem auto 1rem;
+    text-wrap: pretty;
+}
+.post-body :is(h2, p, td, th, li), .sbsfaq summary { overflow-wrap: break-word; }
+.post-body a:not([class]), .author-box a:not([class]) {
+    color: var(--gold-light, #e2c97e);
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+.post-body a:hover, .author-box a:hover { color: var(--off-white); }
+.post-body a:focus-visible, .tax-case summary:focus-visible, .sbsfaq summary:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: -2px;
+}
+.post-body .tax-example {
+    border-left: .2rem solid var(--gold);
+    padding: 1.05rem 1.25rem;
+    margin: 1.5rem 0;
+    background: var(--charcoal-mid);
+    color: var(--off-white);
+    font-variant-numeric: tabular-nums;
+}
+.tax-case {
+    margin: 0 0 1rem;
+    border: 1px solid var(--border);
+    border-radius: .5rem;
+    background: var(--charcoal-mid);
+}
+.tax-case summary {
+    padding: 1rem 1.2rem;
+    line-height: 1.55;
+    color: var(--gold-light);
+    font-weight: 500;
+    cursor: pointer;
+}
+.tax-case summary:hover { color: var(--off-white); }
+.tax-case p { margin: 0; padding: 0 1.2rem 1.15rem; }
+.tax-case + :is(p, h2) { margin-top: 1.75rem; }
+.post-table { font-variant-numeric: tabular-nums; }
+.post-table caption { line-height: 1.5; font-weight: 500; }
+.post-table tbody th {
+    background: var(--charcoal-mid);
+    line-height: 1.45;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+    font-weight: 400;
+}
+.tax-amounts :is(th,td):not(:first-child) { text-align: right; }
+.tax-amounts td { white-space: nowrap; }
+.tax-compare { table-layout: fixed; }
+.tax-compare th:first-child { width: 29%; }
+.post-body .post-sources { border-top: 1px solid var(--border); padding-top: 1.25rem; }
+.tax-updated {
+    text-align: center;
+    color: var(--text-light);
+    margin: 2rem 1.25rem 0;
+    font-size: .94rem;
+}
+article.post-body-wrap + section.sbsfaq { width: min(100% - 2.5rem, 860px); }
+@media (max-width: 640px) {
+    .post-body-wrap { padding-inline: 1rem; }
+    .post-hero .breadcrumb { flex-wrap: wrap; row-gap: .4rem; }
+    .post-meta { row-gap: .5rem; }
+    .post-table :is(th,td) { font-size: .91rem; padding: .65rem .38rem; line-height: 1.42; }
+    .tax-compare { table-layout: auto; }
+    .tax-compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .tax-compare tbody, .tax-compare tbody tr { display: block; }
+    .tax-compare tbody th:first-child { display: block; width: 100%; padding: .85rem; font-weight: 500; }
+    .tax-compare tbody td { display: block; padding: .75rem .85rem; }
+    .tax-compare tbody td::before {
+        content: attr(data-plan);
+        display: block;
+        font-weight: 500;
+        line-height: 1.55;
+        color: var(--gold-light);
+    }
+    .post-toc { padding: 1rem; }
+    .post-toc a { display: inline-block; padding-block: .25rem; }
+}
+@media (min-width: 1280px) and (max-width: 1500px) {
+    #mainNav .nav-links { gap: clamp(1rem, 10vw - 7rem, 2rem); }
+    #mainNav .nav-logo img { width: clamp(10.25rem, 30vw - 13.7rem, 13.75rem); }
+}
