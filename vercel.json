@@ -644,6 +644,36 @@
       "source": "/terms-of-service.html",
       "destination": "/terms-of-service",
       "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-cost.html",
+      "destination": "/Blog/quickbooks-cleanup-cost",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/quickbooks-bank-balance-does-not-match.html",
+      "destination": "/Blog/quickbooks-bank-balance-does-not-match",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/fix-multiple-years-quickbooks-errors.html",
+      "destination": "/Blog/fix-multiple-years-quickbooks-errors",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/reconcile-square-payroll-quickbooks-online.html",
+      "destination": "/Blog/reconcile-square-payroll-quickbooks-online",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/construction-profit-vs-cash-flow.html",
+      "destination": "/Blog/construction-profit-vs-cash-flow",
+      "permanent": true
+    },
+    {
+      "source": "/Blog/gym-membership-payment-reconciliation.html",
+      "destination": "/Blog/gym-membership-payment-reconciliation",
+      "permanent": true
     }
   ],
   "headers": [
@@ -1113,6 +1143,30 @@
     {
       "source": "/Blog/what-is-a-ledger-in-accounting",
       "destination": "/Blog/what-is-a-ledger-in-accounting.html"
+    },
+    {
+      "source": "/Blog/quickbooks-cleanup-cost",
+      "destination": "/Blog/quickbooks-cleanup-cost.html"
+    },
+    {
+      "source": "/Blog/quickbooks-bank-balance-does-not-match",
+      "destination": "/Blog/quickbooks-bank-balance-does-not-match.html"
+    },
+    {
+      "source": "/Blog/fix-multiple-years-quickbooks-errors",
+      "destination": "/Blog/fix-multiple-years-quickbooks-errors.html"
+    },
+    {
+      "source": "/Blog/reconcile-square-payroll-quickbooks-online",
+      "destination": "/Blog/reconcile-square-payroll-quickbooks-online.html"
+    },
+    {
+      "source": "/Blog/construction-profit-vs-cash-flow",
+      "destination": "/Blog/construction-profit-vs-cash-flow.html"
+    },
+    {
+      "source": "/Blog/gym-membership-payment-reconciliation",
+      "destination": "/Blog/gym-membership-payment-reconciliation.html"
     }
   ]
 }

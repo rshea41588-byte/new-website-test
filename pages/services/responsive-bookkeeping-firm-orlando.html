@@ -264,6 +264,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="https://www.sheabusinesssolutions.com/services" aria-haspopup="true">Services <span class="nav-caret"></span></a>
                 <div class="dropdown">
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+                    <a class="dd-link" href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -313,6 +314,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
                 <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+<a href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
 <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -478,16 +480,16 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <p class="fade-up">Whether or not the answer ends up being this practice, ask every candidate the same five questions and make them answer in writing.</p>
 
-            <table class="compare-table fade-up">
+            <table role="table" class="mobile-comparison compare-table fade-up">
                 <thead>
-                    <tr><th>Ask this</th><th>Why it matters</th><th>The answer here</th></tr>
+                    <tr><th scope="col">Ask this</th><th scope="col">Why it matters</th><th scope="col">The answer here</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td><strong>Who exactly does my books?</strong></td><td>Many firms sell a senior name and deliver a rotating back office</td><td>Our owner, a Level 2 ProAdvisor</td></tr>
-                    <tr><td><strong>How fast are questions answered?</strong></td><td>Mid-month questions can't wait for a quarterly check-in</td><td>Same business day, as a standing standard</td></tr>
-                    <tr><td><strong>Are accounts reconciled monthly?</strong></td><td>Reconciliation is where accuracy is enforced</td><td>Every account, against its statement, every month</td></tr>
-                    <tr><td><strong>How is pricing set?</strong></td><td>Hourly billing punishes you for asking questions</td><td>One flat monthly price, agreed in writing first</td></tr>
-                    <tr><td><strong>What do I get each month?</strong></td><td>"We keep your books" can mean almost nothing</td><td>Reconciled P&amp;L and balance sheet</td></tr>
+                    <tr><td><strong>Who exactly does my books?</strong></td><td data-label="Why it matters">Many firms sell a senior name and deliver a rotating back office</td><td data-label="The answer here">Our owner, a Level 2 ProAdvisor</td></tr>
+                    <tr><td><strong>How fast are questions answered?</strong></td><td data-label="Why it matters">Mid-month questions can't wait for a quarterly check-in</td><td data-label="The answer here">Same business day, as a standing standard</td></tr>
+                    <tr><td><strong>Are accounts reconciled monthly?</strong></td><td data-label="Why it matters">Reconciliation is where accuracy is enforced</td><td data-label="The answer here">Every account, against its statement, every month</td></tr>
+                    <tr><td><strong>How is pricing set?</strong></td><td data-label="Why it matters">Hourly billing punishes you for asking questions</td><td data-label="The answer here">One flat monthly price, agreed in writing first</td></tr>
+                    <tr><td><strong>What do I get each month?</strong></td><td data-label="Why it matters">"We keep your books" can mean almost nothing</td><td data-label="The answer here">Reconciled P&amp;L and balance sheet</td></tr>
                 </tbody>
             </table>
 
