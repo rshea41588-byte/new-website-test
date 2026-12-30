@@ -27,10 +27,9 @@ def selected(p, key):
 
 def check_portrait(p):
     ring = p.locator('.hero-badge-ring')
-    toggle = p.locator('.hero-orbit-toggle')
-
-    def check_running():
-        p.get_by_role('button', name='Pause portrait animation').wait_for()
+    assert p.locator('.hero-badge-wrap button, .hero-badge-wrap [role="button"]').count() == 0
+    for motion in ('reduce', 'no-preference'):
+        p.emulate_media(reduced_motion=motion)
         assert ring.evaluate("""el => {
             const style = getComputedStyle(el);
             return style.animationDuration === '14s' && style.animationIterationCount === 'infinite'
@@ -42,18 +41,7 @@ def check_portrait(p):
         """, arg=start)
         assert p.locator('.hero-img-frame, .hero-stars-tag, .hero-badge-tag').evaluate_all(
             "els => els.every(el => getComputedStyle(el).transform === 'none')")
-
-    # The dot starts on its own even when the browser requests reduced motion.
-    check_running()
-    click(toggle)
-    assert ring.evaluate("el => getComputedStyle(el).animationPlayState === 'paused'")
-    assert toggle.get_attribute('aria-label') == 'Play portrait animation'
-    p.emulate_media(reduced_motion='no-preference')
-    assert ring.evaluate("el => getComputedStyle(el).animationPlayState === 'paused'")
-    toggle.press('Space')
-    check_running()
     p.emulate_media(reduced_motion='reduce')
-    check_running()
 
 
 def check_picker(browser, width, height):
