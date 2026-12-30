@@ -8,9 +8,9 @@ module.exports = function handler(req, res) {
     }
     if (req.headers.origin !== 'https://www.sheabusinesssolutions.com') return res.status(403).end();
     const { id, revision, language, categories } = req.body || {};
-    const allowed = revision === 3 ? ['necessary', 'external'] : ['necessary', 'analytics', 'marketing', 'external'];
+    const allowed = revision === 5 ? ['necessary', 'external'] : ['necessary', 'analytics', 'marketing', 'external'];
     if (typeof id !== 'string' || !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(id)
-        || ![2, 3].includes(revision) || !['en', 'es'].includes(language)
+        || ![4, 5].includes(revision) || !['en', 'es'].includes(language)
         || !Array.isArray(categories) || categories.length > allowed.length || !categories.includes('necessary')
         || new Set(categories).size !== categories.length || !categories.every(key => allowed.includes(key))) {
         return res.status(400).end();

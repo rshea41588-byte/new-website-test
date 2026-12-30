@@ -103,7 +103,8 @@ def validate_schema(src_path, slug):
         raise SystemExit(f"CANONICAL GATE FAIL [{slug}]: expected {expected}")
     if '/assets/site-consent.js' not in t or any(marker in t.lower() for marker in
             ('callrail.com', 'bv-attr.js', 'bvg_lead_pending', 'googletagmanager.com', 'oaiq.min.js',
-             'phone-click.php', 'fonts.googleapis.com', 'fonts.gstatic.com')):
+             'phone-click.php', 'fonts.googleapis.com', 'fonts.gstatic.com',
+             'bloomview', '/api/lead-log', 'sbs-share', 'g-lydbn7kgbn')):
         raise SystemExit(f"PRIVACY GATE FAIL [{slug}]: use the shared consent and measurement scripts")
     blocks = _re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, _re.S)
     if not blocks:

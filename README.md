@@ -15,7 +15,7 @@ These are the source files for the [Shea Business Solutions website](https://www
 | `Blog/` | Published articles and the blog listing |
 | `_scheduled/` | Article publishing queue and its publisher |
 | `images/`, `fonts/`, `assets/` | Website media, fonts and shared JavaScript |
-| `api/` | Optional non-tax contact sharing and consent receipts |
+| `api/` | Cookie preference receipts |
 | `thank-you/` | Form confirmation page |
 | `tooling/` | Maintenance scripts and layout verification |
 | `docs/` | Organization guide, notes, reference files and homepage preview |
@@ -30,7 +30,7 @@ Commit page moves and their routing rules together. See [the organization guide]
 
 ## Local checks
 
-New templates should use the shared consent controller. Keep contact sharing independent of cookie settings and use the dedicated tax form template for tax inquiries. Review vendor settings, disclosure wording and consent receipt retention before releasing changes. Keep private Search Console reports out of this public repository.
+Use the shared consent controller for new templates. Send inquiries only through Web3Forms. Keep contact details and Health Check answers out of analytics and ads. Use the dedicated tax form template for tax inquiries. Review vendor settings, disclosure wording and consent receipt retention before releasing changes. Keep private Search Console reports out of this public repository.
 
 Run these commands from the repository folder with Node.js 20 or later and Python 3.12.
 
@@ -43,7 +43,7 @@ python tooling/test-clean-urls.py
 python _scheduled/publish_due.py --dry-run
 ```
 
-With Python Playwright and Chromium installed, run `python tooling/verify-privacy-browser.py` for offline browser checks. The test intercepts requests and supplies local responses for form delivery, maps and measurement. Avoid real customer data in testing.
+With Python Playwright and Chromium installed, run `python tooling/verify-privacy-browser.py` and `python tooling/verify-health-check.py` for offline browser checks. The tests intercept requests and supply local responses for form delivery, maps and measurement. Avoid real customer data in testing.
 
 For a local static preview of the configured redirects and rewrites, run `python tooling/preview-site.py` and open `http://127.0.0.1:8765/`. Vercel's `vercel dev` is also available after installing its CLI and linking this project. The [Vercel CLI guide](https://vercel.com/docs/cli/dev) describes that setup. Check a Vercel preview before publishing routing changes.
 

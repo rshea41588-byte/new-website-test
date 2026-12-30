@@ -2,7 +2,7 @@
 (function () {
     'use strict';
     if (location.origin !== 'https://www.sheabusinesssolutions.com') return;
-    const ga = 'G-LYDBN7KGBN';
+    const ga = 'G-CFY1VTMLRK';
     const ads = 'AW-18342907244';
     const home = location.pathname === '/';
     const page = location.origin + location.pathname;

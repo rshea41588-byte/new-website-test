@@ -936,9 +936,7 @@ main a:not([class]),.article-body a:not([class]),.sbs-blog a:not([class]),.sbs-r
 .article-body a:not([class]),.sbs-blog a:not([class]),main .tax-crosslink a:not([class]){text-decoration:underline;text-underline-offset:2px;}
 </style>
 <style>
-/* Bloomview hero trust-chip fix 2026-08-25 (bvg-chipfix-2026-08-25) — .post-meta is a wrapping flex row, so at
-   phone widths each item took its own line and left its `.post-meta-divider` bullet dangling at
-   the end. Stack the chips and drop the separators below 600px. CSS only, additive. */
+
 @media(max-width:600px){
   .post-meta{flex-direction:column;align-items:center;gap:.45rem;}
   .post-meta .post-meta-divider{display:none;}
@@ -1109,7 +1107,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 </tbody></table></div>
 <h2>Calculate a first year planning total</h2>
 <p>Enter amounts from your own quotes. Enter zero for an item already included elsewhere. If a fee is still unknown, get that quote before treating the result as a complete budget. This calculation does not estimate what Shea or another provider will charge.</p>
-<div class="bv-budget" style="padding:1.5rem;border:1px solid var(--border);margin:1.5rem 0">
+<div class="sbs-budget" style="padding:1.5rem;border:1px solid var(--border);margin:1.5rem 0">
 <label for="budget-books">Monthly bookkeeping ($)</label><input id="budget-books" type="number" min="0" step="0.01" required>
 <label for="budget-payroll">Separate monthly payroll ($)</label><input id="budget-payroll" type="number" min="0" step="0.01" required>
 <label for="budget-software">Separate monthly software ($)</label><input id="budget-software" type="number" min="0" step="0.01" required>
@@ -1117,7 +1115,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 <label for="budget-project">Initial cleanup and setup total ($)</label><input id="budget-project" type="number" min="0" step="0.01" required>
 <button type="button" class="btn btn-primary" id="budget-calculate">Calculate planning total</button><p id="budget-result" role="status"></p>
 </div>
-<style>.bv-budget label{display:block;margin:.8rem 0 .3rem}.bv-budget input{display:block;width:100%;max-width:24rem;box-sizing:border-box;padding:.7rem;margin-bottom:.8rem;font:inherit;background:var(--charcoal-mid);color:var(--off-white);border:1px solid var(--border)}.bv-budget button{margin-top:.5rem}</style>
+<style>.sbs-budget label{display:block;margin:.8rem 0 .3rem}.sbs-budget input{display:block;width:100%;max-width:24rem;box-sizing:border-box;padding:.7rem;margin-bottom:.8rem;font:inherit;background:var(--charcoal-mid);color:var(--off-white);border:1px solid var(--border)}.sbs-budget button{margin-top:.5rem}</style>
 <script>
 (function () {
     document.getElementById('budget-calculate').addEventListener('click', function () {
