@@ -14,10 +14,6 @@
             ring.style.animationPlayState = toggle.classList.contains('is-paused') ? 'running' : 'paused';
             syncMotionButton();
         });
-        window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', () => {
-            ring.style.removeProperty('animation-play-state');
-            syncMotionButton();
-        });
         syncMotionButton();
         toggle.hidden = false;
     }
