@@ -1,23 +1,6 @@
 (() => {
     'use strict';
 
-    const ring = document.querySelector('.hero-badge-ring');
-    const toggle = document.querySelector('.hero-orbit-toggle');
-    if (ring && toggle) {
-        function syncMotionButton() {
-            const paused = getComputedStyle(ring).animationPlayState === 'paused';
-            toggle.classList.toggle('is-paused', paused);
-            toggle.title = paused ? 'Play portrait animation' : 'Pause portrait animation';
-            toggle.setAttribute('aria-label', toggle.title);
-        }
-        toggle.addEventListener('click', () => {
-            ring.style.animationPlayState = toggle.classList.contains('is-paused') ? 'running' : 'paused';
-            syncMotionButton();
-        });
-        syncMotionButton();
-        toggle.hidden = false;
-    }
-
     // Each shortcut and tab is also a working link when scripts are unavailable.
     const services = document.getElementById('services');
     const choices = services?.querySelector('.service-choices');
