@@ -4,3 +4,5 @@ __pycache__/
 /docs/seo-privacy-review-2026-12-29.md
 # Standalone homepage snapshot for local review only.
 /docs/previews/homepage-local.html
+# Offline site review snapshots stay on this computer.
+/docs/previews/local-2026-12-30/

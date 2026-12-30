@@ -264,6 +264,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="https://www.sheabusinesssolutions.com/services" aria-haspopup="true">Services <span class="nav-caret"></span></a>
                 <div class="dropdown">
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+                    <a class="dd-link" href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -313,6 +314,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
                 <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+<a href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
 <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -463,16 +465,16 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <p class="fade-up">Owners often treat the two reports as one thing called "the financials." They answer different questions.</p>
 
-            <table class="compare-table fade-up">
+            <table role="table" class="mobile-comparison compare-table fade-up">
                 <thead>
-                    <tr><th>&nbsp;</th><th>Profit &amp; Loss</th><th>Balance Sheet</th></tr>
+                    <tr><th scope="col">&nbsp;</th><th scope="col">Profit &amp; Loss</th><th scope="col">Balance Sheet</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td><strong>What it covers</strong></td><td>A stretch of time: a month, a quarter, a year</td><td>One date, usually the last day of the month</td></tr>
-                    <tr><td><strong>What it reports</strong></td><td>Revenue, cost of goods sold, expenses, and what is left</td><td>Assets, liabilities, and owner equity</td></tr>
-                    <tr><td><strong>The question it settles</strong></td><td>Did the business make money over that period?</td><td>What does the business own and owe right now?</td></tr>
-                    <tr><td><strong>Where owners reach for it</strong></td><td>Pricing work, timing a hire, catching a margin slip</td><td>Loan and lease applications, tracking debt and draws</td></tr>
-                    <tr><td><strong>What breaks it when books are messy</strong></td><td>Income counted twice through undeposited funds</td><td>Account balances that do not match the bank statement</td></tr>
+                    <tr><td><strong>What it covers</strong></td><td data-label="Profit &amp; Loss">A stretch of time: a month, a quarter, a year</td><td data-label="Balance Sheet">One date, usually the last day of the month</td></tr>
+                    <tr><td><strong>What it reports</strong></td><td data-label="Profit &amp; Loss">Revenue, cost of goods sold, expenses, and what is left</td><td data-label="Balance Sheet">Assets, liabilities, and owner equity</td></tr>
+                    <tr><td><strong>The question it settles</strong></td><td data-label="Profit &amp; Loss">Did the business make money over that period?</td><td data-label="Balance Sheet">What does the business own and owe right now?</td></tr>
+                    <tr><td><strong>Where owners reach for it</strong></td><td data-label="Profit &amp; Loss">Pricing work, timing a hire, catching a margin slip</td><td data-label="Balance Sheet">Loan and lease applications, tracking debt and draws</td></tr>
+                    <tr><td><strong>What breaks it when books are messy</strong></td><td data-label="Profit &amp; Loss">Income counted twice through undeposited funds</td><td data-label="Balance Sheet">Account balances that do not match the bank statement</td></tr>
                 </tbody>
             </table>
 

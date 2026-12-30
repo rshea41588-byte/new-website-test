@@ -263,6 +263,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <a href="https://www.sheabusinesssolutions.com/services" aria-haspopup="true">Services <span class="nav-caret"></span></a>
                 <div class="dropdown">
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+                    <a class="dd-link" href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
                     <a class="dd-link" href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -312,6 +313,7 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
                 <button class="mm-toggle" onclick="toggleMM(this)" aria-expanded="false" aria-controls="mobile-submenu-1">Services <span class="plus">+</span></button>
                 <div class="mm-panel" id="mobile-submenu-1">
 <a href="https://www.sheabusinesssolutions.com/bookkeeping-services-orlando">Bookkeeping Services</a>
+<a href="/quickbooks-cleanup-orlando">QuickBooks Cleanup</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-training-orlando">QuickBooks Training</a>
 <a href="https://www.sheabusinesssolutions.com/quickbooks-proadvisor-orlando">QuickBooks ProAdvisor</a>
 <a href="https://www.sheabusinesssolutions.com/payroll-services-orlando">Payroll Services</a>
@@ -477,16 +479,16 @@ nav.breadcrumb a{display:inline-block;padding:10px 0;min-width:40px;}
 
             <p class="fade-up">Orlando owners usually arrive at the S-corp question from a single-member LLC. The table is the short version of what changes.</p>
 
-            <table class="compare-table fade-up">
+            <table role="table" class="mobile-comparison compare-table fade-up">
                 <thead>
-                    <tr><th>&nbsp;</th><th>LLC, default taxation</th><th>S Corporation</th></tr>
+                    <tr><th scope="col">&nbsp;</th><th scope="col">LLC, default taxation</th><th scope="col">S Corporation</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td><strong>Federal filing</strong></td><td>Schedule C inside your 1040</td><td>Separate Form 1120-S plus a K-1 per shareholder</td></tr>
-                    <tr><td><strong>Deadline</strong></td><td>April 15 with your personal return</td><td>March 15 for calendar-year filers</td></tr>
-                    <tr><td><strong>Owner pay</strong></td><td>Draws, no payroll required</td><td>Reasonable W-2 salary required before distributions</td></tr>
-                    <tr><td><strong>Self-employment tax</strong></td><td>On the whole net profit</td><td>Payroll taxes on the salary; distributions outside them</td></tr>
-                    <tr><td><strong>What the books must support</strong></td><td>Income and expense totals</td><td>A reconciling balance sheet, basis, payroll that matches filings</td></tr>
+                    <tr><td><strong>Federal filing</strong></td><td data-label="LLC, default taxation">Schedule C inside your 1040</td><td data-label="S Corporation">Separate Form 1120-S plus a K-1 per shareholder</td></tr>
+                    <tr><td><strong>Deadline</strong></td><td data-label="LLC, default taxation">April 15 with your personal return</td><td data-label="S Corporation">March 15 for calendar-year filers</td></tr>
+                    <tr><td><strong>Owner pay</strong></td><td data-label="LLC, default taxation">Draws, no payroll required</td><td data-label="S Corporation">Reasonable W-2 salary required before distributions</td></tr>
+                    <tr><td><strong>Self-employment tax</strong></td><td data-label="LLC, default taxation">On the whole net profit</td><td data-label="S Corporation">Payroll taxes on the salary; distributions outside them</td></tr>
+                    <tr><td><strong>What the books must support</strong></td><td data-label="LLC, default taxation">Income and expense totals</td><td data-label="S Corporation">A reconciling balance sheet, basis, payroll that matches filings</td></tr>
                 </tbody>
             </table>
 
